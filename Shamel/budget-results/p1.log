@@ -1,0 +1,148 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [setup] › Shamel\auth.setup.ts:20:6 › authenticate
+[2/2] [chromium] › Shamel\budget-probe1.spec.ts:8:5 › budget against
+[chromium] › Shamel\budget-probe1.spec.ts:8:5 › budget against
+ASSET BudgetsView-CJ7lGmfJ.js
+
+ASSET useBudgetDetails-B5luyKDQ.js
+
+API 200 shamel.api.routes.common.view_settings.get_list_settings?doctype=Budget&_=1796026248490 => {"message":{"status":200,"message":"fetch list column settings successfully","data":{"doctype":"Budget","fields":[],"default_fields":["budget_against","company","account"]}}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_budgets?page=1&page_size=10&ordered=modified&dir=DESC&search_text=&filters=[]&_=1796026248491 => {"message":{"status":200,"message":"fetch budgets successfully","data":[{"name":"BUDGET-00000001-1","budget_against":"Cost Center","company":"Ahmed Ebrahim CO.","account":"4100 - المبيعات - E","docstatus":1,"status":"Submitted"},{"name":"BUDGET-00000001","budget_against":"Cost Center","company":"Ahmed Ebrahim CO.","account":"4100 - المبيعات - E","docstatus":2,"status":"Cancelled"}],"pagination":{"page":1,"page_size":10,"total":2,"total_pages":1}}}
+
+LIST https://test.hr.azzrk.com/desk/shamel#/accounting/budgets ["","رقم المعرف","الحالة","الموازنة مقابل","الشركة","الحساب"]
+
+ROWS [
+  ' BUDGET-00000001-1 معتمد مركز التكلفة Ahmed Ebrahim CO. 4100 - المبيعات - E',
+  ' BUDGET-00000001 ملغي مركز التكلفة Ahmed Ebrahim CO. 4100 - المبيعات - E'
+]
+
+ASSET BudgetDetailsView-CPC3OL0k.js
+
+API 200 shamel.api.routes.account.transactions.budget.get_naming_series_options?_=1796026248492 => {"message":{"status":200,"message":"fetch budget series successfully","data":[{"name":"BUDGET-.########"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_fiscal_year_options?_=1796026248494 => {"message":{"status":200,"message":"fetch fiscal years successfully","data":[{"name":"2027","year_start_date":"2027-01-01","year_end_date":"2027-12-31"},{"name":"2026","year_start_date":"2026-01-01","year_end_date":"2026-12-31"},{"name":"2025","year_start_date":"2025-01-01","year_end_date":"2025-12-31"},{"name":"2024","year_start_date":"2024-01-01","year_end_date":"2024-12-31"},{"name":"2023","year_start_date":"2023-01-01","year_end_date":"2023-12-31"}]}}
+
+ADD https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+ADD FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+ADD LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+ADD BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+ADD HIDDEN ["المشروع*"]
+
+TAB1 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB1 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB1 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB1 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+TAB2 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB2 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB2 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB2 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+TAB3 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB3 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB3 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB3 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+TAB4 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB4 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB4 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB4 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+TAB5 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB5 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB5 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB5 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+API 200 shamel.api.routes.account.transactions.budget.get_fiscal_year_options?_=1796026248497 => {"message":{"status":200,"message":"fetch fiscal years successfully","data":[{"name":"2027","year_start_date":"2027-01-01","year_end_date":"2027-12-31"},{"name":"2026","year_start_date":"2026-01-01","year_end_date":"2026-12-31"},{"name":"2025","year_start_date":"2025-01-01","year_end_date":"2025-12-31"},{"name":"2024","year_start_date":"2024-01-01","year_end_date":"2024-12-31"},{"name":"2023","year_start_date":"2023-01-01","year_end_date":"2023-12-31"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_fiscal_year_options?_=1796026248498 => {"message":{"status":200,"message":"fetch fiscal years successfully","data":[{"name":"2027","year_start_date":"2027-01-01","year_end_date":"2027-12-31"},{"name":"2026","year_start_date":"2026-01-01","year_end_date":"2026-12-31"},{"name":"2025","year_start_date":"2025-01-01","year_end_date":"2025-12-31"},{"name":"2024","year_start_date":"2024-01-01","year_end_date":"2024-12-31"},{"name":"2023","year_start_date":"2023-01-01","year_end_date":"2023-12-31"}]}}
+
+TAB6 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB6 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB6 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB6 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+API 200 shamel.api.routes.account.transactions.budget.get_fiscal_year_options?_=1796026248500 => {"message":{"status":200,"message":"fetch fiscal years successfully","data":[{"name":"2027","year_start_date":"2027-01-01","year_end_date":"2027-12-31"},{"name":"2026","year_start_date":"2026-01-01","year_end_date":"2026-12-31"},{"name":"2025","year_start_date":"2025-01-01","year_end_date":"2025-12-31"},{"name":"2024","year_start_date":"2024-01-01","year_end_date":"2024-12-31"},{"name":"2023","year_start_date":"2023-01-01","year_end_date":"2023-12-31"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_fiscal_year_options?_=1796026248499 => {"message":{"status":200,"message":"fetch fiscal years successfully","data":[{"name":"2027","year_start_date":"2027-01-01","year_end_date":"2027-12-31"},{"name":"2026","year_start_date":"2026-01-01","year_end_date":"2026-12-31"},{"name":"2025","year_start_date":"2025-01-01","year_end_date":"2025-12-31"},{"name":"2024","year_start_date":"2024-01-01","year_end_date":"2024-12-31"},{"name":"2023","year_start_date":"2023-01-01","year_end_date":"2023-12-31"}]}}
+
+TAB7 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB7 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"","التوزيع بالتساوي":"off","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB7 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","تكرار توزيع الميزانية*","مبلغ الميزانية*","","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB7 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+TAB8 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB8 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":"","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"إيقاف","ينطبق على المصروفات التراكمية":"off"}
+
+TAB8 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+TAB8 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+TAB9 https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/new
+
+TAB9 FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"","مركز التكلفة":"","الحساب":"","من السنة المالية":"","إلى السنة المالية":""}
+
+TAB9 LABELS ["السلسلة*","موازنة على أساس*","الشركة*","مركز التكلفة*","الحساب*","من السنة المالية*","إلى السنة المالية*"]
+
+TAB9 BUTTONS ["المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء","حفظ"]
+
+ASSET BudgetsView-CJ7lGmfJ.js
+
+ASSET useBudgetDetails-B5luyKDQ.js
+
+API 200 shamel.api.routes.common.view_settings.get_list_settings?doctype=Budget&_=1796026336060 => {"message":{"status":200,"message":"fetch list column settings successfully","data":{"doctype":"Budget","fields":[],"default_fields":["budget_against","company","account"]}}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_budgets?page=1&page_size=10&ordered=modified&dir=DESC&search_text=&filters=[]&_=1796026336061 => {"message":{"status":200,"message":"fetch budgets successfully","data":[{"name":"BUDGET-00000001-1","budget_against":"Cost Center","company":"Ahmed Ebrahim CO.","account":"4100 - المبيعات - E","docstatus":1,"status":"Submitted"},{"name":"BUDGET-00000001","budget_against":"Cost Center","company":"Ahmed Ebrahim CO.","account":"4100 - المبيعات - E","docstatus":2,"status":"Cancelled"}],"pagination":{"page":1,"page_size":10,"total":2,"total_pages":1}}}
+
+ASSET BudgetDetailsView-CPC3OL0k.js
+
+API 200 shamel.api.routes.account.transactions.budget.get_naming_series_options?_=1796026336062 => {"message":{"status":200,"message":"fetch budget series successfully","data":[{"name":"BUDGET-.########"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_budget_details?name=BUDGET-00000001-1&_=1796026336064 => {"message":{"status":200,"message":"fetch budget details successfully","data":{"name":"BUDGET-00000001-1","owner":"Administrator","creation":"2026-11-30 09:52:50.551786","modified":"2026-11-30 09:52:56.035770","modified_by":"Administrator","docstatus":1,"idx":0,"naming_series":"BUDGET-.########","budget_against":"Cost Center","company":"Ahmed Ebrahim CO.","cost_center":"101 - Main X - E","sales_invoice":null,"project":null,"account":"4100 - المبيعات - E","amended_from":"BUDGET-00000001","from_fiscal_year":"2026","to_fiscal_year":"2026","budget_start_date":"2026-01-01","budget_end_date":"2026-12-31","distribution_frequency":"Monthly","budget_amount":50000.0,"distribute_equally":1,"budget_distribution_total":50000.004,"applicable_on_material_request":0,"action_if_annual_budget_exceeded_on_mr":"Stop","action_if_accumulated_monthly_budget_exceeded_on_mr":"Warn","applicable_on_purchase_order"
+
+API 200 shamel.api.routes.account.transactions.budget.get_cost_center_options?company=Ahmed Ebrahim CO.&_=1796026336066 => {"message":{"status":200,"message":"fetch cost centers successfully","data":[{"name":"Ahmed Ebrahim CO. - A - E"},{"name":"101 - Main X - E"},{"name":"no name - E"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_fiscal_year_options?company=Ahmed Ebrahim CO.&_=1796026336065 => {"message":{"status":200,"message":"fetch fiscal years successfully","data":[{"name":"2027","year_start_date":"2027-01-01","year_end_date":"2027-12-31"},{"name":"2026","year_start_date":"2026-01-01","year_end_date":"2026-12-31"},{"name":"2025","year_start_date":"2025-01-01","year_end_date":"2025-12-31"},{"name":"2024","year_start_date":"2024-01-01","year_end_date":"2024-12-31"},{"name":"2023","year_start_date":"2023-01-01","year_end_date":"2023-12-31"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_project_options?company=Ahmed Ebrahim CO.&_=1796026336067 => {"message":{"status":200,"message":"fetch projects successfully","data":[{"name":"PROJ-0001","project_name":"ss"}]}}
+
+API 200 shamel.api.routes.account.transactions.budget.get_account_options?company=Ahmed Ebrahim CO.&_=1796026336068 => {"message":{"status":200,"message":"fetch accounts successfully","data":[{"name":"4100 - المبيعات - E","root_type":"Income"},{"name":"4524 - E","root_type":"Expense"},{"name":"5110 - حملات اعلانية - فيزا - E","root_type":"Expense"},{"name":"5111 - تصوير - E","root_type":"Expense"},{"name":"5112 - فويس اوفر - E","root_type":"Expense"},{"name":"5113 - هدايا وايفنت - E","root_type":"Expense"},{"name":"5114 - مصروفات تسويق عامة - E","root_type":"Expense"},{"name":"5210 - رواتب وعمولات - E","root_type":"Expense"},{"name":"5211 - سلف عاملين - E","root_type":"Expense"},{"name":"5212 - ايجارات - E","root_type":"Expense"},{"name":"5213 - تجهيزات المقر الجديد - E","root_type":"Expense"},{"name":"5214 - رسوم ادارية وحكومية وتأمينات - E","root_type":"Expense"},{"name":"5215 - صيانة ومرافق - E","root_type":"Expense"},{"name":"5216 - بوفية وضيافة - E","root_type":"Expense"},{"name":"5217 - ادوات مكتبي
+
+DETAILS https://test.hr.azzrk.com/desk/shamel#/accounting/budgets/BUDGET-00000001-1
+
+DETAILS FIELDS {"السلسلة":"BUDGET-.########","موازنة على أساس":"مركز التكلفة","الشركة":"Ahmed Ebrahim CO.","مركز التكلفة":"101 - Main X - E","الحساب":"4100 - المبيعات - E","مُعدّل من":"BUDGET-00000001","من السنة المالية":"2026","إلى السنة المالية":"2026","تكرار توزيع الميزانية":"شهري","مبلغ الميزانية":"50,000.00 SAR","التوزيع بالتساوي":"on","إجمالي توزيعات الميزانية":"50,000.00 SAR","ينطبق على أمر الشراء":"off","ينطبق على تسجيل المصروفات الفعلية":"on","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية":"إيقاف","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية":"تحذير","ينطبق على المصروفات التراكمية":"off"}
+
+DETAILS LABELS ["السلسلة","موازنة على أساس","الشركة","مركز التكلفة","الحساب","مُعدّل من","من السنة المالية","إلى السنة المالية","تكرار توزيع الميزانية","مبلغ الميزانية","","إجمالي توزيعات الميزانية","","","الإجراء عند تجاوز الميزانية السنوية للمصروفات الفعلية","الإجراء عند تجاوز الميزانية الشهرية التراكمية للمصروفات الفعلية",""]
+
+DETAILS BUTTONS ["مراجعة الميزانية","المعلومات الاساسية","توزيع الميزانية","إجراء التحكم","إلغاء"]
+
+  2 passed (2.0m)
