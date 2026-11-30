@@ -1,0 +1,48 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\coa-probe1.spec.ts:8:5 › coa explore
+[chromium] › Shamel\coa-probe1.spec.ts:8:5 › coa explore
+ASSET accounting-DWCislQM.js
+
+ASSET accounting-DWCislQM.js
+
+ASSET TerritoryTreeNode-DMIQyLpf.js
+
+ASSET AccountTreeView-sijb-vOl.js
+
+ASSET useAccounts-C-o3wRCC.js
+
+API 200 shamel.api.routes.account.master_data.account.get_account_tree?company=Ahmed Ebrahim CO.&_=1796044525044 => {"message":{"status":200,"message":"fetch the chart of accounts successfully","data":[{"name":"1000 - Assets - الأصول - E","account_name":"Assets - الأصول","account_number":"1000","is_group":1,"root_type":"Asset","disabled":0},{"name":"2000 - Liabilities - الالتزامات - E","account_name":"Liabilities - الالتزامات","account_number":"2000","is_group":1,"root_type":"Liability","disabled":0},{"name":"3000 - Equity - حقوق الملكية - E","account_name":"Equity - حقوق الملكية","account_number":"3000","is_group":1,"root_type":"Equity","disabled":0},{"name":"4000 - Income - الايرادات - E","account_name":"Income - الايرادات","account_number":"4000","is_group":1,"root_type":"Income","disabled":0},{"name":
+
+tree https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/tree
+
+tree FIELDS {}
+
+tree LABELS []
+
+tree BUTTONS ["العودة للقائمة","1000 - Assets - الأصول","2000 - Liabilities - الالتزامات","3000 - Equity - حقوق الملكية","4000 - Income - الايرادات","5000 - Expenses - المصروفات"]
+
+tree TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | دليل الحسابات | دليل الحسابات | العودة للقائمة | 1000 - Assets - الأصول | حساب رئيسي | 2000 - Liabilities - الالتزامات | حساب رئيسي | 3000 - Equity - حقوق الملكية | حساب رئيسي | 4000 - Income - الايرادات | حساب رئيسي | 5000 - Expenses - المصروفات | حساب رئيسي
+
+ASSET accounting-DWCislQM.js
+
+ASSET useAccounts-C-o3wRCC.js
+
+ASSET AccountsView-DTKybrZ7.js
+
+API 200 shamel.api.routes.common.view_settings.get_list_settings?doctype=Account&_=1796044544852 => {"message":{"status":200,"message":"fetch list column settings successfully","data":{"doctype":"Account","fields":[{"fieldname":"name"},{"fieldname":"disabled"},{"fieldname":"account_name"},{"fieldname":"account_number"}],"default_fields":["account_name","account_number"]}}}
+
+API 200 shamel.api.routes.account.master_data.account.get_accounts?page=1&page_size=10&ordered=modified&dir=DESC&search_text=&filters=[]&_=1796044544853 => {"message":{"status":200,"message":"fetch accounts successfully","data":[{"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"name":"QA-PE Adv Received - AIG"},{"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"name":"QA-PE Adv Received - Ghanaem"},{"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"name":"QA-PE Adv Received - Infugram"},{"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"name":"QA-PE Adv Received - kllaket"},{"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"name":"QA-PE Adv Received - M"},{"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"name":"Q
+
+list https://test.hr.azzrk.com/desk/shamel#/accounting/accounts
+
+list FIELDS {}
+
+list LABELS []
+
+list BUTTONS ["إضافة حساب","آخر التحديثات","1","2","3","4","5","595"]
+
+list TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | الحسابات | سجل الحسابات | إضافة حساب | كل الفلاتر | الفلاتر المحفوظه | إنشاء فلتر | آخر التحديثات | رقم المعرف	الحالة	اسم الحساب	رقم الحساب | QA-PE Adv Received - AIG	مفعل	QA-PE Adv Received | QA-PE Adv Received - Ghanaem	مفعل	QA-PE Adv Received | QA-PE Adv Received - Infugram	مفعل	QA-PE Adv Received | QA-PE Adv Received - kllaket	مفعل	QA-PE Adv Received | QA-PE Adv Received - M	مفعل	QA-PE Adv Received | QA-PE Adv Received - Phlog	مفعل	QA-PE Adv Received | QA-PE Adv Received - Sada	مفعل	QA-PE Adv Received | QA-PE Adv Received - Tg	مفعل	QA-PE Adv Received | QA-PE Adv Received - Zakham	مفعل	QA-PE Adv Received | QA-PE Adv Received - Talaa	مفعل	QA-PE Adv Received | عرض | 10 | من 5948 | 1 | 2 | 3 | 4 | 5 | … | 595
+
+  1 passed (56.9s)

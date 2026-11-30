@@ -1,0 +1,30 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\coa-probe3.spec.ts:7:5 › coa menus
+[chromium] › Shamel\coa-probe3.spec.ts:7:5 › coa menus
+DETAIL BTNS ["[73 إشعارات غير مقروءة|emp-notification-btn nc-bell__button]","[رجوع|btn-back]","[تعيين إلى|cd-tool-btn]","[الوسوم|cd-tool-btn]","[المرفقات|cd-tool-btn]","[طباعة|cd-tool-btn]","[مشاركة|cd-tool-btn]","[السجلات|cd-tool-btn]","[حذف|cd-tool-btn]","عرض[|cd-action-btn]","الإجراءات[|cd-action-btn]","[Show popup|cs-toggle]","[Show popup|cs-toggle]","[Show popup|cs-toggle]","[Show popup|cs-toggle]","[Show popup|cs-toggle]","إلغاء[|ig-btn ig-btn-cancel]","حفظ[|ig-btn ig-btn-primary ig-btn--disabled]"]
+
+MENU عرض ["AN | Administrator | admin@example.com","عرض | دفتر الأستاذ العام | دليل الحسابات","دفتر الأستاذ العام | دليل الحسابات","الإجراءات"]
+
+MENU الإجراءات ["AN | Administrator | admin@example.com","عرض","الإجراءات | تحديث اسم ورقم الحساب","تحديث اسم ورقم الحساب"]
+
+gl-click https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/QA-PE%20Adv%20Received%20-%20AIG
+
+gl-click مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | تفاصيل الحساب | مفعل | عرض | الإجراءات | اسم الحساب | QA-PE Adv Received | رقم الحساب | — | حساب رئيسي | العملة | الشركة | Azzrk Influencer Group | نوع الجذر | الأصول | نوع التقرير | الميزانية العمومية | الحساب الأب* | نوع الحساب | مجمد | لا يغيّر هذا الحقل إلا الدور المسموح له بتعديل قيود الحسابات المجمدة في إعدادات الشركة. | يجب أن يكون الرصيد | معطل | إلغاء | حفظ
+
+DIALOG ["غير متاح بعد\nدفتر الأستاذ العام: هذه الشاشة لم تُنشأ بعد."]
+
+LIST BTNS ["[الإشعارات|emp-notification-btn nc-bell__button]","[رجوع|btn-back]","إضافة حساب[|bg_btn_dark add-one-btn]","[اتجاه الترتيب|sort-dir-btn]","آخر التحديثات[آخر التحديثات|sort-menu-btn]","[First Page|slide-btn bg_btn_light first]","[Previous Page|slide-btn bg_btn_light prev]","1[Page 1|slide-btn bg_btn_dark]","2[Page 2|slide-btn bg_btn_light]","3[Page 3|slide-btn bg_btn_light]","4[Page 4|slide-btn bg_btn_light]","5[Page 5|slide-btn bg_btn_light]","595[Page 595|slide-btn bg_btn_light]","[Next Page|slide-btn bg_btn_light next]","[Last Page|slide-btn bg_btn_light last]"]
+
+list-selected https://test.hr.azzrk.com/desk/shamel#/accounting/accounts
+
+list-selected مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | الحسابات | سجل الحسابات | إضافة حساب | كل الفلاتر | الفلاتر المحفوظه | إنشاء فلتر | آخر التحديثات | رقم المعرف	الحالة	اسم الحساب	رقم الحساب | QA-PE Adv Received - AIG	مفعل	QA-PE Adv Received | QA-PE Adv Received - Ghanaem	مفعل	QA-PE Adv Received | QA-PE Adv Received - Infugram	مفعل	QA-PE Adv Received | QA-PE Adv Received - kllaket	مفعل	QA-PE Adv Received | QA-PE Adv Received - M	مفعل	QA-PE Adv Received | QA-PE Adv Received - Phlog	مفعل	QA-PE Adv Received | QA-PE Adv Received - Sada	مفعل	QA-PE Adv Received | QA-PE Adv Received - Tg	مفعل	QA-PE Adv Received | QA-PE Adv Received - Zakham	مفعل	QA-PE Adv Received | QA-PE Adv Received - Talaa	مفعل	QA-PE Adv Received | عرض | 10 | من 5948 | 1 | 2 | 3 | 4 | 5 | … | 595 | 1 | المحدد | تحديد الكل | تعديل | تصدير | اسناد | إلغاء الإسناد | إضافة وسوم | طباعة | حذف
+
+SELECTED BTNS ["[73 إشعارات غير مقروءة|emp-notification-btn nc-bell__button]","[رجوع|btn-back]","إضافة حساب[|bg_btn_dark add-one-btn]","[اتجاه الترتيب|sort-dir-btn]","آخر التحديثات[آخر التحديثات|sort-menu-btn]","[First Page|slide-btn bg_btn_light first]","[Previous Page|slide-btn bg_btn_light prev]","1[Page 1|slide-btn bg_btn_dark]","2[Page 2|slide-btn bg_btn_light]","3[Page 3|slide-btn bg_btn_light]","4[Page 4|slide-btn bg_btn_light]","5[Page 5|slide-btn bg_btn_light]","595[Page 595|slide-btn bg_btn_light]","[Next Page|slide-btn bg_btn_light next]","[Last Page|slide-btn bg_btn_light last]","تحديد الكل[تحديد الكل|tc-btn select-all]","تعديل[تعديل|tc-edit-btn tc-btn]","تصدير[تصدير|tc-export-btn tc-btn]","اسناد[اسناد|tc-btn assign-modal-icon]","إلغاء الإسناد[إلغاء الإسناد|tc-btn clear-assign-btn]","إضافة وسوم[|tc-tags-btn tc-btn]","طباعة[طباعة|tc-btn print]","حذف[حذف|delete_items tc-btn tc-btn--danger]","[إغلاق|close-controls tc-btn tc-btn--close]"]
+
+EDIT تعديل | تعديل | الحقل * | تحديث
+
+EDIT FIELDS ["معطل","حساب رئيسي","العملة","الحساب الأب","نوع الحساب","مجمد","يجب أن يكون الرصيد","تضمين في الإجمالي"]
+
+  1 passed (47.5s)

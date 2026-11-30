@@ -1,0 +1,72 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\coa-probe2.spec.ts:8:5 › coa screens
+[chromium] › Shamel\coa-probe2.spec.ts:8:5 › coa screens
+ASSET AccountTreeView-sijb-vOl.js
+
+ASSET useAccounts-C-o3wRCC.js
+
+API 200 get_account_tree?company=Ahmed Ebrahim CO.&_=1796044595402 => {"message":{"status":200,"message":"fetch the chart of accounts successfully","data":[{"name":"1000 - Assets - الأصول - E","account_name":"Assets - الأصول","account_number":"1000","is_group":1,"root_type":"Asset","disabled":0},{"name":"2000 - Liabilities - الالتزامات - E","account_name":"Liabilities - الالتزامات","account_number":"2000","is_group":1,"root_type":"Liability","disabled":0},{"name":"3000 - Equity - حقوق الملكية - E","account_name":"Equity - حقوق الملكية","account_number":"3000","is_group":1,"root_type":"Equity","disabled":0},{"name":"4000 - Income - الايرادات - E","account_name":"Income - الايرادات","account_number":"4000","is_group":1,"root_type":"Income","disabled":0},{"name":"5000 - Expenses - المصروفات - E","account_name":"Expenses - المصروفات","account_number":"5000","is_group":1,"root_type":"Expense","disabled":0}]}}
+
+API 200 get_account_tree?company=Ahmed Ebrahim CO.&parent=1000 - Assets - الأصول - E&_=1796044595404 => {"message":{"status":200,"message":"fetch the chart of accounts successfully","data":[{"name":"1100 - Fixed Assets - الأصول الثابتة - E","account_name":"Fixed Assets - الأصول الثابتة","account_number":"1100","is_group":1,"root_type":"Asset","disabled":0},{"name":"1200 - Current Assets - الأصول المتداولة - E","account_name":"Current Assets - الأصول المتداولة","account_number":"1200","is_group":1,"root_type":"Asset","disabled":0}]}}
+
+API 200 get_account_tree?company=Ahmed Ebrahim CO.&parent=1100 - Fixed Assets - الأصول الثابتة - E&_=1796044595405 => {"message":{"status":200,"message":"fetch the chart of accounts successfully","data":[{"name":"1110 - أجهزة كمبيوتر - E","account_name":"أجهزة كمبيوتر","account_number":"1110","is_group":0,"root_type":"Asset","disabled":1},{"name":"1111 - أثاث - E","account_name":"أثاث","account_number":"1111","is_group":0,"root_type":"Asset","disabled":1},{"name":"1112 - أجهزة كهربائية وادوات - E","account_name":"أجهزة كهربائية وادوات","account_number":"1112","is_group":0,"root_type":"Asset","disabled":1},{"name":"1113 - موبايلات - E","account_name":"موبايلات","account_number":"1113","is_group":0,"root_type":"Asset","disabled":1},{"name":"1114 - مجمع الاهلاك - E","account_name":"مجمع الاهلاك","account_number":"1114","is_group":0,"root_type":"Asset","disabled":1},{"name":"نعغ - E","account_name":"نعغ","account_number":null,"is_group":0,"root_type":"Asset","disabled":0}]}}
+
+tree-open https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/tree
+
+tree-open FIELDS {}
+
+tree-open BUTTONS ["العودة للقائمة","1000 - Assets - الأصول","1100 - Fixed Assets - الأصول الثابتة","1110 - أجهزة كمبيوتر (معطل)","1111 - أثاث (معطل)","1112 - أجهزة كهربائية وادوات (معطل)","1113 - موبايلات (معطل)","1114 - مجمع الاهلاك (معطل)","نعغ","1200 - Current Assets - الأصول المتداولة","2000 - Liabilities - الالتزامات","3000 - Equity - حقوق الملكية","4000 - Income - الايرادات","5000 - Expenses - المصروفات"]
+
+tree-open TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | دليل الحسابات | دليل الحسابات | العودة للقائمة | 1000 - Assets - الأصول | حساب رئيسي | 1100 - Fixed Assets - الأصول الثابتة | حساب رئيسي | 1110 - أجهزة كمبيوتر (معطل) | 1111 - أثاث (معطل) | 1112 - أجهزة كهربائية وادوات (معطل) | 1113 - موبايلات (معطل) | 1114 - مجمع الاهلاك (معطل) | نعغ | 1200 - Current Assets - الأصول المتداولة | حساب رئيسي | 2000 - Liabilities - الالتزامات | حساب رئيسي | 3000 - Equity - حقوق الملكية | حساب رئيسي | 4000 - Income - الايرادات | حساب رئيسي | 5000 - Expenses - المصروفات | حساب رئيسي
+
+COMPANY OPTIONS ["_EGS Test Co","_ZATCA Invoice Test Co","Ahmed Ebrahim CO.","Alarrab - العراب","Ather - أثر","Awayed - عوايد","Azzrk - أزرق","Azzrk Influencer Group","Azzrk Marketing Group","Basmah- بصمة","Callva - كولفا","Cold Azzrk - أزرق كولد","Danah - دانه","Darb - درب","Fadaa - فضاء","Fazaa - فزعة","Ghanaem - غنائم","Infugram - إنفوجرام","Infugram JOR - انفوجرام الاردن","Khatwa - خطوة"]
+
+ASSET AccountDetailsView-6hCZFIL8.js
+
+API 200 get_account_details?name=1000 - Assets - الأصول - E&_=1796044595408 => {"message":{"status":200,"message":"fetch account details successfully","data":{"name":"1000 - Assets - الأصول - E","owner":"cgo.azzrk@gmail.com","creation":"2024-12-29 16:01:21.832626","modified":"2025-08-12 21:06:15.726263","modified_by":"cfo@azzrk.com","docstatus":0,"idx":3,"disabled":0,"account_name":"Assets - الأصول","account_number":"1000","is_group":1,"company":"Ahmed Ebrahim CO.","root_type":"Asset","report_type":"Balance Sheet","account_currency":"SAR","parent_account":null,"account_category":null,"account_type":"","tax_rate":0.0,"freeze_account":"No","balance_must_be":"","lft":563,"rgt":646,"old_parent":null,"include_in_gross":0,"doctype":"Account","is_root":true,"can_freeze_account":false,"has_children":true,"has_ledger_entries":false}}}
+
+API 200 get_parent_account_options?company=Ahmed Ebrahim CO.&exclude=1000 - Assets - الأصول - E&_=1796044595409 => {"message":{"status":200,"message":"fetch parent account options successfully","data":[{"name":"2000 - Liabilities - الالتزامات - E","account_name":"Liabilities - الالتزامات","account_number":"2000","root_type":"Liability","report_type":"Balance Sheet"},{"name":"3000 - Equity - حقوق الملكية - E","account_name":"Equity - حقوق الملكية","account_number":"3000","root_type":"Equity","report_type":"Balance Sheet"},{"name":"4000 - Income - الايرادات - E","account_name":"Income - الايرادات","account_number":"4000","root_type":"Income","report_type":"Profit and Loss"},{"name":"5000 - Expenses - المصروفات - E","account_name":"Expenses - المصروفات","account_number":"5000","root_type":"Expense","report_type":"Profit and Loss"},{"name":"5100 - مصروفات تسويق - E","account_name":"مصروفات تسويق","account_number":"5100","root_type":"Expense","report_type":"Profit and Loss"},{"name":"5200 - مصاريف عمومية وإدارية - E","account_name":"مصاريف عمومية وإدارية","account_number":"5200","root_type":"Expense","report_type":"Profit and Loss"},{"name":"5300 - مصاريف تشغيلية - E","account_name":"مصاريف تشغيلية","
+
+root-details https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/1000%20-%20Assets%20-%20%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84%20-%20E
+
+root-details FIELDS {"اسم الحساب":"Assets - الأصول","رقم الحساب":"1000","الشركة":"Ahmed Ebrahim CO.","نوع الجذر":"الأصول","نوع التقرير":"الميزانية العمومية","الحساب الأب":"—","نوع الحساب":"—","مجمد":"لا","يجب أن يكون الرصيد":"—"}
+
+root-details BUTTONS ["عرض","الإجراءات","إلغاء","حفظ"]
+
+root-details TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | تفاصيل الحساب | مفعل | عرض | الإجراءات | هذا حساب جذري ولا يمكن تعديله. | اسم الحساب | Assets - الأصول | رقم الحساب | 1000 | حساب رئيسي | الشركة | Ahmed Ebrahim CO. | نوع الجذر | الأصول | نوع التقرير | الميزانية العمومية | الحساب الأب | — | نوع الحساب | — | مجمد | يجب أن يكون الرصيد | — | معطل | إلغاء | حفظ
+
+ASSET AccountDetailsView-6hCZFIL8.js
+
+ASSET useAccounts-C-o3wRCC.js
+
+API 200 get_parent_account_options?company=Ahmed Ebrahim CO.&_=1796044630093 => {"message":{"status":200,"message":"fetch parent account options successfully","data":[{"name":"1000 - Assets - الأصول - E","account_name":"Assets - الأصول","account_number":"1000","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1100 - Fixed Assets - الأصول الثابتة - E","account_name":"Fixed Assets - الأصول الثابتة","account_number":"1100","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1200 - Current Assets - الأصول المتداولة - E","account_name":"Current Assets - الأصول المتداولة","account_number":"1200","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1220 - Bank Accounts - E","account_name":"Bank Accounts","account_number":"1220","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1221 - سعودي - E","account_name":"سعودي","account_number":"1221","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1222 - مصرى - E","account_name":"مصرى","account_number":"1222","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1223 - منصات دفع - E","account_name":"منصات دفع","account_number":"1223","root_type":"Asset","report_type":"Balance 
+
+add https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/new
+
+add FIELDS {"اسم الحساب":"","رقم الحساب":"","العملة":"","الشركة":"Ahmed Ebrahim CO.","نوع الجذر":"—","نوع التقرير":"—","الحساب الأب":"","نوع الحساب":"","يجب أن يكون الرصيد":""}
+
+add BUTTONS ["إلغاء","حفظ"]
+
+add TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | إضافة حساب | اسم الحساب* | رقم الحساب | حساب رئيسي | العملة | الشركة* | نوع الجذر | — | نوع التقرير | — | الحساب الأب* | نوع الحساب | يجب أن يكون الرصيد | إلغاء | حفظ
+
+ASSET AccountDetailsView-6hCZFIL8.js
+
+ASSET useAccounts-C-o3wRCC.js
+
+API 200 get_account_details?name=QA-PE Adv Received - AIG&_=1796044646060 => {"message":{"status":200,"message":"fetch account details successfully","data":{"name":"QA-PE Adv Received - AIG","owner":"Administrator","creation":"2026-11-26 13:48:41.218461","modified":"2026-11-26 13:48:41.218461","modified_by":"Administrator","docstatus":0,"idx":0,"disabled":0,"account_name":"QA-PE Adv Received","account_number":null,"is_group":0,"company":"Azzrk Influencer Group","root_type":"Asset","report_type":"Balance Sheet","account_currency":"SAR","parent_account":"1200 - Current Assets - الأصول المتداولة - AIG","account_category":null,"account_type":"Receivable","tax_rate":0.0,"freeze_account":"No","balance_must_be":"","lft":3485,"rgt":3486,"old_parent":"1200 - Current Assets - الأصول المتداولة - AIG","include_in_gross":0,"doctype":"Account","is_root":false,"can_freeze_account":false,"has_children":false,"has_ledger_entries":false}}}
+
+API 200 get_parent_account_options?company=Azzrk Influencer Group&exclude=QA-PE Adv Received - AIG&_=1796044646061 => {"message":{"status":200,"message":"fetch parent account options successfully","data":[{"name":"1000 - Assets - الاصول - AIG","account_name":"Assets - الاصول","account_number":"1000","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1200 - Current Assets - الأصول المتداولة - AIG","account_name":"Current Assets - الأصول المتداولة","account_number":"1200","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1220 - Bank Accounts - AIG","account_name":"Bank Accounts","account_number":"1220","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1221 - سعودي - AIG","account_name":"سعودي","account_number":"1221","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1223 - منصات دفع - AIG","account_name":"منصات دفع","account_number":"1223","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1224 - اردني - AIG","account_name":"اردني","account_number":"1224","root_type":"Asset","report_type":"Balance Sheet"},{"name":"مصري - AIG","account_name":"مصري","account_number":null,"root_type":"Asset","report_type":"Balance Sheet"},{"name":"1230 - Cash In Hand - AIG"
+
+API 200 get_parent_account_options?company=Azzrk Influencer Group&exclude=QA-PE Adv Received - AIG&_=1796044646063 => {"message":{"status":200,"message":"fetch parent account options successfully","data":[{"name":"1000 - Assets - الاصول - AIG","account_name":"Assets - الاصول","account_number":"1000","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1200 - Current Assets - الأصول المتداولة - AIG","account_name":"Current Assets - الأصول المتداولة","account_number":"1200","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1220 - Bank Accounts - AIG","account_name":"Bank Accounts","account_number":"1220","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1221 - سعودي - AIG","account_name":"سعودي","account_number":"1221","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1223 - منصات دفع - AIG","account_name":"منصات دفع","account_number":"1223","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1224 - اردني - AIG","account_name":"اردني","account_number":"1224","root_type":"Asset","report_type":"Balance Sheet"},{"name":"مصري - AIG","account_name":"مصري","account_number":null,"root_type":"Asset","report_type":"Balance Sheet"},{"name":"1230 - Cash In Hand - AIG"
+
+ledger-details https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/QA-PE%20Adv%20Received%20-%20AIG
+
+ledger-details FIELDS {"اسم الحساب":"QA-PE Adv Received","رقم الحساب":"—","العملة":"ريال سعودي (SAR)","الشركة":"Azzrk Influencer Group","نوع الجذر":"الأصول","نوع التقرير":"الميزانية العمومية","الحساب الأب":"1200 - Current Assets - الأصول المتداولة - AIG","نوع الحساب":"مدينون","مجمد":"لا","يجب أن يكون الرصيد":""}
+
+ledger-details BUTTONS ["عرض","الإجراءات","إلغاء","حفظ"]
+
+ledger-details TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | تفاصيل الحساب | مفعل | عرض | الإجراءات | اسم الحساب | QA-PE Adv Received | رقم الحساب | — | حساب رئيسي | العملة | الشركة | Azzrk Influencer Group | نوع الجذر | الأصول | نوع التقرير | الميزانية العمومية | الحساب الأب* | نوع الحساب | مجمد | لا يغيّر هذا الحقل إلا الدور المسموح له بتعديل قيود الحسابات المجمدة في إعدادات الشركة. | يجب أن يكون الرصيد | معطل | إلغاء | حفظ
+
+  1 passed (1.2m)
