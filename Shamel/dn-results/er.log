@@ -1,0 +1,207 @@
+
+Running 6 tests using 1 worker
+
+[1/6] [chromium] › Shamel\dn-editrow.spec.ts:31:5 › R1 quantity, UOM and picked qty inside the popup
+  1) [chromium] › Shamel\dn-editrow.spec.ts:31:5 › R1 quantity, UOM and picked qty inside the popup 
+
+    Error: ER-04 Picked Qty is read-only before picking starts disabled=false
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:41:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R1-quantity-UOM-and-picked-qty-inside-the-popup-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R1-quantity-UOM-and-picked-qty-inside-the-popup-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out4\dn-editrow-R1-quantity-UOM-and-picked-qty-inside-the-popup-chromium\error-context.md
+
+
+[2/6] [chromium] › Shamel\dn-editrow.spec.ts:50:5 › R2 Cancel discards, reopening shows saved values
+[3/6] [chromium] › Shamel\dn-editrow.spec.ts:61:5 › R3 pricing section
+  2) [chromium] › Shamel\dn-editrow.spec.ts:61:5 › R3 pricing section ──────────────────────────────
+
+    Error: ER-13 Pricing shows Price List Rate, Discount %, Discount Amount, Rate and Amount missing: نسبة الخصم, المعدل
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:71:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R3-pricing-section-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R3-pricing-section-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out4\dn-editrow-R3-pricing-section-chromium\error-context.md
+
+
+[4/6] [chromium] › Shamel\dn-editrow.spec.ts:74:5 › R4 accounting section and item tax rate
+  3) [chromium] › Shamel\dn-editrow.spec.ts:74:5 › R4 accounting section and item tax rate ─────────
+
+    Error: ER-17 Item Tax Rate placeholder is translated in the Arabic interface Enter Item Tax Rate
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:80:7
+
+    Error: ER-18 Item Tax Rate accepts numbers only x7y
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:81:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R4-accounting-section-and-item-tax-rate-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R4-accounting-section-and-item-tax-rate-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out4\dn-editrow-R4-accounting-section-and-item-tax-rate-chromium\error-context.md
+
+
+[5/6] [chromium] › Shamel\dn-editrow.spec.ts:84:5 › R5 change and delete the item of an added row (sheet row 19)
+  4) [chromium] › Shamel\dn-editrow.spec.ts:84:5 › R5 change and delete the item of an added row (sheet row 19) 
+
+    Error: ER-19 The item of a row can be changed from the popup and the table follows locked=false ["صنف=PW-PS-ITEM-A","المستودع=Stores - E","0=2","تلقائي=2","0="]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:92:7
+
+    Error: ER-20 A selected row can be deleted delete button=0 rows left=1
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:97:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R5-change-and-d-69c14--an-added-row-sheet-row-19--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R5-change-and-d-69c14--an-added-row-sheet-row-19--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out4\dn-editrow-R5-change-and-d-69c14--an-added-row-sheet-row-19--chromium\error-context.md
+
+
+[6/6] [chromium] › Shamel\dn-editrow.spec.ts:101:5 › R6 Item Information read-only fields and description
+  5) [chromium] › Shamel\dn-editrow.spec.ts:101:5 › R6 Item Information read-only fields and description 
+
+    Error: ER-21 Item Group shows the item group (Services) مجموعة الأصناف - اسم الصنف PW-PS-ITEM-A 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-editrow.spec.ts:103:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R6-Item-Informa-866bd-only-fields-and-description-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out4\dn-editrow-R6-Item-Informa-866bd-only-fields-and-description-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out4\dn-editrow-R6-Item-Informa-866bd-only-fields-and-description-chromium\error-context.md
+
+
+  5 failed
+    [chromium] › Shamel\dn-editrow.spec.ts:31:5 › R1 quantity, UOM and picked qty inside the popup ─
+    [chromium] › Shamel\dn-editrow.spec.ts:61:5 › R3 pricing section ───────────────────────────────
+    [chromium] › Shamel\dn-editrow.spec.ts:74:5 › R4 accounting section and item tax rate ──────────
+    [chromium] › Shamel\dn-editrow.spec.ts:84:5 › R5 change and delete the item of an added row (sheet row 19) 
+    [chromium] › Shamel\dn-editrow.spec.ts:101:5 › R6 Item Information read-only fields and description 
+  1 passed (4.3m)

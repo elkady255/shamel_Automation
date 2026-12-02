@@ -1,0 +1,16 @@
+{"id":"DNA-194","text":"Serial No accepts a valid serial number","ok":true,"detail":"QADN91050-S1","known":""}
+{"id":"DNA-195","text":"Enter creates a new line for the next serial number","ok":true,"detail":"\"QADN91050-S1\\nQADN91050-S2\"","known":""}
+{"id":"DNA-198","text":"Serial No stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNA-196","text":"Serial No of 2 characters shows a minimum length error (min 3)","ok":true,"detail":"الرقم التسلسلي والتشغيلة اختيار الرقم التسلسلي/رقم التشغيلة حزمة الرقم التسلسلي والتشغيلة استخدام حقول الرقم التسلسلي/التشغيلة الرقم التسلسلي يجب أن يتكون الرقم التسلسلي من 3 أحرف على الأقل 2/500 رقم ","known":""}
+{"id":"DNA-199","text":"invalid characters typed","ok":null,"detail":"<b>@@##"}
+{"id":"DNA-202","text":"Batch No lists only the batches of this item","ok":true,"detail":"1 offered, 1 real batches; first: QADNB91050-0001","known":""}
+{"id":"DNA-204","text":"batch field text","ok":null,"detail":"رقم التشغيلة حزمة الرقم التسلسلي والتشغيلة استخدام حقول الرقم التسلسلي/التشغيلة الرقم التسلسلي 0/500 رقم التشغيلة المحاس"}
+{"id":"DNA-185","text":"cannot be run: the server refuses to switch off \"Enable serial and batch no for item\" because serial / batch records exist (message: cannot deactivate it, records exist)","ok":null,"detail":""}
+{"id":"DNA-186a","text":"serial section text with the option on","ok":null,"detail":"الرقم التسلسلي والتشغيلة اختيار الرقم التسلسلي/رقم التشغيلة حزمة الرقم التسلسلي والتشغيلة استخدام حقول الرقم التسلسلي/التشغيلة الرقم التسلسلي 0/500 رقم التشغيلة المحاسبة حساب المصروفات معدل ضريبة الصنف مركز التكلفة المشروع حفظ إلغاء"}
+{"id":"DNA-186","text":"Pick Serial / Batch No button is displayed when the option is on","ok":true,"detail":"buttons in pop-up: معلومات الصنف | المستودع والكمية | التسعير | الضرائب والمبالغ | الوزن والجودة | المراجع | الرقم التسلسلي والتشغيلة | اختيار الرقم التسلسلي/رقم التشغيلة | المحاسبة | حفظ | إلغاء","known":""}
+{"id":"DNA-191a","text":"bundle field","ok":null,"detail":"count=1"}
+{"id":"DNA-193","text":"With \"Use Serial No / Batch Fields\" on, the Serial No text area is shown","ok":true,"detail":"textareas=2","known":""}
+{"id":"DNA-192","text":"With it on, the picker button and the bundle field are hidden","ok":false,"detail":"الرقم التسلسلي والتشغيلة اختيار الرقم التسلسلي/رقم التشغيلة حزمة الرقم التسلسلي والتشغيلة استخدام حقول الرقم التسلسلي/التشغيلة الرقم التسلسلي 0/500 رقم التشغيلة المحاسبة حساب المصروفات معدل ضريبة الصنف مركز التكلفة المشروع حفظ إلغاء","known":""}
+{"id":"SB4","text":"visibility before / after ticking the checkbox","ok":null,"detail":"checkbox was false; before={\"picker\":true,\"bundle\":true,\"serial\":true,\"batch\":true} after={\"picker\":true,\"bundle\":true,\"serial\":true,\"batch\":true}"}
+{"id":"DNA-192","text":"Ticking \"Use Serial No / Batch Fields\" hides the picker button and the bundle field","ok":false,"detail":"after={\"picker\":true,\"bundle\":true,\"serial\":true,\"batch\":true}","known":""}
+{"id":"DNA-193","text":"Serial No / Batch No fields are hidden while the checkbox is unticked","ok":false,"detail":"checkbox state at start=false; serial text area shown before ticking=true","known":""}

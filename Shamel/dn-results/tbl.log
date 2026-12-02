@@ -1,0 +1,429 @@
+
+Running 5 tests using 1 worker
+
+[1/5] [chromium] › Shamel\dn-tables.spec.ts:44:5 › T1 items table Settings popup (TC-DNA-104..114)
+  1) [chromium] › Shamel\dn-tables.spec.ts:44:5 › T1 items table Settings popup (TC-DNA-104..114) ──
+
+    Error: DNA-105 Column width default is 3 (SRS) ["260","280","200","420","460"]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:50:7
+
+    Error: DNA-109 Column width stops at 3 characters 123456
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:53:7
+
+    Error: DNA-107 Empty column width is rejected with a message 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:56:7
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('.qr-dialog:visible, .base-modal:visible, [role=dialog]:visible').last().locator('input[type=text]:visible').first()
+
+
+      38 | }
+      39 | const taxTable = (p: Page) => main(p).locator('table:visible').last();
+    > 40 | const typeIn = async (p: Page, loc: Locator, v: string) => { await loc.click(); await loc.fill(''); if (v) await loc.pressSequentially(v, { delay: 15 }); await loc.press('Tab'); await w(p, 500); return loc.inputValue(); };
+         |                                                                        ^
+      41 | const listOf = async (p: Page, loc: Locator, q = '') => { await loc.click(); if (q) await loc.fill(q); await w(p, 2500); const o = (await p.getByRole('option').allInnerTexts()).map((s) => s.trim()).filter(Boolean); await p.keyboard.press('Escape'); await w(p, 400); return o; };
+      42 | const val = (p: Page, label: string) => main(p).locator('label').filter({ hasText: label }).first().locator('xpath=ancestor::div[.//input][1]').locator('input').first();
+      43 |
+        at typeIn (c:\Playwright_Automation\Shamel\dn-tables.spec.ts:40:72)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:57:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T1-items-table-Settings-popup-TC-DNA-104-114--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T1-items-table-Settings-popup-TC-DNA-104-114--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out6\dn-tables-T1-items-table-Settings-popup-TC-DNA-104-114--chromium\error-context.md
+
+
+[2/5] [chromium] › Shamel\dn-tables.spec.ts:69:5 › T2 items rows: item, duplicates, quantities, delete (TC-DNA-072..098)
+  2) [chromium] › Shamel\dn-tables.spec.ts:69:5 › T2 items rows: item, duplicates, quantities, delete (TC-DNA-072..098) 
+
+    Error: DNA-088 Qty 0 is rejected with a message about the quantity on Save تحذير يرجى إكمال جميع الحقول المطلوبة وإصلاح الأخطاء المميزة قبل الحفظ. 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:78:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T2-items-rows-it-db7d0-ties-delete-TC-DNA-072-098--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T2-items-rows-it-db7d0-ties-delete-TC-DNA-072-098--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out6\dn-tables-T2-items-rows-it-db7d0-ties-delete-TC-DNA-072-098--chromium\error-context.md
+
+
+[3/5] [chromium] › Shamel\dn-tables.spec.ts:97:5 › T3 taxes table (TC-DNA-213..237)
+  3) [chromium] › Shamel\dn-tables.spec.ts:97:5 › T3 taxes table (TC-DNA-213..237) ─────────────────
+
+    Error: DNA-216 A disabled Shipping Rule is not offered offered=["s","test data","قاعدة شحن للتيست","قاعدى شحن جديدة"] disabled=["قاعدة شحن للتيست","قاعدى شحن جديدة"]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:105:7
+
+    Error: DNA-217 Incoterm and Named Place are hidden (SRS) Incoterm label is shown on the screen
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:106:51
+
+    Error: DNA-222b Account Head offers tax accounts only offered يوليوس رمزي | s | Assets - الأصول / tax accounts exist: 1
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:113:7
+
+    Error: DNA-227 Tax Rate stops at 100 characters 120
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:120:7
+
+    Error: DNA-229 On Net Total 15% of 200 = 30 in the Amount column ["على صافي الإجمالي","QA-PE WHT","15","","",""]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:123:7
+
+    Error: DNA-273 Total Taxes and Charges shows 30 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:125:7
+
+    Error: DNA-274 Grand Total = Net Total + Taxes = 230 grand=
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:127:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T3-taxes-table-TC-DNA-213-237--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T3-taxes-table-TC-DNA-213-237--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out6\dn-tables-T3-taxes-table-TC-DNA-213-237--chromium\error-context.md
+
+
+[4/5] [chromium] › Shamel\dn-tables.spec.ts:134:5 › T4 tax row Edit popup (TC-DNA-238..259)
+  4) [chromium] › Shamel\dn-tables.spec.ts:134:5 › T4 tax row Edit popup (TC-DNA-238..259) ─────────
+
+    Error: DNA-251 مضمنة exists in the pop-up إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:149:9
+
+    Error: DNA-252 مدفوع exists in the pop-up إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:149:9
+
+    Error: DNA-253 قالب ضريبة الصنف exists in the pop-up إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:149:9
+
+    Error: DNA-254 ضريبة الاستقطاع exists in the pop-up إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:149:9
+
+    Error: DNA-258 إعادة حساب exists in the pop-up إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:149:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T4-tax-row-Edit-popup-TC-DNA-238-259--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T4-tax-row-Edit-popup-TC-DNA-238-259--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out6\dn-tables-T4-tax-row-Edit-popup-TC-DNA-238-259--chromium\error-context.md
+
+
+[5/5] [chromium] › Shamel\dn-tables.spec.ts:158:5 › T5 taxes table Settings and totals / additional discount (TC-DNA-260..290)
+  5) [chromium] › Shamel\dn-tables.spec.ts:158:5 › T5 taxes table Settings and totals / additional discount (TC-DNA-260..290) 
+
+    Error: DNA-260 The taxes table has its own Settings button buttons=1
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:161:7
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').getByPlaceholder('اختر').last()
+        - locator resolved to <input value="" type="text" role="combobox" aria-controls="" class="cs-input" data-v-29b1decf="" autocomplete="false" aria-expanded="false" aria-disabled="false" aria-autocomplete="list" placeholder="اختر المصدر"/>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is not visible
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is not visible
+        - retrying click action
+          - waiting 100ms
+        28 × waiting for element to be visible, enabled and stable
+           - element is not visible
+         - retrying click action
+           - waiting 500ms
+
+
+      39 | const taxTable = (p: Page) => main(p).locator('table:visible').last();
+      40 | const typeIn = async (p: Page, loc: Locator, v: string) => { await loc.click(); await loc.fill(''); if (v) await loc.pressSequentially(v, { delay: 15 }); await loc.press('Tab'); await w(p, 500); return loc.inputValue(); };
+    > 41 | const listOf = async (p: Page, loc: Locator, q = '') => { await loc.click(); if (q) await loc.fill(q); await w(p, 2500); const o = (await p.getByRole('option').allInnerTexts()).map((s) => s.trim()).filter(Boolean); await p.keyboard.press('Escape'); await w(p, 400); return o; };
+         |                                                                     ^
+      42 | const val = (p: Page, label: string) => main(p).locator('label').filter({ hasText: label }).first().locator('xpath=ancestor::div[.//input][1]').locator('input').first();
+      43 |
+      44 | test('T1 items table Settings popup (TC-DNA-104..114)', async ({ page }) => {
+        at listOf (c:\Playwright_Automation\Shamel\dn-tables.spec.ts:41:69)
+        at c:\Playwright_Automation\Shamel\dn-tables.spec.ts:170:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T5-taxes-table-S-28884-al-discount-TC-DNA-260-290--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out6\dn-tables-T5-taxes-table-S-28884-al-discount-TC-DNA-260-290--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out6\dn-tables-T5-taxes-table-S-28884-al-discount-TC-DNA-260-290--chromium\error-context.md
+
+
+  5 failed
+    [chromium] › Shamel\dn-tables.spec.ts:44:5 › T1 items table Settings popup (TC-DNA-104..114) ───
+    [chromium] › Shamel\dn-tables.spec.ts:69:5 › T2 items rows: item, duplicates, quantities, delete (TC-DNA-072..098) 
+    [chromium] › Shamel\dn-tables.spec.ts:97:5 › T3 taxes table (TC-DNA-213..237) ──────────────────
+    [chromium] › Shamel\dn-tables.spec.ts:134:5 › T4 tax row Edit popup (TC-DNA-238..259) ──────────
+    [chromium] › Shamel\dn-tables.spec.ts:158:5 › T5 taxes table Settings and totals / additional discount (TC-DNA-260..290) 

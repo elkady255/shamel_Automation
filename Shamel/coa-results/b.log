@@ -1,0 +1,162 @@
+
+Running 7 tests using 1 worker
+
+[1/7] [chromium] › Shamel\coa-b-details.spec.ts:76:5 › B04 update name and number pop-up
+[2/7] [chromium] › Shamel\coa-b-details.spec.ts:117:5 › B05 convert between group and ledger
+  1) [chromium] › Shamel\coa-b-details.spec.ts:117:5 › B05 convert between group and ledger ────────
+
+    Error: B05-1 Ledger with an Account Type cannot become a group (message shown) لا يمكن التحويل لا يمكن التحويل إلى حساب رئيسي لأن نوع الحساب محدد. امسح نوع الحساب أولاً.
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-b-details.spec.ts:119:7
+
+    Error: B05-5 A group with a child cannot become a ledger (message shown) لا يمكن التحويل لا يمكن تحويله إلى حساب فرعي لأن تحته حسابات فرعية.
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-b-details.spec.ts:129:7
+
+    Error: B05-6 A group with several children cannot become a ledger لا يمكن التحويل لا يمكن تحويله إلى حساب فرعي لأن تحته حسابات فرعية.
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-b-details.spec.ts:132:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out\coa-b-details-B05-convert-between-group-and-ledger-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out\coa-b-details-B05-convert-between-group-and-ledger-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out\coa-b-details-B05-convert-between-group-and-ledger-chromium\error-context.md
+
+
+[3/7] [chromium] › Shamel\coa-b-details.spec.ts:146:5 › B06 parent account on details
+[4/7] [chromium] › Shamel\coa-b-details.spec.ts:166:5 › B07 disabled
+  2) [chromium] › Shamel\coa-b-details.spec.ts:166:5 › B07 disabled ────────────────────────────────
+
+    Error: B07-4 An enabled QA account is offered in a new Journal Entry []
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-b-details.spec.ts:178:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out\coa-b-details-B07-disabled-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out\coa-b-details-B07-disabled-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out\coa-b-details-B07-disabled-chromium\error-context.md
+
+
+[5/7] [chromium] › Shamel\coa-b-details.spec.ts:184:5 › B08 toolbar actions on a QA account
+[6/7] [chromium] › Shamel\coa-b-details.spec.ts:197:5 › B09 delete: confirmation, cancel and linked group
+[7/7] [chromium] › Shamel\coa-b-details.spec.ts:212:5 › B10 predefined root account (read only, nothing is saved or deleted)
+  3) [chromium] › Shamel\coa-b-details.spec.ts:212:5 › B10 predefined root account (read only, nothing is saved or deleted) 
+
+    Error: B10-3 Delete is not displayed for a root account delete icon shown in the toolbar (not pressed)
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-b-details.spec.ts:217:7
+
+    Error: B10-4 Editing actions are not offered for a root account عرض | الإجراءات | تحديث اسم ورقم الحساب
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-b-details.spec.ts:219:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out\coa-b-details-B10-predefin-ae369-othing-is-saved-or-deleted--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out\coa-b-details-B10-predefin-ae369-othing-is-saved-or-deleted--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out\coa-b-details-B10-predefin-ae369-othing-is-saved-or-deleted--chromium\error-context.md
+
+
+  3 failed
+    [chromium] › Shamel\coa-b-details.spec.ts:117:5 › B05 convert between group and ledger ─────────
+    [chromium] › Shamel\coa-b-details.spec.ts:166:5 › B07 disabled ─────────────────────────────────
+    [chromium] › Shamel\coa-b-details.spec.ts:212:5 › B10 predefined root account (read only, nothing is saved or deleted) 
+  4 passed (10.6m)

@@ -1,0 +1,372 @@
+
+Running 4 tests using 1 worker
+
+[1/4] [chromium] › Shamel\dn-general.spec.ts:52:5 › G1 billing address and contact fall back (TC-DNG-003..022)
+  1) [chromium] › Shamel\dn-general.spec.ts:52:5 › G1 billing address and contact fall back (TC-DNG-003..022) 
+
+    Error: DNG-004 Customer with a primary billing address: it is filled automatically billing="" (expected the primary address QA-DN A-primary 939534)
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:55:7
+
+    Error: DNG-015 Contact Person is filled from the primary contact contact=""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:56:7
+
+    Error: DNG-003 The billing address list shows this customer addresses only 90 options: _EGS Test Co Head Office-Billing | _EGS Test Elsewhere-Billing | _ZATCA Engine Buyer-Billing | _ZATCA Invoice Buyer Address-Billing
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:58:7
+
+    Error: DNG-014 Contact Person lists only this customer contacts 20 options: ُ | ‎ ابو نايف | ‎ ابو همام سليمان | ‎ تركي ‎
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:60:7
+
+    Error: DNG-008 The automatic billing address can be replaced 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:66:34
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G1-billing-addr-e3f36-t-fall-back-TC-DNG-003-022--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G1-billing-addr-e3f36-t-fall-back-TC-DNG-003-022--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out8\dn-general-G1-billing-addr-e3f36-t-fall-back-TC-DNG-003-022--chromium\error-context.md
+
+
+[2/4] [chromium] › Shamel\dn-general.spec.ts:70:5 › G2 fallbacks when nothing is marked primary, and a customer with no address (TC-DNG-005..007, 016..019, 037..042)
+  2) [chromium] › Shamel\dn-general.spec.ts:70:5 › G2 fallbacks when nothing is marked primary, and a customer with no address (TC-DNG-005..007, 016..019, 037..042) 
+
+    Error: DNG-006 Billing address falls back to the latest created address when none is primary billing=""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:73:7
+
+    Error: DNG-017 Contact Person falls back to the latest created contact contact=""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:74:7
+
+    Error: DNG-026 Shipping address is filled automatically (the one marked as shipping address, else the primary) shipping="" expected QA-DN A-ship 939534
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:80:7
+
+    Error: DNG-027 Shipping address falls back to the latest created address shipping=""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:82:56
+
+    Error: DNG-037 Company address is filled (latest created company address) company address=""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:84:7
+
+    Error: DNG-041 Company Contact Person is filled company contact=""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:85:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G2-fallbacks-wh-9cb9d-NG-005-007-016-019-037-042--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G2-fallbacks-wh-9cb9d-NG-005-007-016-019-037-042--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out8\dn-general-G2-fallbacks-wh-9cb9d-NG-005-007-016-019-037-042--chromium\error-context.md
+
+
+[3/4] [chromium] › Shamel\dn-general.spec.ts:91:5 › G3 terms and conditions (TC-DNG-044..057)
+  3) [chromium] › Shamel\dn-general.spec.ts:91:5 › G3 terms and conditions (TC-DNG-044..057) ───────
+
+    Error: DNG-045 Choosing a Terms template fills the content with its text template="dsfsdfsdf" content="dsfsdfsdf" real text="sdfsdfsdffdjkgnjfkdlg"
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:101:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G3-terms-and-conditions-TC-DNG-044-057--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G3-terms-and-conditions-TC-DNG-044-057--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out8\dn-general-G3-terms-and-conditions-TC-DNG-044-057--chromium\error-context.md
+
+
+[4/4] [chromium] › Shamel\dn-general.spec.ts:104:5 › G4 More Info tab (TC-DNM-001..051)
+  4) [chromium] › Shamel\dn-general.spec.ts:104:5 › G4 More Info tab (TC-DNM-001..051) ─────────────
+
+    Error: DNM-002 Status is a read-only label showing Draft value= disabled=false
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:107:7
+
+    Error: DNM-004 Status label is shown in Arabic (مسودة) in the Arabic interface shows ""
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:108:7
+
+    Error: DNM-006 Transporter offers only suppliers marked as transporters 18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:115:7
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').getByPlaceholder('أدخل رقم المركبة')
+        - locator resolved to <input type="text" maxlength="100" class="cd-input" data-v-89d446ea="" placeholder="أدخل رقم المركبة"/>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="option" tabindex="-1" class="cs-option" data-v-29b1decf="" aria-selected="false" data-state="unchecked" data-radix-vue-combobox-item="" id="radix-vue-combobox-option-v-129" aria-labelledby="radix-vue-combobox-item-v-128">MAT-DT-2026-00002</div> from <div role="listbox" data-state="open" data-v-29b1decf="" class="cs-dropdown" data-dismissable-layer="" id="radix-vue-combobox-content-v-16">…</div> subtree intercepts pointer events
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is visible, enabled and stable
+          - scrolling into view if needed
+          - done scrolling
+          - <div role="option" tabindex="-1" class="cs-option" data-v-29b1decf="" aria-selected="false" data-state="unchecked" data-radix-vue-combobox-item="" id="radix-vue-combobox-option-v-129" aria-labelledby="radix-vue-combobox-item-v-128">MAT-DT-2026-00002</div> from <div role="listbox" data-state="open" data-v-29b1decf="" class="cs-dropdown" data-dismissable-layer="" id="radix-vue-combobox-content-v-16">…</div> subtree intercepts pointer events
+        - retrying click action
+          - waiting 100ms
+        28 × waiting for element to be visible, enabled and stable
+           - element is visible, enabled and stable
+           - scrolling into view if needed
+           - done scrolling
+           - <div role="option" tabindex="-1" class="cs-option" data-v-29b1decf="" aria-selected="false" data-state="unchecked" data-radix-vue-combobox-item="" id="radix-vue-combobox-option-v-129" aria-labelledby="radix-vue-combobox-item-v-128">MAT-DT-2026-00002</div> from <div role="listbox" data-state="open" data-v-29b1decf="" class="cs-dropdown" data-dismissable-layer="" id="radix-vue-combobox-content-v-16">…</div> subtree intercepts pointer events
+         - retrying click action
+           - waiting 500ms
+
+
+      46 | const cont = (p: Page) => main(p).getByPlaceholder('اختر جهة الاتصال');
+      47 | const auto = (p: Page) => main(p).getByPlaceholder('تلقائي');
+    > 48 | const typeIn = async (p: Page, loc: Locator, v: string) => { await loc.click(); await loc.fill(''); if (v) await loc.pressSequentially(v, { delay: 12 }); await loc.press('Tab'); await w(p, 500); return loc.inputValue(); };
+         |                                                                        ^
+      49 | const listOf = async (p: Page, loc: Locator, q = '') => { await loc.click(); if (q) await loc.fill(q); await w(p, 2500); const o = (await p.getByRole('option').allInnerTexts()).map((s) => s.trim()).filter(Boolean); await p.keyboard.press('Escape'); await w(p, 400); return o; };
+      50 | const body = async (p: Page) => (await main(p).innerText()).replace(/\s+/g, ' ');
+      51 |
+        at typeIn (c:\Playwright_Automation\Shamel\dn-general.spec.ts:48:72)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:119:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out8\dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium\error-context.md
+
+
+  4 failed
+    [chromium] › Shamel\dn-general.spec.ts:52:5 › G1 billing address and contact fall back (TC-DNG-003..022) 
+    [chromium] › Shamel\dn-general.spec.ts:70:5 › G2 fallbacks when nothing is marked primary, and a customer with no address (TC-DNG-005..007, 016..019, 037..042) 
+    [chromium] › Shamel\dn-general.spec.ts:91:5 › G3 terms and conditions (TC-DNG-044..057) ────────
+    [chromium] › Shamel\dn-general.spec.ts:104:5 › G4 More Info tab (TC-DNM-001..051) ──────────────

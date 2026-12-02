@@ -1,17 +1,17 @@
-# Graph Report - Playwright_Automation  (2026-11-26)
+# Graph Report - Playwright_Automation  (2026-12-02)
 
 ## Corpus Check
-- 386 files · ~1,425,725 words
+- 505 files · ~1,599,767 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 68 file(s) not represented in the graph (top: .log 38, .jsonl 26, (none) 3)
+- Unclassified: 127 file(s) not represented in the graph (top: .log 78, .jsonl 44, (none) 3)
 
 ## Summary
-- 2485 nodes · 4313 edges · 226 communities (148 shown, 78 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 95 edges (avg confidence: 0.85)
+- 3733 nodes · 7185 edges · 293 communities (220 shown, 73 thin omitted)
+- Extraction: 86% EXTRACTED · 14% INFERRED · 0% AMBIGUOUS · INFERRED: 1036 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8017a242`
+- Built from commit: `25d12f15`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,26 +25,26 @@
 - StockReconciliationPage
 - @playwright/test
 - si-data.ts
-- sr-data.ts
-- srs-stock-ledger.spec.ts
+- cust-results/accounting-DWCislQM.js
+- setup
 - Browser Automation with playwright-cli
 - Browser Automation with playwright-cli
-- ps-data.ts
+- code
 - 3. Heal
 - ItemFormPage
 - PackingSlipPage
 - steps
 - Browser Session Management
 - Browser Session Management
-- srs-quality-inspection-list.spec.ts
+- srs-si-acc-f-lifecycle.spec.ts
 - srs-coupon-code.spec.ts
 - dn-data.ts
 - srs-quality-inspection-add.spec.ts
 - build_si_case_status.py
 - Tracing
-- qt-api.ts
+- setup
 - Agent steps
-- si-ui.ts
+- srs-si-acc-k-edit-delete.spec.ts
 - pr-probe5.spec.ts
 - Running Custom Playwright Code
 - 3. Heal
@@ -107,7 +107,7 @@
 - Driving the app over MCP
 - Auth, API Testing, Mocking, Visual Checks
 - SHAMEL_QualityInspection_Test_Cases_EN_423d8cff.md
-- qt-probe19.spec.ts
+- srs-stock-reconciliation-details.spec.ts
 - pr-probe.spec.ts
 - qt-probe22.spec.ts
 - qt-probe28.spec.ts
@@ -126,20 +126,22 @@
 - qt-probe29.spec.ts
 - qt-probe32.spec.ts
 - qt-probe.spec.ts
-- st-probe2.spec.ts
+- wait
 - st-probe9.spec.ts
-- Attaching Screenshots and Videos to Pull Requests
+- n
 - qt-api.ts
-- 1. Planning
-- Attaching Screenshots and Videos to Pull Requests
+- accounting-DWCislQM.js
+- main
 - Page Objects and Fixtures
 - eslint-plugin-playwright
 - playwright
 - pr-probe6.spec.ts
 - pe-flow.ts
 - prec-results/build-cases.js
-- ref_fs
-- srs-landed-cost-add-api.spec.ts
+- setup
+- je-ui.ts
+- setup
+- setup
 - pe-c-advanced.spec.ts
 - e2e
 - SHAMEL_Bin_Test_Cases_EN_e038332a.md
@@ -176,11 +178,11 @@
 - SRS-Accounting-Sales-Invoice.md
 - so3-probe8.spec.ts
 - so3-probe9.spec.ts
-- Cookies
+- LeadDetailsView-CxgJ2Gwn.js
 - Playwright Tester
 - bo-probe5.spec.ts
 - bo-probe6.spec.ts
-- srs-accounting.spec.ts
+- AccountDetailsView-6hCZFIL8.js
 - si2-probe14.spec.ts
 - so3-probe10.spec.ts
 - so3-probe4.spec.ts
@@ -192,7 +194,7 @@
 - si2-probe9.spec.ts
 - so3-probe11.spec.ts
 - so3-probe5.spec.ts
-- pe-f-advance.spec.ts
+- setup
 - si2-probe11.spec.ts
 - si2-probe12.spec.ts
 - si2-probe13.spec.ts
@@ -211,61 +213,130 @@
 - so3-probe6.spec.ts
 - so3-probe7.spec.ts
 - so3-probe.spec.ts
-- Session Storage
+- setup
 - bo-probe.spec.ts
 - pe-a-form.spec.ts
 - si2-probe6.spec.ts
 - si7-inventory.spec.ts
 - so5-fill.spec.ts
 - so-probe2.spec.ts
-- 2. Generate
-- Attaching to a Running Browser
-- so4-dump2.spec.ts
-- so-probe.spec.ts
-- Storage State
+- OpportunityDetailsView-CbxgJnXb.js
+- setup
+- si-ui.ts
+- dn-general.spec.ts
+- setup
 - SHAMEL_SalesInvoice_Test_Cases_EN_executed_52ff66e1.md
-- bo-probe7.spec.ts
-- prec-a-header.spec.ts
+- je-add.spec.ts
+- CustomersView-B6LFOtb3.js
 - build_account_cases.py
-- render-check.cjs
+- pe-ui.ts
+- coa-ui.ts
+- wait
+- SRS-Accounting-Journal-Entry.md
+- le
+- pe-d-tds-fx.spec.ts
+- coa-d-tree.spec.ts
+- je-results/build-cases.js
+- prec-e-reconcile.spec.ts
 - { CO, REC, PAY_DEFAULT, PAY, ITEM, CC, today, daysAgo }
+- setup
+- dn-sheet.spec.ts
+- prec-f-supplier-usd.spec.ts
+- SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Chart of Accounts (tree)
+- coa-c-list.spec.ts
+- coa-e-extra.spec.ts
+- coa-f-retry.spec.ts
+- prec-c-tables.spec.ts
+- coa-c-list-C01-search-selection-and-action-bar-chromium/error-context.md
+- coa-c-list-C02-bulk-Edit-pop-up-chromium/error-context.md
+- coa-c-list-C03-bulk-edit-of-two-accounts-chromium/error-context.md
+- coa-c-list-C04-export-assign-tags-print-chromium/error-context.md
+- coa-e-extra-E01-assign-tag-and-attach-on-a-QA-account-chromium/error-context.md
+- coa-e-extra-E02-switch-state-after-a-refused-conversion-chromium/error-context.md
+- dn-tables.spec.ts
+- Or
+- st-probe2.spec.ts
+- je
+- Jn
+- He
+- cust-add.spec.ts
+- Commands
+- an
+- setup
+- Ut
+- Cookies
+- O
+- dn-editrow.spec.ts
+- bt
+- Local Storage
+- تصميم أذون التسليم (Delivery Note) - نص مستخرج من ملف التصميم
+- a
+- e
+- SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Customer (list pop-up and Add Customer)
+- cust-add-F3-website-and-additional-details-nothing-saved--chromium/error-context.md
+- cust-add-F5-supplier-numbers-table-nothing-saved--chromium/error-context.md
+- cust-add-F6-save-a-customer-with-every-field-chromium/error-context.md
+- cust-add-F8-customer-form-opened-from-a-Lead-not-saved--chromium/error-context.md
+- Attaching Screenshots and Videos to Pull Requests
+- 2. Generate
+- coa-b-details.spec.ts
+- srs-si-acc-b-items.spec.ts
+- v
+- dn-so.spec.ts
+- daysAgo
+- pe-b-e2e.spec.ts
+- pe-f-advance.spec.ts
+- dn-sheet-H8-taxes-table-Add-Tax--chromium/error-context.md
+- dn-sheet-H9-future-posting-date-chromium/error-context.md
+- dn-editrow-R1-quantity-UOM-and-picked-qty-inside-the-popup-chromium/error-context.md
+- dn-editrow-R3-pricing-section-chromium/error-context.md
+- dn-editrow-R4-accounting-section-and-item-tax-rate-chromium/error-context.md
+- dn-editrow-R5-change-and-d-69c14--an-added-row-sheet-row-19--chromium/error-context.md
+- dn-editrow-R6-Item-Informa-866bd-only-fields-and-description-chromium/error-context.md
+- dn-tables-T4-tax-row-Edit-popup-TC-DNA-238-259--chromium/error-context.md
+- dn-tables-T5-taxes-table-S-28884-al-discount-TC-DNA-260-290--chromium/error-context.md
+- dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium/error-context.md
+- dn-so-SO2-Get-Items-TC-DNA-306-310--chromium/error-context.md
+- so4-dump2.spec.ts
+- si2-probe7.spec.ts
+- so4-dump.spec.ts
 
 ## God Nodes (most connected - your core abstractions)
-1. `@playwright/test` - 269 edges
-2. `api` - 96 edges
-3. `wait()` - 63 edges
-4. `main()` - 55 edges
-5. `press()` - 40 edges
-6. `code()` - 36 edges
-7. `seed()` - 36 edges
-8. `recorder()` - 35 edges
-9. `combo()` - 26 edges
-10. `QualityInspectionPage` - 26 edges
+1. `@playwright/test` - 311 edges
+2. `api` - 107 edges
+3. `setup()` - 97 edges
+4. `setup()` - 87 edges
+5. `setup()` - 79 edges
+6. `setup()` - 78 edges
+7. `setup()` - 68 edges
+8. `setup()` - 65 edges
+9. `wait()` - 63 edges
+10. `main()` - 55 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `The browser fixture (browser only)` --references--> `json()`  [INFERRED]
   .claude/skills/e2e/references/writing-tests.md → Shamel/helpers/api.ts
-- `receipt()` --calls--> `today()`  [EXTRACTED]
-  Shamel/srs-item-tracking-lock.spec.ts → Shamel/helpers/ps-data.ts
-- `t()` --calls--> `post()`  [EXTRACTED]
-  Shamel/bo-probe7.spec.ts → Shamel/helpers/qt-api.ts
-- `draftDN()` --calls--> `code()`  [EXTRACTED]
-  Shamel/helpers/dn-data.ts → Shamel/helpers/ps-data.ts
-- `draftDN()` --calls--> `customer()`  [EXTRACTED]
-  Shamel/helpers/dn-data.ts → Shamel/helpers/ps-data.ts
+- `V()` --indirect_call--> `C()`  [INFERRED]
+  Shamel/cust-results/CustomersView-B6LFOtb3.js → Shamel/cust-results/useLeads-D2OG5TlQ.js
+- `setup()` --indirect_call--> `H()`  [INFERRED]
+  Shamel/cust-results/LeadDetailsView-CxgJ2Gwn.js → Shamel/cust-results/useLeadContactsAddresses-Dp1gsqt_.js
+- `setup()` --indirect_call--> `z()`  [INFERRED]
+  Shamel/cust-results/LeadDetailsView-CxgJ2Gwn.js → Shamel/cust-results/useLeadContactsAddresses-Dp1gsqt_.js
+- `er()` --indirect_call--> `n()`  [INFERRED]
+  Shamel/coa-results/accounting-DWCislQM.js → Shamel/pe-d-tds-fx.spec.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (226 total, 78 thin omitted)
+## Communities (293 total, 73 thin omitted)
 
 ### Community 0 - "mr-data.ts"
 Cohesion: 0.08
 Nodes (22): addDays(), cancel(), COMPANY, CUSTOMER, GROUP_WAREHOUSE, ITEM_NAME, mr(), MrPurpose (+14 more)
 
 ### Community 2 - "DeliveryNotePage"
-Cohesion: 0.10
-Nodes (3): DeliveryNotePage, rowEl(), rowSelect()
+Cohesion: 0.09
+Nodes (4): DeliveryNotePage, LOAD, rowEl(), rowSelect()
 
 ### Community 3 - "QualityInspectionPage"
 Cohesion: 0.08
@@ -276,48 +347,48 @@ Cohesion: 0.06
 Nodes (35): Advanced: Multiple Cookies or Custom Options, Advanced: Multiple Operations, Authentication State Reuse, Clear All Cookies, Clear All localStorage, Clear sessionStorage, Common Patterns, Cookies (+27 more)
 
 ### Community 5 - "Local Storage"
-Cohesion: 0.12
-Nodes (16): Advanced: Multiple Operations, Authentication State Reuse, Clear All localStorage, Common Patterns, Delete Database, Delete Single Item, Get Single Value, IndexedDB (+8 more)
+Cohesion: 0.11
+Nodes (18): Authentication State Reuse, Clear sessionStorage, Common Patterns, Delete Database, Delete Single Item, Get Single Value, IndexedDB, List All sessionStorage Items (+10 more)
 
 ### Community 6 - "StockReconciliationPage"
 Cohesion: 0.08
 Nodes (16): A complete file, Actions, app, Contents, expect, Fixtures, Habits, Locators (+8 more)
 
 ### Community 7 - "@playwright/test"
-Cohesion: 0.08
-Nodes (8): @playwright/test, api, apiSession(), deleteItem(), ItemDoc, withSession(), TWC, txt
+Cohesion: 0.04
+Nodes (12): @playwright/test, api, apiSession(), deleteItem(), ItemDoc, withSession(), LOAD, TWC (+4 more)
 
 ### Community 8 - "si-data.ts"
-Cohesion: 0.16
-Nodes (21): COMPANY, ITEM_B, today(), advance(), BOOKS, cancel(), contractFields(), deliveryNote() (+13 more)
+Cohesion: 0.13
+Nodes (22): COMPANY, customer(), draftDN(), today(), WAREHOUSE, advance(), BOOKS, cancel() (+14 more)
 
-### Community 9 - "sr-data.ts"
-Cohesion: 0.09
-Nodes (21): WAREHOUSE, binQty(), books, entriesOf(), OTHER_WAREHOUSE, plainItem(), ACCOUNT, COST_CENTER (+13 more)
+### Community 9 - "cust-results/accounting-DWCislQM.js"
+Cohesion: 0.05
+Nodes (35): a(), bn(), ct(), dr(), dt(), er(), gr(), hn() (+27 more)
 
-### Community 10 - "srs-stock-ledger.spec.ts"
-Cohesion: 0.22
-Nodes (3): buttons(), clean(), LOAD
+### Community 10 - "setup"
+Cohesion: 0.07
+Nodes (35): at(), et(), ft(), it(), lt(), mt(), ot(), pt() (+27 more)
 
 ### Community 11 - "Browser Automation with playwright-cli"
 Cohesion: 0.13
 Nodes (15): Attaching screenshots and videos to pull requests, Browser Automation with playwright-cli, Browser Sessions, Example: Debugging with DevTools, Example: Form submission, Example: Interactive session, Example: Multi-tab workflow, Installation (+7 more)
 
 ### Community 12 - "Browser Automation with playwright-cli"
-Cohesion: 0.07
-Nodes (27): Attaching screenshots and videos to pull requests, Browser Automation with playwright-cli, Browser Sessions, Commands, Core, DevTools, Emulation, Example: Debugging with DevTools (+19 more)
+Cohesion: 0.13
+Nodes (15): Attaching screenshots and videos to pull requests, Browser Automation with playwright-cli, Browser Sessions, Example: Debugging with DevTools, Example: Form submission, Example: Interactive session, Example: Multi-tab workflow, Installation (+7 more)
 
-### Community 13 - "ps-data.ts"
-Cohesion: 0.20
-Nodes (12): code(), customer(), CUSTOMER_NAME, draftDN(), ensureItem(), ITEM_C, itemCodes, Line (+4 more)
+### Community 13 - "code"
+Cohesion: 0.09
+Nodes (28): Doc, code(), CUSTOMER_NAME, ensureItem(), itemCodes, Line, seed(), draftQI() (+20 more)
 
 ### Community 14 - "3. Heal"
 Cohesion: 0.09
 Nodes (23): 0. How generation works, 1.1 Prerequisite: workspace, 1.2 Prerequisite: seed test, 1.3 Explore the app, 1.4 Write the spec file, 1. Planning, 2.1 Inputs, 2.2 Generate one scenario (+15 more)
 
 ### Community 15 - "ItemFormPage"
-Cohesion: 0.08
-Nodes (3): @faker-js/faker, AccountingTab, ItemFormPage
+Cohesion: 0.06
+Nodes (10): @faker-js/faker, createItem(), getItem(), ItemSeed, UI_DEFAULTS, AccountingTab, ItemFormPage, ITEM_DEFAULTS_COLUMNS (+2 more)
 
 ### Community 17 - "steps"
 Cohesion: 0.10
@@ -328,20 +399,24 @@ Cohesion: 0.10
 Nodes (20): 1. Name Browser Sessions Semantically, 2. Always Clean Up, 3. Delete Stale Browser Data, A/B Testing Sessions, Attach by channel name, Attach via browser extension, Attach via CDP endpoint, Attaching to a Running Browser (+12 more)
 
 ### Community 19 - "Browser Session Management"
-Cohesion: 0.13
-Nodes (15): 1. Name Browser Sessions Semantically, 2. Always Clean Up, 3. Delete Stale Browser Data, A/B Testing Sessions, Best Practices, Browser Session Commands, Browser Session Configuration, Browser Session Isolation Properties (+7 more)
+Cohesion: 0.10
+Nodes (20): 1. Name Browser Sessions Semantically, 2. Always Clean Up, 3. Delete Stale Browser Data, A/B Testing Sessions, Attach by channel name, Attach via browser extension, Attach via CDP endpoint, Attaching to a Running Browser (+12 more)
+
+### Community 20 - "srs-si-acc-f-lifecycle.spec.ts"
+Cohesion: 0.21
+Nodes (19): box(), messages(), options(), pickDate(), setText(), snapshot(), tab(), toggle() (+11 more)
 
 ### Community 21 - "srs-coupon-code.spec.ts"
 Cohesion: 0.18
 Nodes (16): clean(), codeBox(), descBox(), field(), LOAD, main(), maxUseBox(), nameBox() (+8 more)
 
 ### Community 22 - "dn-data.ts"
-Cohesion: 0.10
-Nodes (13): books(), draftDN(), note(), Status, stockOf(), ITEM_A, LOAD, ids (+5 more)
+Cohesion: 0.11
+Nodes (13): books(), draftDN(), note(), Status, stockOf(), ITEM_A, packingSlip(), ids (+5 more)
 
 ### Community 23 - "srs-quality-inspection-add.spec.ts"
-Cohesion: 0.16
-Nodes (11): draftQI(), inspectable(), qi(), QIStatus, refDN(), clean(), dd(), fillValid() (+3 more)
+Cohesion: 0.25
+Nodes (6): clean(), dd(), fillValid(), options(), ph(), pick()
 
 ### Community 24 - "build_si_case_status.py"
 Cohesion: 0.07
@@ -351,17 +426,17 @@ Nodes (6): mk(), cb(), res(), clean(), build(), mk()
 Cohesion: 0.12
 Nodes (16): 1. Start Tracing Before the Problem, 2. Clean Up Old Traces, Analyzing Performance, Basic Usage, Best Practices, Capturing Evidence, Debugging Failed Actions, Limitations (+8 more)
 
-### Community 26 - "qt-api.ts"
-Cohesion: 0.33
-Nodes (6): BASE(), log(), t(), today, log(), t()
+### Community 26 - "setup"
+Cohesion: 0.07
+Nodes (39): Ee(), Te(), X(), be(), ce(), de(), _e(), fe() (+31 more)
 
 ### Community 27 - "Agent steps"
 Cohesion: 0.14
 Nodes (14): act: one goal, Agent steps, assert, waitFor, extract: one question, Beyond the built-in agent, Budgets and cost, Choose an agent, Configure a model, Contents (+6 more)
 
-### Community 28 - "si-ui.ts"
-Cohesion: 0.06
-Nodes (115): btn(), choose(), docName(), fields(), inlineErrors(), labels(), LIST, NEW (+107 more)
+### Community 28 - "srs-si-acc-k-edit-delete.spec.ts"
+Cohesion: 0.23
+Nodes (24): addItem(), closeModal(), combo(), docName(), fillBasic(), isNew(), num(), openNew() (+16 more)
 
 ### Community 29 - "pr-probe5.spec.ts"
 Cohesion: 0.27
@@ -372,8 +447,8 @@ Cohesion: 0.15
 Nodes (13): Clipboard, Complex Workflows, Error Handling, File Downloads, Frames and Iframes, Geolocation, JavaScript Execution, Media Emulation (+5 more)
 
 ### Community 31 - "3. Heal"
-Cohesion: 0.15
-Nodes (13): 0. How generation works, 3.1 Find failing tests, 3.2 Debug one failure, 3.3 Apply the fix, 3.4 Reconcile with the spec, 3.5 Iteration and giving up, 3. Heal, Add assertions manually (+5 more)
+Cohesion: 0.11
+Nodes (18): 0. How generation works, 1.1 Prerequisite: workspace, 1.2 Prerequisite: seed test, 1.3 Explore the app, 1.4 Write the spec file, 1. Planning, 3.1 Find failing tests, 3.2 Debug one failure (+10 more)
 
 ### Community 32 - "Running Custom Playwright Code"
 Cohesion: 0.15
@@ -384,8 +459,8 @@ Cohesion: 0.10
 Nodes (25): author, description, devDependencies, ai@^7.0.0, eslint@^10.12.0, @faker-js/faker@^10.6.0, @playwright/mcp@^0.0.83, @playwright/test@^1.63.0 (+17 more)
 
 ### Community 34 - "prec-data.ts"
-Cohesion: 0.05
-Nodes (27): advance(), bankAccount(), CC, CO, daysAgo(), ITEM, journal(), PAY (+19 more)
+Cohesion: 0.12
+Nodes (9): CC, CO, ITEM, PAY, PAY_DEFAULT, REC, salesInvoice(), USD_REC (+1 more)
 
 ### Community 35 - "srs-landed-cost-add.spec.ts"
 Cohesion: 0.29
@@ -400,8 +475,8 @@ Cohesion: 0.15
 Nodes (12): compilerOptions, esModuleInterop, module, moduleResolution, noEmit, resolveJsonModule, skipLibCheck, strict (+4 more)
 
 ### Community 38 - ".agents/skills/playwright-cli/SKILL.md"
-Cohesion: 0.21
-Nodes (4): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests
+Cohesion: 0.16
+Nodes (7): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, CLI Route Commands, Request Mocking, URL Patterns
 
 ### Community 39 - "Setting up e2e"
 Cohesion: 0.17
@@ -440,8 +515,8 @@ Cohesion: 0.20
 Nodes (10): 1. Prepare, 2. Plan charters, 3. Fan out, 4. Merge, 5. Triage, 6. Verify, 7. Report, Contents (+2 more)
 
 ### Community 48 - ".claude/skills/playwright-cli/SKILL.md"
-Cohesion: 0.21
-Nodes (4): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests
+Cohesion: 0.14
+Nodes (9): Examples, Inspecting Element Attributes, Debugging Playwright Tests, Running Playwright Tests, Attaching Screenshots and Videos to Pull Requests, From a local session, From CI, Limits (+1 more)
 
 ### Community 49 - "Video Recording"
 Cohesion: 0.20
@@ -460,8 +535,8 @@ Cohesion: 0.24
 Nodes (4): buttons(), clean(), LOAD, main()
 
 ### Community 54 - "Advanced Mocking with run-code"
-Cohesion: 0.22
-Nodes (8): Advanced Mocking with run-code, CLI Route Commands, Conditional Response Based on Request, Delayed Response, Modify Real Response, Request Mocking, Simulate Network Failures, URL Patterns
+Cohesion: 0.40
+Nodes (5): Advanced Mocking with run-code, Conditional Response Based on Request, Delayed Response, Modify Real Response, Simulate Network Failures
 
 ### Community 55 - "Advanced Mocking with run-code"
 Cohesion: 0.25
@@ -603,6 +678,10 @@ Nodes (6): API testing, Auth, API Testing, Mocking, Visual Checks, Network mocki
 Cohesion: 0.29
 Nodes (6): Sheet: 1. QI List, Sheet: 2. Add QI, Sheet: 3. QI Details, Sheet: 4. QI Parameter, Sheet: 5. QI Parameter Group, Sheet: Summary
 
+### Community 91 - "srs-stock-reconciliation-details.spec.ts"
+Cohesion: 0.12
+Nodes (10): removeSR(), sr(), LOAD, buttons(), clean(), created, bar(), clean() (+2 more)
+
 ### Community 92 - "pr-probe.spec.ts"
 Cohesion: 0.33
 Nodes (3): inputs(), LOAD, main()
@@ -639,21 +718,25 @@ Nodes (6): e2e: agentic end-to-end tests, Feedback, Quick start, Rules, Start he
 Cohesion: 0.33
 Nodes (5): Common errors → likely cause, Debugging Failing and Flaky Tests, Flaky tests, Triage procedure, When it's an app bug
 
-### Community 112 - "Attaching Screenshots and Videos to Pull Requests"
-Cohesion: 0.40
-Nodes (5): Attaching Screenshots and Videos to Pull Requests, From a local session, From CI, Limits, When to attach
+### Community 110 - "wait"
+Cohesion: 0.12
+Nodes (29): type(), allocate(), allocRows(), BTN_ALLOC, BTN_GET, closeModals(), COMPANY, getEntries() (+21 more)
+
+### Community 112 - "n"
+Cohesion: 0.15
+Nodes (27): a(), bn(), ct(), dr(), dt(), gr(), gt(), hn() (+19 more)
 
 ### Community 113 - "qt-api.ts"
-Cohesion: 0.11
-Nodes (17): ctx(), get(), method(), post(), put(), Res, serverMsg(), base() (+9 more)
+Cohesion: 0.06
+Nodes (30): authFile, base(), log(), t(), BASE(), ctx(), get(), method() (+22 more)
 
-### Community 114 - "1. Planning"
-Cohesion: 0.40
-Nodes (5): 1.1 Prerequisite: workspace, 1.2 Prerequisite: seed test, 1.3 Explore the app, 1.4 Write the spec file, 1. Planning
+### Community 114 - "accounting-DWCislQM.js"
+Cohesion: 0.03
+Nodes (6): bt(), er(), jn(), qt(), xr(), xt()
 
-### Community 116 - "Attaching Screenshots and Videos to Pull Requests"
-Cohesion: 0.40
-Nodes (5): Attaching Screenshots and Videos to Pull Requests, From a local session, From CI, Limits, When to attach
+### Community 116 - "main"
+Cohesion: 0.12
+Nodes (18): cancelInvoice(), main(), openDoc(), rec, rows(), taxTable(), tables(), btnTexts() (+10 more)
 
 ### Community 117 - "Page Objects and Fixtures"
 Cohesion: 0.40
@@ -672,28 +755,40 @@ Cohesion: 0.60
 Nodes (3): ins(), log(), short()
 
 ### Community 121 - "pe-flow.ts"
-Cohesion: 0.09
-Nodes (24): box(), day(), fill(), offered(), option(), PARTY, PartyType, Payment (+16 more)
+Cohesion: 0.17
+Nodes (10): box(), day(), fill(), offered(), option(), PARTY, PartyType, Payment (+2 more)
 
 ### Community 122 - "prec-results/build-cases.js"
 Cohesion: 0.15
 Nodes (8): dotenv@^18.0.5, dotenv, fs, groups, md, path, root, total
 
-### Community 123 - "ref_fs"
-Cohesion: 0.06
-Nodes (5): authFile, fs, fs, LOAD, LOAD
+### Community 123 - "setup"
+Cohesion: 0.13
+Nodes (23): St(), setup(), ae(), Be(), c(), D(), F(), Ge() (+15 more)
+
+### Community 124 - "je-ui.ts"
+Cohesion: 0.08
+Nodes (36): addRow(), BANK, button(), CASH, cell(), cellOptions(), click(), closeAll() (+28 more)
+
+### Community 125 - "setup"
+Cohesion: 0.16
+Nodes (24): Ce(), we(), J(), ae(), ce(), de(), fe(), ge() (+16 more)
+
+### Community 126 - "setup"
+Cohesion: 0.13
+Nodes (18): gt(), ht(), jt(), zt(), setup(), Ae(), G(), j() (+10 more)
 
 ### Community 127 - "pe-c-advanced.spec.ts"
 Cohesion: 0.11
 Nodes (22): addRow(), cancelModal(), cell(), cellText(), click(), columns(), editRow(), errorPopups() (+14 more)
 
 ### Community 150 - "srs-product-bundle-2.spec.ts"
-Cohesion: 0.12
-Nodes (7): Doc, bundle(), BundleLine, parentItem(), stamp(), LOAD, Row
+Cohesion: 0.11
+Nodes (8): bundle(), BundleLine, parentItem(), stamp(), ITEM_B, ITEM_C, LOAD, Row
 
 ### Community 151 - "pe-data.ts"
 Cohesion: 0.10
-Nodes (6): CUST, data(), FILE, remember(), seedStep(), SUPP
+Nodes (10): contact(), CUST, CUST_USD, data(), FILE, mail(), remember(), RUN (+2 more)
 
 ### Community 152 - "pe-e-lifecycle.spec.ts"
 Cohesion: 0.16
@@ -747,9 +842,9 @@ Nodes (5): clean(), LOAD, main(), status(), toasts()
 Cohesion: 0.27
 Nodes (5): clean(), LOAD, main(), status(), toasts()
 
-### Community 165 - "Cookies"
-Cohesion: 0.22
-Nodes (9): Advanced: Multiple Cookies or Custom Options, Clear All Cookies, Cookies, Delete a Cookie, Filter Cookies by Domain, Filter Cookies by Path, Get Specific Cookie, List All Cookies (+1 more)
+### Community 165 - "LeadDetailsView-CxgJ2Gwn.js"
+Cohesion: 0.14
+Nodes (12): X(), Y(), d(), f(), g(), h(), l(), m() (+4 more)
 
 ### Community 166 - "Playwright Tester"
 Cohesion: 0.22
@@ -762,10 +857,6 @@ Nodes (5): btns(), clean(), LOAD, main(), toasts()
 ### Community 168 - "bo-probe6.spec.ts"
 Cohesion: 0.31
 Nodes (5): btns(), clean(), LOAD, main(), toasts()
-
-### Community 169 - "srs-accounting.spec.ts"
-Cohesion: 0.25
-Nodes (7): createItem(), getItem(), ItemSeed, UI_DEFAULTS, ITEM_DEFAULTS_COLUMNS, TAX_COLUMNS, withItem()
 
 ### Community 170 - "si2-probe14.spec.ts"
 Cohesion: 0.25
@@ -803,6 +894,10 @@ Nodes (4): expandAll(), LOAD, main(), press()
 Cohesion: 0.29
 Nodes (3): clean(), LOAD, toasts()
 
+### Community 181 - "setup"
+Cohesion: 0.09
+Nodes (21): F(), D(), h(), In(), k(), m(), p(), re() (+13 more)
+
 ### Community 184 - "si2-probe13.spec.ts"
 Cohesion: 0.38
 Nodes (4): expandAll(), LOAD, main(), press()
@@ -823,53 +918,317 @@ Nodes (3): inputs(), LOAD, main()
 Cohesion: 0.33
 Nodes (3): inputs(), LOAD, main()
 
-### Community 200 - "Session Storage"
-Cohesion: 0.33
-Nodes (6): Clear sessionStorage, Delete Single Item, Get Single Value, List All sessionStorage Items, Session Storage, Set Value
+### Community 200 - "setup"
+Cohesion: 0.06
+Nodes (33): an(), cn(), dn(), en(), fn(), gn(), In(), jn() (+25 more)
 
 ### Community 202 - "pe-a-form.spec.ts"
 Cohesion: 0.40
 Nodes (3): accountsCheck(), has(), rec
 
-### Community 207 - "2. Generate"
-Cohesion: 0.40
-Nodes (5): 2.1 Inputs, 2.2 Generate one scenario, 2.3 Generate multiple scenarios, 2.4 Run generated tests, 2. Generate
+### Community 207 - "OpportunityDetailsView-CbxgJnXb.js"
+Cohesion: 0.15
+Nodes (15): Re(), p(), M(), D(), F(), G(), H(), I() (+7 more)
 
-### Community 208 - "Attaching to a Running Browser"
-Cohesion: 0.40
-Nodes (5): Attach by channel name, Attach via browser extension, Attach via CDP endpoint, Attaching to a Running Browser, Detach
+### Community 208 - "setup"
+Cohesion: 0.06
+Nodes (41): setup(), De(), Y(), ye(), _e(), de(), setup(), _e() (+33 more)
 
-### Community 211 - "Storage State"
-Cohesion: 0.50
-Nodes (4): Restore Storage State, Save Storage State, Storage State, Storage State File Format
+### Community 209 - "si-ui.ts"
+Cohesion: 0.08
+Nodes (16): rec, rec, diffSnap(), recorder(), ROUTE_LIST, ROUTE_NEW, rec, TYPES (+8 more)
+
+### Community 210 - "dn-general.spec.ts"
+Cohesion: 0.19
+Nodes (13): addr(), auto(), body(), cont(), listOf(), main(), N(), openNew() (+5 more)
+
+### Community 211 - "setup"
+Cohesion: 0.10
+Nodes (16): H(), Se(), V(), D(), a(), l(), setup(), N() (+8 more)
 
 ### Community 212 - "SHAMEL_SalesInvoice_Test_Cases_EN_executed_52ff66e1.md"
 Cohesion: 0.50
 Nodes (3): Sheet: Execution Summary, Sheet: Summary, Sheet: Test Cases
 
-### Community 213 - "bo-probe7.spec.ts"
-Cohesion: 0.83
-Nodes (3): base(), log(), t()
+### Community 213 - "je-add.spec.ts"
+Cohesion: 0.24
+Nodes (12): cell(), gl(), je(), nameOf(), pickCell(), popups(), rec, Row (+4 more)
+
+### Community 214 - "CustomersView-B6LFOtb3.js"
+Cohesion: 0.11
+Nodes (21): Et(), c(), d(), f(), p(), B(), F(), I() (+13 more)
+
+### Community 216 - "pe-ui.ts"
+Cohesion: 0.09
+Nodes (14): btn(), choose(), docName(), fields(), inlineErrors(), labels(), LIST, NEW (+6 more)
+
+### Community 217 - "coa-ui.ts"
+Cohesion: 0.12
+Nodes (19): capture(), closeAll(), CO, CO2, data(), dialog(), dialogText(), flashed() (+11 more)
+
+### Community 218 - "wait"
+Cohesion: 0.23
+Nodes (14): choose(), drop(), fieldBox(), fill(), flip(), groupSwitch(), input(), isOn() (+6 more)
+
+### Community 219 - "SRS-Accounting-Journal-Entry.md"
+Cohesion: 0.14
+Nodes (13): A - Add screen: fields, rows, rules, Quick Entry (47 cases: 43 passed, 4 failed) - `Shamel/je-a-form.spec.ts`, Add and submit, every common entry kind (42 cases: 42 passed, 0 failed) - `Shamel/je-add.spec.ts`, B - References, multi currency, More Info, write off, tax withholding (32 cases: 30 passed, 2 failed) - `Shamel/je-b-tabs.spec.ts`, C - List, details, reverse, cancel, amend, delete, bulk actions (46 cases: 43 passed, 3 failed) - `Shamel/je-c-lifecycle.spec.ts`, Hidden (red) items - first line of each red block, Index, SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Journal Entry, Test cases - Journal Entry (executed 2026-11-26 on test.hr.azzrk.com) (+5 more)
+
+### Community 220 - "le"
+Cohesion: 0.22
+Nodes (15): B(), le(), b(), d(), g(), h(), m(), S() (+7 more)
+
+### Community 221 - "pe-d-tds-fx.spec.ts"
+Cohesion: 0.27
+Nodes (8): click(), errorPopups(), pe(), rec, saveDraft(), submitCheck(), toggle(), wait()
+
+### Community 222 - "coa-d-tree.spec.ts"
+Cohesion: 0.29
+Nodes (8): D(), expand(), fixture(), openTree(), rec, row(), toQa(), tree()
+
+### Community 223 - "je-results/build-cases.js"
+Cohesion: 0.18
+Nodes (9): areas, bugsFile, fs, groups, md, path, root, total (+1 more)
+
+### Community 224 - "prec-e-reconcile.spec.ts"
+Cohesion: 0.20
+Nodes (3): rec, reconcile(), reconcileBtn()
+
+### Community 226 - "setup"
+Cohesion: 0.20
+Nodes (11): ae(), oe(), re(), setup(), Y(), j(), w(), F() (+3 more)
+
+### Community 227 - "dn-sheet.spec.ts"
+Cohesion: 0.21
+Nodes (8): addRow(), closeWarning(), pickCustomer(), pickItem(), rec, row(), section(), wait()
+
+### Community 228 - "prec-f-supplier-usd.spec.ts"
+Cohesion: 0.29
+Nodes (3): rec, reconcile(), reconcileBtn()
+
+### Community 229 - "SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Chart of Accounts (tree)"
+Cohesion: 0.25
+Nodes (7): Existing material for the same module, Hidden (red) items - first line of each red block, How to use this file for test cases, Index, SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Chart of Accounts (tree), Test cases - Chart of Accounts tree (executed 2026-11-30 on test.hr.azzrk.com), Use case 1 - Chart of Accounts
+
+### Community 230 - "coa-c-list.spec.ts"
+Cohesion: 0.33
+Nodes (3): rec, rows(), tick()
+
+### Community 232 - "coa-f-retry.spec.ts"
+Cohesion: 0.38
+Nodes (5): D(), fixture(), rec, rows(), tick()
+
+### Community 233 - "prec-c-tables.spec.ts"
+Cohesion: 0.38
+Nodes (4): checkData(), dmy(), money(), rec
+
+### Community 234 - "coa-c-list-C01-search-selection-and-action-bar-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 235 - "coa-c-list-C02-bulk-Edit-pop-up-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 236 - "coa-c-list-C03-bulk-edit-of-two-accounts-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 237 - "coa-c-list-C04-export-assign-tags-print-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 238 - "coa-e-extra-E01-assign-tag-and-attach-on-a-QA-account-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 239 - "coa-e-extra-E02-switch-state-after-a-refused-conversion-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 240 - "dn-tables.spec.ts"
+Cohesion: 0.27
+Nodes (10): addItem(), listOf(), main(), openNew(), priceList(), rec, taxTable(), typeIn() (+2 more)
+
+### Community 241 - "Or"
+Cohesion: 0.24
+Nodes (13): Or(), A(), b(), D(), E(), h(), j(), M() (+5 more)
+
+### Community 243 - "je"
+Cohesion: 0.22
+Nodes (18): s(), Oe(), je(), A(), b(), C(), D(), G() (+10 more)
+
+### Community 244 - "Jn"
+Cohesion: 0.37
+Nodes (14): Jn(), A(), b(), C(), D(), h(), j(), m() (+6 more)
+
+### Community 245 - "He"
+Cohesion: 0.27
+Nodes (13): He(), A(), b(), C(), d(), j(), O(), S() (+5 more)
+
+### Community 246 - "cust-add.spec.ts"
+Cohesion: 0.09
+Nodes (21): D(), day(), errors(), fillBasic(), has(), input(), opts(), pick() (+13 more)
+
+### Community 247 - "Commands"
+Cohesion: 0.17
+Nodes (12): Commands, Core, DevTools, Emulation, Keyboard, Mouse, Navigation, Network (+4 more)
+
+### Community 248 - "an"
+Cohesion: 0.27
+Nodes (14): an(), A(), b(), C(), d(), E(), f(), g() (+6 more)
+
+### Community 251 - "setup"
+Cohesion: 0.20
+Nodes (7): k(), ze(), setup(), J(), q(), Z(), X()
+
+### Community 252 - "Ut"
+Cohesion: 0.30
+Nodes (11): dt(), t(), h(), Ut(), c(), d(), f(), h() (+3 more)
+
+### Community 253 - "Cookies"
+Cohesion: 0.22
+Nodes (9): Advanced: Multiple Cookies or Custom Options, Clear All Cookies, Cookies, Delete a Cookie, Filter Cookies by Domain, Filter Cookies by Path, Get Specific Cookie, List All Cookies (+1 more)
+
+### Community 254 - "O"
+Cohesion: 0.33
+Nodes (8): c(), ne(), O(), c(), f(), o(), s(), u()
+
+### Community 255 - "dn-editrow.spec.ts"
+Cohesion: 0.27
+Nodes (8): main(), openRow(), options(), rec, rowVals(), TABS, type(), w()
+
+### Community 257 - "Local Storage"
+Cohesion: 0.25
+Nodes (8): Advanced: Multiple Operations, Clear All localStorage, Delete Single Item, Get Single Value, List All localStorage Items, Local Storage, Set JSON Value, Set Value
+
+### Community 258 - "تصميم أذون التسليم (Delivery Note) - نص مستخرج من ملف التصميم"
+Cohesion: 0.18
+Nodes (10): إضافة إذن تسليم (التفاصيل), إضافة إذن تسليم (المعلومات العامة), إضافة إذن تسليم (معلومات إضافية), تصميم أذون التسليم (Delivery Note) - نص مستخرج من ملف التصميم, تفاصيل إذن تسليم (التفاصيل), تفاصيل إذن تسليم (السجلات المرتبطة), تفاصيل - مسودة/ملغي/معدل, قائمة أذون التسليم - الشاشة الافتراضية والفلاتر (+2 more)
+
+### Community 259 - "a"
+Cohesion: 0.32
+Nodes (6): jn(), a(), o(), t(), c(), o()
+
+### Community 260 - "e"
+Cohesion: 0.29
+Nodes (8): Qt(), b(), j(), M(), D(), e(), t(), E()
+
+### Community 261 - "SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Customer (list pop-up and Add Customer)"
+Cohesion: 0.25
+Nodes (7): Existing material for the same module, Hidden (red) items - first line of each red block, How to use this file for test cases, Index, SRS Azzrk SHAMEL - Accounting module V1.0 - Part: Customer (list pop-up and Add Customer), Use case 1 - Customer List, Use case 2 - Details Tab
+
+### Community 262 - "cust-add-F3-website-and-additional-details-nothing-saved--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 263 - "cust-add-F5-supplier-numbers-table-nothing-saved--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 264 - "cust-add-F6-save-a-customer-with-every-field-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 265 - "cust-add-F8-customer-form-opened-from-a-Lead-not-saved--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 266 - "Attaching Screenshots and Videos to Pull Requests"
+Cohesion: 0.40
+Nodes (5): Attaching Screenshots and Videos to Pull Requests, From a local session, From CI, Limits, When to attach
+
+### Community 267 - "2. Generate"
+Cohesion: 0.40
+Nodes (5): 2.1 Inputs, 2.2 Generate one scenario, 2.3 Generate multiple scenarios, 2.4 Run generated tests, 2. Generate
+
+### Community 268 - "coa-b-details.spec.ts"
+Cohesion: 0.29
+Nodes (5): CASH(), D(), fixture(), GROUP(), rec
+
+### Community 269 - "srs-si-acc-b-items.spec.ts"
+Cohesion: 0.60
+Nodes (4): itemSearch(), rec, rows(), table()
+
+### Community 270 - "v"
+Cohesion: 0.25
+Nodes (9): L(), R(), b(), m(), S(), v(), x(), Y() (+1 more)
+
+### Community 271 - "dn-so.spec.ts"
+Cohesion: 0.39
+Nodes (7): dlg(), main(), names(), open(), rec, typeIn(), w()
+
+### Community 272 - "daysAgo"
+Cohesion: 0.29
+Nodes (8): advance(), bankAccount(), daysAgo(), journal(), purchaseInvoice(), purchaseReturn(), salesReturn(), usdAdvance()
+
+### Community 273 - "pe-b-e2e.spec.ts"
+Cohesion: 0.36
+Nodes (6): Case, gl(), glText(), has(), rec, run()
+
+### Community 275 - "dn-sheet-H8-taxes-table-Add-Tax--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 276 - "dn-sheet-H9-future-posting-date-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 277 - "dn-editrow-R1-quantity-UOM-and-picked-qty-inside-the-popup-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 278 - "dn-editrow-R3-pricing-section-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 279 - "dn-editrow-R4-accounting-section-and-item-tax-rate-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 280 - "dn-editrow-R5-change-and-d-69c14--an-added-row-sheet-row-19--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 281 - "dn-editrow-R6-Item-Informa-866bd-only-fields-and-description-chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 282 - "dn-tables-T4-tax-row-Edit-popup-TC-DNA-238-259--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 283 - "dn-tables-T5-taxes-table-S-28884-al-discount-TC-DNA-260-290--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 284 - "dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
+
+### Community 285 - "dn-so-SO2-Get-Items-TC-DNA-306-310--chromium/error-context.md"
+Cohesion: 0.33
+Nodes (5): Error details, Instructions, Page snapshot, Test info, Test source
 
 ## Knowledge Gaps
-- **3 isolated node(s):** `npx`, `playwright-mcp`, `{ CO, REC, PAY_DEFAULT, PAY, ITEM, CC, today, daysAgo }`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1368 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **78 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **3 isolated node(s):** `playwright-mcp`, `npx`, `{ CO, REC, PAY_DEFAULT, PAY, ITEM, CC, today, daysAgo }`
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1817 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **73 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `@playwright/test` connect `@playwright/test` to `mr-data.ts`, `DeliveryNotePage`, `QualityInspectionPage`, `si-data.ts`, `sr-data.ts`, `srs-stock-ledger.spec.ts`, `ps-data.ts`, `ItemFormPage`, `PackingSlipPage`, `srs-quality-inspection-list.spec.ts`, `srs-coupon-code.spec.ts`, `dn-data.ts`, `srs-quality-inspection-add.spec.ts`, `qt-api.ts`, `si-ui.ts`, `pr-probe5.spec.ts`, `package.json`, `prec-data.ts`, `srs-landed-cost-add.spec.ts`, `srs-sales-invoice-remaining.spec.ts`, `pr-probe4.spec.ts`, `qt-probe11.spec.ts`, `srs-sales-invoice-tabs.spec.ts`, `ItemsListPage`, `pr-probe7.spec.ts`, `qt-probe16.spec.ts`, `srs-sales-invoice-ui.spec.ts`, `ct-probe2.spec.ts`, `srs-item-tracking-lock.spec.ts`, `pr-probe3.spec.ts`, `qt-probe18.spec.ts`, `qt-probe20.spec.ts`, `qt-probe21.spec.ts`, `qt-probe23.spec.ts`, `qt-probe27.spec.ts`, `st-probe3.spec.ts`, `st-probe5.spec.ts`, `st-probe6.spec.ts`, `addr-probe2.spec.ts`, `addr-probe4.spec.ts`, `addr-probe.spec.ts`, `ct-probe.spec.ts`, `pr-probe2.spec.ts`, `pr-probe8.spec.ts`, `qt-probe10.spec.ts`, `qt-probe17.spec.ts`, `qt-probe25.spec.ts`, `qt-probe30.spec.ts`, `qt-probe3.spec.ts`, `qt-probe4.spec.ts`, `qt-probe6.spec.ts`, `qt-probe7.spec.ts`, `qt-probe8.spec.ts`, `st-probe4.spec.ts`, `st-probe8.spec.ts`, `qt-probe19.spec.ts`, `pr-probe.spec.ts`, `qt-probe22.spec.ts`, `qt-probe28.spec.ts`, `qt-probe2.spec.ts`, `qt-probe31.spec.ts`, `qt-probe9.spec.ts`, `st-probe7.spec.ts`, `st-probe.spec.ts`, `ct-probe3.spec.ts`, `ct-probe5.spec.ts`, `ct-probe6.spec.ts`, `pr-probe9.spec.ts`, `qt-probe26.spec.ts`, `qt-probe29.spec.ts`, `qt-probe32.spec.ts`, `qt-probe.spec.ts`, `st-probe2.spec.ts`, `st-probe9.spec.ts`, `qt-api.ts`, `pr-probe6.spec.ts`, `pe-flow.ts`, `prec-results/build-cases.js`, `ref_fs`, `addr-probe3.spec.ts`, `ct-probe4.spec.ts`, `srs-landed-cost-add-api.spec.ts`, `pe-c-advanced.spec.ts`, `srs-product-bundle-2.spec.ts`, `pe-data.ts`, `pe-e-lifecycle.spec.ts`, `bo-probe4.spec.ts`, `bo-probe8.spec.ts`, `bo-probe3.spec.ts`, `prec-d-alloc.spec.ts`, `so3-probe8.spec.ts`, `so3-probe9.spec.ts`, `bo-probe5.spec.ts`, `bo-probe6.spec.ts`, `srs-accounting.spec.ts`, `si2-probe14.spec.ts`, `so3-probe10.spec.ts`, `so3-probe4.spec.ts`, `bo-probe2.spec.ts`, `si2-probe10.spec.ts`, `si2-probe2.spec.ts`, `si2-probe3.spec.ts`, `si2-probe4.spec.ts`, `si2-probe9.spec.ts`, `so3-probe11.spec.ts`, `so3-probe5.spec.ts`, `pe-f-advance.spec.ts`, `si2-probe11.spec.ts`, `si2-probe12.spec.ts`, `si2-probe13.spec.ts`, `si2-probe15.spec.ts`, `si2-probe16.spec.ts`, `si2-probe17.spec.ts`, `si2-probe5.spec.ts`, `si2-probe8.spec.ts`, `si2-probe.spec.ts`, `so3-api2.spec.ts`, `so3-probe12.spec.ts`, `so3-probe13.spec.ts`, `so3-probe14.spec.ts`, `so3-probe2.spec.ts`, `so3-probe3.spec.ts`, `so3-probe6.spec.ts`, `so3-probe7.spec.ts`, `so3-probe.spec.ts`, `bo-probe.spec.ts`, `pe-a-form.spec.ts`, `si2-probe6.spec.ts`, `si7-inventory.spec.ts`, `so5-fill.spec.ts`, `so-probe2.spec.ts`, `so4-dump2.spec.ts`, `so-probe.spec.ts`, `bo-probe7.spec.ts`, `prec-a-header.spec.ts`, `pe-probe4.spec.ts`, `lcv-open-probe.spec.ts`, `lcv-probe2.spec.ts`, `lcv-probe.spec.ts`, `pe-probe3.spec.ts`, `prec-probe4.spec.ts`, `prec-probe6.spec.ts`, `render-check.cjs`, `sle-probe.spec.ts`?**
-  _High betweenness centrality (0.423) - this node is a cross-community bridge._
-- **What connects `npx`, `playwright-mcp`, `{ CO, REC, PAY_DEFAULT, PAY, ITEM, CC, today, daysAgo }` to the rest of the system?**
+- **Why does `@playwright/test` connect `@playwright/test` to `mr-data.ts`, `DeliveryNotePage`, `QualityInspectionPage`, `si-data.ts`, `code`, `ItemFormPage`, `PackingSlipPage`, `srs-si-acc-f-lifecycle.spec.ts`, `srs-coupon-code.spec.ts`, `dn-data.ts`, `srs-quality-inspection-add.spec.ts`, `srs-si-acc-k-edit-delete.spec.ts`, `pr-probe5.spec.ts`, `package.json`, `prec-data.ts`, `srs-landed-cost-add.spec.ts`, `srs-sales-invoice-remaining.spec.ts`, `pr-probe4.spec.ts`, `qt-probe11.spec.ts`, `srs-sales-invoice-tabs.spec.ts`, `ItemsListPage`, `pr-probe7.spec.ts`, `qt-probe16.spec.ts`, `srs-sales-invoice-ui.spec.ts`, `ct-probe2.spec.ts`, `srs-item-tracking-lock.spec.ts`, `pr-probe3.spec.ts`, `qt-probe18.spec.ts`, `qt-probe20.spec.ts`, `qt-probe21.spec.ts`, `qt-probe23.spec.ts`, `qt-probe27.spec.ts`, `st-probe3.spec.ts`, `st-probe5.spec.ts`, `st-probe6.spec.ts`, `addr-probe2.spec.ts`, `addr-probe4.spec.ts`, `addr-probe.spec.ts`, `ct-probe.spec.ts`, `pr-probe2.spec.ts`, `pr-probe8.spec.ts`, `qt-probe10.spec.ts`, `qt-probe17.spec.ts`, `qt-probe25.spec.ts`, `qt-probe30.spec.ts`, `qt-probe3.spec.ts`, `qt-probe4.spec.ts`, `qt-probe6.spec.ts`, `qt-probe7.spec.ts`, `qt-probe8.spec.ts`, `st-probe4.spec.ts`, `st-probe8.spec.ts`, `srs-stock-reconciliation-details.spec.ts`, `pr-probe.spec.ts`, `qt-probe22.spec.ts`, `qt-probe28.spec.ts`, `qt-probe2.spec.ts`, `qt-probe31.spec.ts`, `qt-probe9.spec.ts`, `st-probe7.spec.ts`, `st-probe.spec.ts`, `ct-probe3.spec.ts`, `ct-probe5.spec.ts`, `ct-probe6.spec.ts`, `pr-probe9.spec.ts`, `qt-probe26.spec.ts`, `qt-probe29.spec.ts`, `qt-probe32.spec.ts`, `qt-probe.spec.ts`, `wait`, `st-probe9.spec.ts`, `qt-api.ts`, `main`, `pr-probe6.spec.ts`, `pe-flow.ts`, `prec-results/build-cases.js`, `je-ui.ts`, `pe-c-advanced.spec.ts`, `srs-product-bundle-2.spec.ts`, `pe-data.ts`, `pe-e-lifecycle.spec.ts`, `bo-probe4.spec.ts`, `bo-probe8.spec.ts`, `bo-probe3.spec.ts`, `prec-d-alloc.spec.ts`, `so3-probe8.spec.ts`, `so3-probe9.spec.ts`, `bo-probe5.spec.ts`, `bo-probe6.spec.ts`, `si2-probe14.spec.ts`, `so3-probe10.spec.ts`, `so3-probe4.spec.ts`, `bo-probe2.spec.ts`, `si2-probe10.spec.ts`, `si2-probe2.spec.ts`, `si2-probe3.spec.ts`, `si2-probe4.spec.ts`, `si2-probe9.spec.ts`, `so3-probe11.spec.ts`, `so3-probe5.spec.ts`, `si2-probe11.spec.ts`, `si2-probe12.spec.ts`, `si2-probe13.spec.ts`, `si2-probe15.spec.ts`, `si2-probe16.spec.ts`, `si2-probe17.spec.ts`, `si2-probe5.spec.ts`, `si2-probe8.spec.ts`, `si2-probe.spec.ts`, `so3-api2.spec.ts`, `so3-probe12.spec.ts`, `so3-probe13.spec.ts`, `so3-probe14.spec.ts`, `so3-probe2.spec.ts`, `so3-probe3.spec.ts`, `so3-probe6.spec.ts`, `so3-probe7.spec.ts`, `so3-probe.spec.ts`, `bo-probe.spec.ts`, `pe-a-form.spec.ts`, `si2-probe6.spec.ts`, `si7-inventory.spec.ts`, `so5-fill.spec.ts`, `so-probe2.spec.ts`, `si-ui.ts`, `dn-general.spec.ts`, `je-add.spec.ts`, `pe-ui.ts`, `coa-ui.ts`, `pe-d-tds-fx.spec.ts`, `coa-d-tree.spec.ts`, `prec-e-reconcile.spec.ts`, `dn-sheet.spec.ts`, `prec-f-supplier-usd.spec.ts`, `coa-c-list.spec.ts`, `coa-e-extra.spec.ts`, `coa-f-retry.spec.ts`, `prec-c-tables.spec.ts`, `dn-tables.spec.ts`, `st-probe2.spec.ts`, `cust-add.spec.ts`, `dn-editrow.spec.ts`, `coa-b-details.spec.ts`, `srs-si-acc-b-items.spec.ts`, `dn-so.spec.ts`, `pe-b-e2e.spec.ts`, `pe-f-advance.spec.ts`, `si6-add.spec.ts`, `so4-dump2.spec.ts`, `si2-probe7.spec.ts`, `si6-dump.spec.ts`, `so4-dump.spec.ts`, `so5-html.spec.ts`, `so5-terr.spec.ts`?**
+  _High betweenness centrality (0.363) - this node is a cross-community bridge._
+- **Are the 87 inferred relationships involving `setup()` (e.g. with `Ce()` and `Se()`) actually correct?**
+  _`setup()` has 87 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `playwright-mcp`, `npx`, `{ CO, REC, PAY_DEFAULT, PAY, ITEM, CC, today, daysAgo }` to the rest of the system?**
   _3 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `mr-data.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.07777777777777778 - nodes in this community are weakly interconnected._
-- **Why does `Writing tests` connect `StockReconciliationPage` to `e2e/SKILL.md`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+- **Why does `n()` connect `cust-results/accounting-DWCislQM.js` to `n`, `setup`, `accounting-DWCislQM.js`, `Or`, `Ut`, `setup`, `setup`, `le`, `pe-d-tds-fx.spec.ts`?**
+  _High betweenness centrality (0.237) - this node is a cross-community bridge._
+- **Are the 72 inferred relationships involving `setup()` (e.g. with `Ce()` and `Ee()`) actually correct?**
+  _`setup()` has 72 INFERRED edges - model-reasoned connections that need verification._
 - **Should `ProductBundlePage` be split into smaller, more focused modules?**
   _Cohesion score 0.12631578947368421 - nodes in this community are weakly interconnected._
-- **Should `DeliveryNotePage` be split into smaller, more focused modules?**
-  _Cohesion score 0.09846153846153846 - nodes in this community are weakly interconnected._
-- **Should `QualityInspectionPage` be split into smaller, more focused modules?**
-  _Cohesion score 0.08408408408408409 - nodes in this community are weakly interconnected._

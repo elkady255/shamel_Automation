@@ -1,0 +1,34 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\cust-probe1.spec.ts:6:5 › customer source
+[chromium] › Shamel\cust-probe1.spec.ts:6:5 › customer source
+ASSET accounting-DWCislQM.js
+
+ASSET useCustomerOptions-DaHPNf9o.js
+
+ASSET CustomersView-B6LFOtb3.js
+
+API 200 shamel.api.routes.common.view_settings.get_list_settings?doctype=Customer&_=1796119103902 => {"message":{"status":200,"message":"fetch list column settings successfully","data":{"doctype":"Customer","fields":[],"default_fields":["customer_type","customer_group","territory","default_currency","customer_name"]}}}
+
+API 200 shamel.api.routes.crm.customer.get_customers?page=1&page_size=10&ordered=modified&dir=DESC&search_text=&filters=[]&_=1796119103903 => {"message":{"status":200,"message":"fetch customers successfully","data":[{"name":"QA-PE Cust 11261152","customer_name":"QA-PE Cust 11261152","customer_group":"Individual","custom_entity":"Person","territory":"KSA","last_purchase":"2026-11-23"},{"name":"QA-PE Cust USD 11261152","customer_name":"QA-PE Cust USD 11261152","customer_group":"Individual","custom_entity":"Person","territory":"KSA","last_purchase":"2026-11-19"},{"name":"QA-PE Cust","customer_name":"QA-PE Cust","customer_group":"Individual","custom_entity":"Person","territory":"KSA","last_purchase":"2026-11-22"},{"name":"QA-PE Cust USD
+
+LIST https://test.hr.azzrk.com/desk/shamel#/customers
+
+API 200 shamel.api.routes.common.lookups.get_options?doctype=Shamel Lead Source Name&page=1&page_size=100&_=1796119103906 => {"message":{"status":200,"message":"fetch Shamel Lead Source Name options successfully","data":[{"name":"bt2kprgg8b"},{"name":"Cold"},{"name":"dfgdfg"},{"name":"dgj"},{"name":"fsghsfdgh"},{"name":"Referred"},{"name":"Social Media"},{"name":"Store Visit"}],"has_more":false}}
+
+API 200 shamel.api.routes.common.lookups.get_options?doctype=Customer Group&page=1&page_size=20&extra_filters=[["is_group","=",0]]&_=1796119103905 => {"message":{"status":200,"message":"fetch Customer Group options successfully","data":[{"name":"123"},{"name":"Individual"},{"name":"PW CG B 840148"},{"name":"PW CG C 840148"},{"name":"PW CG D 840148"},{"name":"PW CG E 840148"},{"name":"PW CG F 840148"},{"name":"q"}],"has_more":false}}
+
+API 200 shamel.api.routes.common.lookups.get_naming_series_options?doctype=Customer&_=1796119103904 => {"message":{"status":200,"message":"fetch Naming Series options successfully","data":["CU-.YYYY.-","CU-.YYYY.-k"]}}
+
+API 200 shamel.api.routes.crm.customer.get_customer_defaults?_=1796119103913 => {"message":{"status":200,"message":"fetch customer defaults successfully","data":{"values":{"naming_series":"CU-.YYYY.-","custom_company":null,"customer_group":"Individual","territory":"KSA"},"locked":[]}}}
+
+ADD https://test.hr.azzrk.com/desk/shamel#/customers
+
+FIELDS {}
+
+LABELS []
+
+TABS ["إضافة عميل","آخر التحديثات","1","2","3","4","5","649"]
+
+  1 passed (43.8s)

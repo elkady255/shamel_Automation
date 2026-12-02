@@ -1,0 +1,236 @@
+
+Running 7 tests using 1 worker
+
+[1/7] [chromium] › Shamel\dn-sheet.spec.ts:31:5 › H1 header: posting time, amended from, return fields, company, exchange rate
+  1) [chromium] › Shamel\dn-sheet.spec.ts:31:5 › H1 header: posting time, amended from, return fields, company, exchange rate 
+
+    Error: SH-05 Amended From is not shown on a new note (row 5)  Date 2026-12-02 Posting Time Amended From None Currency and Price Lis
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:40:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H1-header-posting-b44f8-ields-company-exchange-rate-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H1-header-posting-b44f8-ields-company-exchange-rate-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H1-header-posting-b44f8-ields-company-exchange-rate-chromium\error-context.md
+
+
+[2/7] [chromium] › Shamel\dn-sheet.spec.ts:54:5 › H2 picking settings, barcode scan area
+  2) [chromium] › Shamel\dn-sheet.spec.ts:54:5 › H2 picking settings, barcode scan area ────────────
+
+    Error: SH-09 Picking settings controls react: QR / camera action shows a message instead of being silently read-only (row 9) controls=0 text=Picking Settings Consider Rejected Warehouses Pick Manually Scan Barcode Scan Mode Prompt Quantity Delivery Note Items Add Row No items yet Add items to this delivery note. Total Quantity Item Totals Taxes and Charges Tax Category Shipping Rule Incot
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:60:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H2-picking-settings-barcode-scan-area-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H2-picking-settings-barcode-scan-area-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H2-picking-settings-barcode-scan-area-chromium\error-context.md
+
+
+[3/7] [chromium] › Shamel\dn-sheet.spec.ts:67:5 › H3 items table: row validation, warehouse and quantities
+[4/7] [chromium] › Shamel\dn-sheet.spec.ts:94:5 › H4 item list and Edit Row
+  3) [chromium] › Shamel\dn-sheet.spec.ts:94:5 › H4 item list and Edit Row ─────────────────────────
+
+    Error: SH-16b Item Group is filled from the item (row 18) value="QA-DN Brand Item"
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:119:7
+
+    Error: SH-18 Customer Item Code and Brand Name are filled from the item (row 20) code="QA-DN Brand Item" brand="QA-DN Brand Item" expected علامة تجارية
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:120:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H4-item-list-and-Edit-Row-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H4-item-list-and-Edit-Row-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H4-item-list-and-Edit-Row-chromium\error-context.md
+
+
+[5/7] [chromium] › Shamel\dn-sheet.spec.ts:127:5 › H5 totals, shipping rules, taxes table
+  4) [chromium] › Shamel\dn-sheet.spec.ts:127:5 › H5 totals, shipping rules, taxes table ───────────
+
+    Error: SH-21 Item totals (Total Qty, Total) are fetched automatically (row 23) ["PW Packing Customer","Ahmed Ebrahim CO.","MAT-DN-.YYYY.-","on","10:39","PW-PS-ITEM-A","Stores - E","4","4","4","8"]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:132:7
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').locator('table:visible').last().locator('tbody tr').first().getByPlaceholder(/Account|Select/).first()
+
+
+      149 |   rec.check('SH-25', 'Add Row in the taxes table adds a row (row 29)', n >= 1, `rows=${n}`);
+      150 |   if (n) {
+    > 151 |     const acc = rows.first().getByPlaceholder(/Account|Select/).first(); await acc.click(); await wait(page, 4000);
+          |                                                                                    ^
+      152 |     const opts = await page.getByRole('option').count(); await shot(page, 'sh24-tax-account');
+      153 |     rec.check('SH-24', 'Account list in the taxes table opens without hanging (row 27)', opts > 0, `options=${opts}`);
+      154 |     if (opts) { await page.getByRole('option').first().click(); await wait(page, 3500); }
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:151:84
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H5-totals-shipping-rules-taxes-table-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H5-totals-shipping-rules-taxes-table-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H5-totals-shipping-rules-taxes-table-chromium\error-context.md
+
+
+[6/7] [chromium] › Shamel\dn-sheet.spec.ts:165:5 › H6 add a Delivery Note from the screen and the list search
+  5) [chromium] › Shamel\dn-sheet.spec.ts:165:5 › H6 add a Delivery Note from the screen and the list search 
+
+    Error: SH-28 Add Delivery Note saves with the mandatory data entered (row 30) url=https://test.hr.azzrk.com/desk/shamel#/inventory/delivery-note/new calls=["200 shamel.api.routes.inventory.transactions.delivery_note.calculate_item_totals {\"message\":{\"status\":200,\"message\":\"Item totals calculated successfully\",\"data\":{\"total\":0.0,\"base_total\":0.0,\"net_total\":0.0,\"base_net_total\":0.0,\"total_net_weight\":4.0,\"rows\":[{\"index\":null,\"amount\""] errors=[] toast=Price List *Price List is required | Price List is required | Warning Please complete all required fields and fix the highlighted errors before saving.
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:176:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H6-add-a-Delivery-a6b46--screen-and-the-list-search-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H6-add-a-Delivery-a6b46--screen-and-the-list-search-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H6-add-a-Delivery-a6b46--screen-and-the-list-search-chromium\error-context.md
+
+
+[7/7] [chromium] › Shamel\dn-sheet.spec.ts:182:5 › H7 posting date in the future
+  6) [chromium] › Shamel\dn-sheet.spec.ts:182:5 › H7 posting date in the future ────────────────────
+
+    Error: SH-34 Date field found no date input
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:196:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H7-posting-date-in-the-future-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H7-posting-date-in-the-future-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H7-posting-date-in-the-future-chromium\error-context.md
+
+
+  6 failed
+    [chromium] › Shamel\dn-sheet.spec.ts:31:5 › H1 header: posting time, amended from, return fields, company, exchange rate 
+    [chromium] › Shamel\dn-sheet.spec.ts:54:5 › H2 picking settings, barcode scan area ─────────────
+    [chromium] › Shamel\dn-sheet.spec.ts:94:5 › H4 item list and Edit Row ──────────────────────────
+    [chromium] › Shamel\dn-sheet.spec.ts:127:5 › H5 totals, shipping rules, taxes table ────────────
+    [chromium] › Shamel\dn-sheet.spec.ts:165:5 › H6 add a Delivery Note from the screen and the list search 
+    [chromium] › Shamel\dn-sheet.spec.ts:182:5 › H7 posting date in the future ─────────────────────
+  1 passed (4.3m)

@@ -1,0 +1,114 @@
+{"id":"DNG-004","text":"Customer with a primary billing address: it is filled automatically","ok":false,"detail":"billing=\"\" (expected the primary address QA-DN A-primary 939534)","known":""}
+{"id":"DNG-015","text":"Contact Person is filled from the primary contact","ok":false,"detail":"contact=\"\"","known":""}
+{"id":"DNG-003","text":"The billing address list shows this customer addresses only","ok":false,"detail":"90 options: _EGS Test Co Head Office-Billing | _EGS Test Elsewhere-Billing | _ZATCA Engine Buyer-Billing | _ZATCA Invoice Buyer Address-Billing","known":""}
+{"id":"DNG-014","text":"Contact Person lists only this customer contacts","ok":false,"detail":"20 options: ُ | ‎ ابو نايف | ‎ ابو همام سليمان | ‎ تركي ‎","known":""}
+{"id":"DNG-022","text":"Contact Details is read-only","ok":true,"detail":"label field \"تلقائي\"","known":""}
+{"id":"DNG-021","text":"Contact details text","ok":null,"detail":"تفاصيل جهة الاتصال عنوان الشحن عنوان الشحن عنوان الشحن عنوان الشركة اسم عنوان الشركة عنوان الشركة جهة الاتصال تفاصيل جهة الاتصال الشروط الشروط محتوى الشروط والأ"}
+{"id":"DNG-012","text":"The address label updates when the address changes","ok":true,"detail":"","known":""}
+{"id":"DNG-008","text":"The automatic billing address can be replaced","ok":false,"detail":"","known":""}
+{"id":"DNG-009","text":"clear control","ok":null,"detail":"0"}
+{"id":"DNG-006","text":"Billing address falls back to the latest created address when none is primary","ok":false,"detail":"billing=\"\"","known":""}
+{"id":"DNG-017","text":"Contact Person falls back to the latest created contact","ok":false,"detail":"contact=\"\"","known":""}
+{"id":"DNG-007","text":"A customer without address leaves the billing address empty without an error","ok":true,"detail":"","known":""}
+{"id":"DNG-019","text":"Contact Person may stay empty","ok":true,"detail":"","known":""}
+{"id":"DNG-029","text":"Shipping Address may stay empty","ok":true,"detail":"","known":""}
+{"id":"DNG-026","text":"Shipping address is filled automatically (the one marked as shipping address, else the primary)","ok":false,"detail":"shipping=\"\" expected QA-DN A-ship 939534","known":""}
+{"id":"DNG-027","text":"Shipping address falls back to the latest created address","ok":false,"detail":"shipping=\"\"","known":""}
+{"id":"DNG-037","text":"Company address is filled (latest created company address)","ok":false,"detail":"company address=\"\"","known":""}
+{"id":"DNG-041","text":"Company Contact Person is filled","ok":false,"detail":"company contact=\"\"","known":""}
+{"id":"DNG-038","text":"Company Address may be left empty","ok":true,"detail":"not asserted: field is optional","known":""}
+{"id":"DNG-030","text":"shipping address label","ok":null,"detail":""}
+{"id":"DNG-031","text":"Shipping address label is read-only","ok":true,"detail":"disabled=false","known":""}
+{"id":"DNG-044","text":"Terms is a list of templates","ok":true,"detail":"dsfsdfsdf | PW TC C 074765 | PW Terms | شرط جديد","known":""}
+{"id":"DNG-046","text":"Terms may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNG-053","text":"Terms content stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNG-054","text":"Terms content accepts Arabic, numbers and symbols","ok":true,"detail":"","known":""}
+{"id":"DNG-050","text":"Terms content of 1 character shows a minimum length hint","ok":true,"detail":"محتوى الشروط والأحكام يجب أن يتكون محتوى الشروط والأحكام من 3 أحرف على الأقل 1/500 إلغاء حفظ","known":""}
+{"id":"DNG-045","text":"Choosing a Terms template fills the content with its text","ok":false,"detail":"template=\"dsfsdfsdf\" content=\"dsfsdfsdf\" real text=\"sdfsdfsdffdjkgnjfkdlg\"","known":""}
+{"id":"DNM-002","text":"Status is a read-only label showing Draft","ok":false,"detail":"value= disabled=false","known":""}
+{"id":"DNM-004","text":"Status label is shown in Arabic (مسودة) in the Arabic interface","ok":false,"detail":"shows \"\"","known":""}
+{"id":"DNM-045","text":"Language is a read-only label","ok":true,"detail":"disabled=false value=\"\"","known":""}
+{"id":"DNM-043","text":"Letter Head is a list","ok":true,"detail":"Basma | Fadaa | Infugram","known":""}
+{"id":"DNM-049","text":"UTM Source is a list","ok":true,"detail":"AI Hot Calls | Campaign | Existing Customer","known":""}
+{"id":"DNM-050","text":"UTM Source may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNM-047","text":"print checkboxes","ok":null,"detail":"count=2 states=[false,false]"}
+{"id":"DNM-006","text":"Transporter offers only suppliers marked as transporters","ok":false,"detail":"18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim","known":""}
+{"id":"DNM-017","text":"Driver is a list","ok":true,"detail":"4 options","known":""}
+{"id":"DNM-014","text":"Delivery Trip options","ok":null,"detail":"4: MAT-DT-2026-00001 | MAT-DT-2026-00002 | MAT-DT-2026-00003"}
+{"id":"DNM-009","text":"أدخل رقم الإيصال stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-001","text":"read-only style fields on More Info","ok":null,"detail":"[\"\",\"\",\"0\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Draft\",\"\"]"}
+{"id":"DNM-002","text":"Status is a read-only label showing Draft","ok":true,"detail":"index=22 value=Draft disabled=false readonly=","known":""}
+{"id":"DNM-004","text":"Status label is shown in Arabic (مسودة) in the Arabic interface","ok":false,"detail":"shows \"Draft\"","known":""}
+{"id":"DNM-045","text":"Language is a read-only label","ok":true,"detail":"disabled=false value=\"\"","known":""}
+{"id":"DNM-043","text":"Letter Head is a list","ok":true,"detail":"Basma | Fadaa | Infugram","known":""}
+{"id":"DNM-049","text":"UTM Source is a list","ok":true,"detail":"AI Hot Calls | Campaign | Existing Customer","known":""}
+{"id":"DNM-050","text":"UTM Source may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNM-047","text":"print checkboxes","ok":null,"detail":"count=2 states=[false,false]"}
+{"id":"DNM-006","text":"Transporter offers only suppliers marked as transporters","ok":false,"detail":"18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim","known":""}
+{"id":"DNM-017","text":"Driver is a list","ok":true,"detail":"4 options","known":""}
+{"id":"DNM-014","text":"Delivery Trip options","ok":null,"detail":"4: MAT-DT-2026-00001 | MAT-DT-2026-00002 | MAT-DT-2026-00003"}
+{"id":"DNM-009","text":"أدخل رقم الإيصال stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-001","text":"read-only style fields on More Info","ok":null,"detail":"[\"\",\"\",\"0\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Draft\",\"\"]"}
+{"id":"DNM-002","text":"Status is a read-only label showing Draft","ok":true,"detail":"index=22 value=Draft disabled=false readonly=","known":""}
+{"id":"DNM-004","text":"Status label is shown in Arabic (مسودة) in the Arabic interface","ok":false,"detail":"shows \"Draft\" (the details screen and the list show Arabic statuses)","known":""}
+{"id":"DNM-045","text":"Language is a read-only label","ok":true,"detail":"disabled=false value=\"\"","known":""}
+{"id":"DNM-043","text":"Letter Head is a list","ok":true,"detail":"Basma | Fadaa | Infugram","known":""}
+{"id":"DNM-049","text":"UTM Source is a list","ok":true,"detail":"AI Hot Calls | Campaign | Existing Customer","known":""}
+{"id":"DNM-050","text":"UTM Source may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNM-047","text":"print checkboxes","ok":null,"detail":"count=2 states=[false,false]"}
+{"id":"DNM-006","text":"Transporter offers only suppliers marked as transporters","ok":false,"detail":"18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim","known":""}
+{"id":"DNM-017","text":"Driver is a list","ok":true,"detail":"4 options","known":""}
+{"id":"DNM-014","text":"Delivery Trip options","ok":null,"detail":"4: MAT-DT-2026-00001 | MAT-DT-2026-00002 | MAT-DT-2026-00003"}
+{"id":"DNM-009","text":"أدخل رقم الإيصال stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-021e","text":"أدخل رقم المركبة could not be exercised","ok":null,"detail":"locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('main').getByPlaceholder('أدخل رقم المركبة').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"text\" maxlength=\"1"}
+{"id":"DNM-031","text":"أدخل اسم السائق stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-039","text":"أدخل رقم أمر شراء العميل stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNM-020","text":"Transporter Receipt Date and Customer PO Date are date pickers","ok":false,"detail":"date fields=4","known":""}
+{"id":"DNM-001","text":"read-only style fields on More Info","ok":null,"detail":"[\"\",\"\",\"0\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Draft\",\"\"]"}
+{"id":"DNM-002","text":"Status is a read-only label showing Draft","ok":true,"detail":"index=22 value=Draft disabled=false readonly=","known":""}
+{"id":"DNM-004","text":"Status label is shown in Arabic (مسودة) in the Arabic interface","ok":false,"detail":"shows \"Draft\" (the details screen and the list show Arabic statuses)","known":""}
+{"id":"DNM-045","text":"Language is a read-only label","ok":true,"detail":"disabled=false value=\"\"","known":""}
+{"id":"DNM-043","text":"Letter Head is a list","ok":true,"detail":"Basma | Fadaa | Infugram","known":""}
+{"id":"DNM-049","text":"UTM Source is a list","ok":true,"detail":"AI Hot Calls | Campaign | Existing Customer","known":""}
+{"id":"DNM-050","text":"UTM Source may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNM-047","text":"print checkboxes","ok":null,"detail":"count=2 states=[false,false]"}
+{"id":"DNM-006","text":"Transporter offers only suppliers marked as transporters","ok":false,"detail":"18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim","known":""}
+{"id":"DNM-017","text":"Driver is a list","ok":true,"detail":"4 options","known":""}
+{"id":"DNM-014","text":"Delivery Trip options","ok":null,"detail":"4: MAT-DT-2026-00001 | MAT-DT-2026-00002 | MAT-DT-2026-00003"}
+{"id":"DNM-009","text":"أدخل رقم الإيصال stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-021e","text":"أدخل رقم المركبة could not be exercised","ok":null,"detail":"locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('main').getByPlaceholder('أدخل رقم المركبة').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"text\" maxlength=\"1"}
+{"id":"DNM-031","text":"أدخل اسم السائق stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-039e","text":"أدخل رقم أمر شراء العميل could not be exercised","ok":null,"detail":"locator.pressSequentially: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('main').getByPlaceholder('أدخل رقم أمر شراء العميل').first()\u001b[22m\n\u001b[2m    - locator resolved to <textarea m"}
+{"id":"DNM-020","text":"Transporter Receipt Date and Customer PO Date are date pickers","ok":true,"detail":"date fields=2","known":""}
+{"id":"DNM-001","text":"read-only style fields on More Info","ok":null,"detail":"[\"\",\"\",\"0\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Draft\",\"\"]"}
+{"id":"DNM-002","text":"Status is a read-only label showing Draft","ok":true,"detail":"index=22 value=Draft disabled=false readonly=","known":""}
+{"id":"DNM-004","text":"Status label is shown in Arabic (مسودة) in the Arabic interface","ok":false,"detail":"shows \"Draft\" (the details screen and the list show Arabic statuses)","known":""}
+{"id":"DNM-045","text":"Language is a read-only label","ok":true,"detail":"disabled=false value=\"\"","known":""}
+{"id":"DNM-043","text":"Letter Head is a list","ok":true,"detail":"Basma | Fadaa | Infugram","known":""}
+{"id":"DNM-049","text":"UTM Source is a list","ok":true,"detail":"AI Hot Calls | Campaign | Existing Customer","known":""}
+{"id":"DNM-050","text":"UTM Source may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNM-047","text":"print checkboxes","ok":null,"detail":"count=2 states=[false,false]"}
+{"id":"DNM-006","text":"Transporter offers only suppliers marked as transporters","ok":false,"detail":"18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim","known":""}
+{"id":"DNM-017","text":"Driver is a list","ok":true,"detail":"4 options","known":""}
+{"id":"DNM-014","text":"Delivery Trip options","ok":null,"detail":"4: MAT-DT-2026-00001 | MAT-DT-2026-00002 | MAT-DT-2026-00003"}
+{"id":"DNM-009","text":"أدخل رقم الإيصال stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-021e","text":"أدخل رقم المركبة could not be exercised","ok":null,"detail":"locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('main').getByPlaceholder('أدخل رقم المركبة').visible().first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"text\" ma"}
+{"id":"DNM-031","text":"أدخل اسم السائق stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-039","text":"أدخل رقم أمر شراء العميل stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNM-020","text":"Transporter Receipt Date and Customer PO Date are date pickers","ok":true,"detail":"date fields=2","known":""}
+{"id":"DNM-001","text":"read-only style fields on More Info","ok":null,"detail":"[\"\",\"\",\"0\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"Draft\",\"\"]"}
+{"id":"DNM-002","text":"Status is a read-only label showing Draft","ok":true,"detail":"index=22 value=Draft disabled=false readonly=","known":""}
+{"id":"DNM-004","text":"Status label is shown in Arabic (مسودة) in the Arabic interface","ok":false,"detail":"shows \"Draft\" (the details screen and the list show Arabic statuses)","known":""}
+{"id":"DNM-045","text":"Language is a read-only label","ok":true,"detail":"disabled=false value=\"\"","known":""}
+{"id":"DNM-043","text":"Letter Head is a list","ok":true,"detail":"Basma | Fadaa | Infugram","known":""}
+{"id":"DNM-049","text":"UTM Source is a list","ok":true,"detail":"AI Hot Calls | Campaign | Existing Customer","known":""}
+{"id":"DNM-050","text":"UTM Source may be left empty","ok":true,"detail":"","known":""}
+{"id":"DNM-047","text":"print checkboxes","ok":null,"detail":"count=2 states=[false,false]"}
+{"id":"DNM-006","text":"Transporter offers only suppliers marked as transporters","ok":false,"detail":"18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim","known":""}
+{"id":"DNM-017","text":"Driver is a list","ok":true,"detail":"4 options","known":""}
+{"id":"DNM-014","text":"Delivery Trip options","ok":null,"detail":"4: MAT-DT-2026-00001 | MAT-DT-2026-00002 | MAT-DT-2026-00003"}
+{"id":"DNM-009","text":"أدخل رقم الإيصال stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-021","text":"أدخل رقم المركبة stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-031","text":"أدخل اسم السائق stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNM-039","text":"أدخل رقم أمر شراء العميل stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNM-020","text":"Transporter Receipt Date and Customer PO Date are date pickers","ok":true,"detail":"date fields=2","known":""}

@@ -1,0 +1,80 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [chromium] › Shamel\dn-so.spec.ts:21:5 › SO1 pop-up content, search and filters (TC-DNA-296..305)
+  1) [chromium] › Shamel\dn-so.spec.ts:21:5 › SO1 pop-up content, search and filters (TC-DNA-296..305) 
+
+    Error: DNA-305 The order name is a link to the Sales Order details links in first row=0
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-so.spec.ts:40:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out9\dn-so-SO1-pop-up-content-search-and-filters-TC-DNA-296-305--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out9\dn-so-SO1-pop-up-content-search-and-filters-TC-DNA-296-305--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out9\dn-so-SO1-pop-up-content-search-and-filters-TC-DNA-296-305--chromium\error-context.md
+
+
+[2/2] [chromium] › Shamel\dn-so.spec.ts:44:5 › SO2 Get Items (TC-DNA-306..310)
+  2) [chromium] › Shamel\dn-so.spec.ts:44:5 › SO2 Get Items (TC-DNA-306..310) ──────────────────────
+
+    TimeoutError: locator.click: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('.qr-dialog:visible, .base-modal:visible, [role=dialog]:visible').last().getByRole('button', { name: /جلب|إضافة|تأكيد/ }).last()
+        - locator resolved to <button disabled data-v-dc1b82c5="" class="primary-btn">جلب الأصناف</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+          - waiting 100ms
+        28 × waiting for element to be visible, enabled and stable
+           - element is not enabled
+         - retrying click action
+           - waiting 500ms
+
+
+      47 |   const first = d.locator('tbody tr').first(); const so = (await first.innerText()).match(/SAL-ORD-[\w-]+/)?.[0] ?? '';
+      48 |   const itemsOf = async (n: string) => (await api.get('Sales Order', n)).items as { item_code: string; qty: number; delivered_qty: number }[];
+    > 49 |   if (await confirm.count()) { await confirm.click(); await w(page, 2500); const rowsNo = await main(page).locator('tbody tr').count(); rec.check('DNA-309', 'Get Items without selecting an order adds nothing and says why', rowsNo === 0, `rows added=${rowsNo} message=${(await page.locator('[role=dialog]:visible').allInnerTexts()).join(' ').replace(/\s+/g, ' ').slice(0, 120)}`); }
+         |                                              ^
+      50 |   await open(page); const d2 = dlg(page);
+      51 |   const row = d2.locator('tbody tr').filter({ hasText: so }).first(); const cb = row.locator('.sr-checkbox, input[type=checkbox]').first(); await cb.click({ force: true }).catch(() => row.click()); await w(page, 800);
+      52 |   const c2 = d2.getByRole('button', { name: /جلب|إضافة|تأكيد/ }).last(); if (await c2.count()) { await c2.click(); await w(page, 5000); }
+        at c:\Playwright_Automation\Shamel\dn-so.spec.ts:49:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out9\dn-so-SO2-Get-Items-TC-DNA-306-310--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out9\dn-so-SO2-Get-Items-TC-DNA-306-310--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out9\dn-so-SO2-Get-Items-TC-DNA-306-310--chromium\error-context.md
+
+
+  2 failed
+    [chromium] › Shamel\dn-so.spec.ts:21:5 › SO1 pop-up content, search and filters (TC-DNA-296..305) 
+    [chromium] › Shamel\dn-so.spec.ts:44:5 › SO2 Get Items (TC-DNA-306..310) ───────────────────────

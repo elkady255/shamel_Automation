@@ -1,0 +1,8 @@
+{"id":"E01-1","text":"Assign saves the assignment","ok":false,"detail":"[\"Administrator\"]","known":""}
+{"id":"E01-2","text":"A tag is added to the account","ok":false,"detail":"null","known":""}
+{"id":"E01-3","text":"A file is attached to the account","ok":true,"detail":"[{\"file_name\":\"qa-coa-attach.txt\"}]","known":""}
+{"id":"E02-1","text":"After a refused conversion the Is Group switch returns to its old position","ok":false,"detail":"before=false shown=true currency shown=true save=ig-btn ig-btn-primary ig-btn--disabled","known":""}
+{"id":"E02-2","text":"Nothing changed on the server","ok":true,"detail":"","known":""}
+{"id":"E03-1","text":"An enabled account of the company is offered","ok":true,"detail":"[\"QA-COA Offset E1130 - EGST - QA-COA Offset E1130\"]","known":""}
+{"id":"E03-2","text":"A disabled account is not offered","ok":true,"detail":"[]","known":""}
+{"id":"E03-3","text":"Enabled again at the end","ok":true,"detail":"","known":""}

@@ -1,0 +1,57 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\dn-serial.spec.ts:88:5 › SB4 the row checkbox "Use Serial No / Batch Fields" toggles the fields (TC-DNA-192, 193)
+  1) [chromium] › Shamel\dn-serial.spec.ts:88:5 › SB4 the row checkbox "Use Serial No / Batch Fields" toggles the fields (TC-DNA-192, 193) 
+
+    Error: DNA-192 Ticking "Use Serial No / Batch Fields" hides the picker button and the bundle field after={"picker":true,"bundle":true,"serial":true,"batch":true}
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-serial.spec.ts:94:7
+
+    Error: DNA-193 Serial No / Batch No fields are hidden while the checkbox is unticked checkbox state at start=false; serial text area shown before ticking=true
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-serial.spec.ts:95:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out11\dn-serial-SB4-the-row-chec-83e22--the-fields-TC-DNA-192-193--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out11\dn-serial-SB4-the-row-chec-83e22--the-fields-TC-DNA-192-193--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out11\dn-serial-SB4-the-row-chec-83e22--the-fields-TC-DNA-192-193--chromium\error-context.md
+
+    Error Context: Shamel\dn-results\out11\dn-serial-SB4-the-row-chec-83e22--the-fields-TC-DNA-192-193--chromium\error-context.md
+
+
+  1 failed
+    [chromium] › Shamel\dn-serial.spec.ts:88:5 › SB4 the row checkbox "Use Serial No / Batch Fields" toggles the fields (TC-DNA-192, 193) 

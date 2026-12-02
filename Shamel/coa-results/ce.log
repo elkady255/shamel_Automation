@@ -1,0 +1,282 @@
+
+Running 8 tests using 1 worker
+
+[1/8] [chromium] › Shamel\coa-c-list.spec.ts:27:5 › C01 search, selection and action bar
+  1) [chromium] › Shamel\coa-c-list.spec.ts:27:5 › C01 search, selection and action bar ────────────
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('tbody tr').filter({ hasText: 'QA-COA Offset E1130' }).first().locator('input[type=checkbox]')
+
+
+      20 | async function tick(p: Page, text: string) {
+      21 |   if (!/QA-COA/.test(text)) throw new Error('only QA rows may be selected');
+    > 22 |   await rows(p).filter({ hasText: text }).first().locator('input[type=checkbox]').click({ force: true }); await c.wait(900);
+         |                                                                                   ^
+      23 | }
+      24 | const bar = (p: Page, cls: string) => u.main(p).locator(`button.${cls}:visible`).first();
+      25 | const key = () => c.run();
+        at tick (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:22:83)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:32:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C01-search-selection-and-action-bar-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C01-search-selection-and-action-bar-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C01-search-selection-and-action-bar-chromium\error-context.md
+
+
+[2/8] [chromium] › Shamel\coa-c-list.spec.ts:47:5 › C02 bulk Edit pop-up
+  2) [chromium] › Shamel\coa-c-list.spec.ts:47:5 › C02 bulk Edit pop-up ────────────────────────────
+
+    Error: C02-5 Only fields of the Account screen are offered معطل ، حساب رئيسي ، العملة ، الحساب الأب ، نوع الحساب ، مجمد ، يجب أن يكون الرصيد ، تضمين في الإجمالي
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:60:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C02-bulk-Edit-pop-up-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C02-bulk-Edit-pop-up-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C02-bulk-Edit-pop-up-chromium\error-context.md
+
+
+[3/8] [chromium] › Shamel\coa-c-list.spec.ts:72:5 › C03 bulk edit of two accounts
+  3) [chromium] › Shamel\coa-c-list.spec.ts:72:5 › C03 bulk edit of two accounts ───────────────────
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('tbody tr').filter({ hasText: 'QA-COA Mover E1130' }).first().locator('input[type=checkbox]')
+
+
+      20 | async function tick(p: Page, text: string) {
+      21 |   if (!/QA-COA/.test(text)) throw new Error('only QA rows may be selected');
+    > 22 |   await rows(p).filter({ hasText: text }).first().locator('input[type=checkbox]').click({ force: true }); await c.wait(900);
+         |                                                                                   ^
+      23 | }
+      24 | const bar = (p: Page, cls: string) => u.main(p).locator(`button.${cls}:visible`).first();
+      25 | const key = () => c.run();
+        at tick (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:22:83)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:75:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C03-bulk-edit-of-two-accounts-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C03-bulk-edit-of-two-accounts-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C03-bulk-edit-of-two-accounts-chromium\error-context.md
+
+
+[4/8] [chromium] › Shamel\coa-c-list.spec.ts:88:5 › C04 export, assign, tags, print
+  4) [chromium] › Shamel\coa-c-list.spec.ts:88:5 › C04 export, assign, tags, print ─────────────────
+
+    Error: C04-1 Export produces a file or opens export options 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:101:55
+
+    Error: C04-2 Assign opens the assignment pop-up 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:102:59
+
+    Error: C04-4 Add tags opens a pop-up 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:103:53
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('button.clear-assign-btn:visible').first()
+        - locator resolved to <button disabled data-v-221df88b="" title="إلغاء الإسناد" data-action="clear-assign" class="tc-btn clear-assign-btn">…</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+          - waiting 100ms
+        38 × waiting for element to be visible, enabled and stable
+           - element is not enabled
+         - retrying click action
+           - waiting 500ms
+
+
+      93 |     const dl = page.waitForEvent('download', { timeout: 15_000 }).catch(() => null);
+      94 |     const popup = page.waitForEvent('popup', { timeout: 10_000 }).catch(() => null);
+    > 95 |     await c.watch(page); await bar(page, cls).click(); await c.wait(4000);
+         |                                               ^
+      96 |     const [d, w] = [await dl, await popup];
+      97 |     const t = await c.dialogText(page); await page.screenshot({ path: `Shamel/coa-results/${id}.png` });
+      98 |     rec.note(id, cls, `download=${d?.suggestedFilename() ?? ''} popup=${w?.url().slice(0, 150) ?? ''} ${await c.flashed(page)} :: ${t.slice(0, 700)}`);
+        at snap (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:95:47)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:105:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C04-export-assign-tags-print-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C04-export-assign-tags-print-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C04-export-assign-tags-print-chromium\error-context.md
+
+
+[5/8] [chromium] › Shamel\coa-c-list.spec.ts:109:5 › C05 delete from the list: cancel, and a linked account
+[6/8] [chromium] › Shamel\coa-e-extra.spec.ts:17:5 › E01 assign, tag and attach on a QA account
+  5) [chromium] › Shamel\coa-e-extra.spec.ts:17:5 › E01 assign, tag and attach on a QA account ─────
+
+    Error: E01-1 Assign saves the assignment ["Administrator"]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-e-extra.spec.ts:23:7
+
+    Error: E01-2 A tag is added to the account null
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-e-extra.spec.ts:27:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-e-extra-E01-assign-tag-and-attach-on-a-QA-account-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-e-extra-E01-assign-tag-and-attach-on-a-QA-account-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-e-extra-E01-assign-tag-and-attach-on-a-QA-account-chromium\error-context.md
+
+
+[7/8] [chromium] › Shamel\coa-e-extra.spec.ts:38:5 › E02 switch state after a refused conversion
+  6) [chromium] › Shamel\coa-e-extra.spec.ts:38:5 › E02 switch state after a refused conversion ────
+
+    Error: E02-1 After a refused conversion the Is Group switch returns to its old position before=false shown=true currency shown=true save=ig-btn ig-btn-primary ig-btn--disabled
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-e-extra.spec.ts:43:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-e-extra-E02-switch-state-after-a-refused-conversion-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-e-extra-E02-switch-state-after-a-refused-conversion-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-e-extra-E02-switch-state-after-a-refused-conversion-chromium\error-context.md
+
+
+[8/8] [chromium] › Shamel\coa-e-extra.spec.ts:47:5 › E03 disabled account in a Journal Entry of the same company
+  6 failed
+    [chromium] › Shamel\coa-c-list.spec.ts:27:5 › C01 search, selection and action bar ─────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:47:5 › C02 bulk Edit pop-up ─────────────────────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:72:5 › C03 bulk edit of two accounts ────────────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:88:5 › C04 export, assign, tags, print ──────────────────
+    [chromium] › Shamel\coa-e-extra.spec.ts:17:5 › E01 assign, tag and attach on a QA account ──────
+    [chromium] › Shamel\coa-e-extra.spec.ts:38:5 › E02 switch state after a refused conversion ─────
+  2 passed (10.1m)

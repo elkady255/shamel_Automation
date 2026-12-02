@@ -1,0 +1,55 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\dn-general.spec.ts:104:5 › G4 More Info tab (TC-DNM-001..051)
+  1) [chromium] › Shamel\dn-general.spec.ts:104:5 › G4 More Info tab (TC-DNM-001..051) ─────────────
+
+    Error: DNM-004 Status label is shown in Arabic (مسودة) in the Arabic interface shows "Draft" (the details screen and the list show Arabic statuses)
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:110:7
+
+    Error: DNM-006 Transporter offers only suppliers marked as transporters 18 offered, 0 real transporters; first: 1 | 5 | ahmed ebrahim
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-general.spec.ts:117:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out8\dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out8\dn-general-G4-More-Info-tab-TC-DNM-001-051--chromium\error-context.md
+
+
+  1 failed
+    [chromium] › Shamel\dn-general.spec.ts:104:5 › G4 More Info tab (TC-DNM-001..051) ──────────────

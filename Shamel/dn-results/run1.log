@@ -1,0 +1,1298 @@
+
+Running 98 tests using 1 worker
+
+[1/98] [setup] › Shamel\auth.setup.ts:20:6 › authenticate
+[2/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:26:7 › Header › TC-DNA-001/002/003 Add screen opens with the three tabs and disabled picking fields
+[3/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:37:7 › Header › TC-DNA-004/005/007 Customer is a searchable list: select one, and a search with no match lists nothing
+[4/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:47:7 › Header › TC-DNA-006/011 empty Customer and Series show an error message
+  1) [chromium] › Shamel\srs-delivery-note-add.spec.ts:47:7 › Header › TC-DNA-006/011 empty Customer and Series show an error message 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('main')
+    Timeout: 5000ms
+    Expected pattern: /required|mandatory|please/i
+    Received string:  "Welcome Administrator !ANAdministratoradmin@example.comSubscription & BillingالعربيةLogout72Add Delivery NoteUpdate Item LocationGet Items From Sales OrderDetailsGeneral InfoMore InfoBasic InformationCustomer *Company *Series *Edit Posting Date And TimeDate2026-12-02Posting TimeAmended FromNoneCurrency and Price ListCurrency *Exchange RatePrice List *Price List CurrencyPrice List Exchange RateIgnore Pricing RulePicking SettingsConsider Rejected WarehousesPick ManuallyScan Barcode·········
+        Scan ModePrompt QuantityDelivery Note ItemsAdd Row····
+    No items yetAdd items to this delivery note.Total QuantityItem TotalsTotal (Currency)Total (Company Currency)Total Net WeightNet Total (Currency)Net Total (Company Currency)Taxes and ChargesTax CategoryShipping RuleIncotermSales Taxes and ChargesAdd Tax····
+    No taxes addedAdd taxes to this delivery note.Total Taxes and Charges (Company Currency)Total Taxes and Charges (Currency)Totals (Currency)Grand Total (Currency)Rounding Adjustment (Currency)Rounded Total (Currency)Totals (Company Currency)Grand Total (Company Currency)Rounding Adjustment (Company Currency)Rounded Total (Company Currency)Additional DiscountApply Additional Discount OnAdditional Discount PercentageAdditional Discount Amount (Company Currency)Additional Discount Amount (Currency)Billing AddressCustomer Address NameAddressContact PersonContact DetailsShipping AddressShipping AddressShipping AddressCompany AddressCompany Address NameCompany AddressContact PersonContact DetailsTermsTermsTerms and Conditions Content0/500StatusStatusTransporter InfoTransporterTransporter Receipt NoDelivery TripDriverTransporter Receipt DateVehicle NoDriver NameCustomer PO DetailsCustomer Purchase Order DateCustomer Purchase Order No0/500Print SettingsLetter HeadLanguagePrint without AmountGroup Same ItemsUTM AnalyticsSourceCancelSave"
+
+    Call log:
+      - Expect "toContainText" getByRole('main') with timeout 5000ms
+      - waiting for getByRole('main')
+        7 × locator resolved to <main class="emp-content">…</main>
+          - unexpected value "Welcome Administrator !ANAdministratoradmin@example.comSubscription & BillingالعربيةLogoutAdd Delivery NoteUpdate Item LocationGet Items From Sales OrderDetailsGeneral InfoMore InfoBasic InformationCustomer *Company *Series *Edit Posting Date And TimeDate2026-12-02Posting TimeAmended FromNoneCurrency and Price ListCurrency *Exchange RatePrice List *Price List CurrencyPrice List Exchange RateIgnore Pricing RulePicking SettingsConsider Rejected WarehousesPick ManuallyScan Barcode
+            
+        Scan ModePrompt QuantityDelivery Note ItemsAdd Row
+    
+    
+    
+    
+    No items yetAdd items to this delivery note.Total QuantityItem TotalsTotal (Currency)Total (Company Currency)Total Net WeightNet Total (Currency)Net Total (Company Currency)Taxes and ChargesTax CategoryShipping RuleIncotermSales Taxes and ChargesAdd Tax
+    
+    
+    
+    
+    No taxes addedAdd taxes to this delivery note.Total Taxes and Charges (Company Currency)Total Taxes and Charges (Currency)Totals (Currency)Grand Total (Currency)Rounding Adjustment (Currency)Rounded Total (Currency)Totals (Company Currency)Grand Total (Company Currency)Rounding Adjustment (Company Currency)Rounded Total (Company Currency)Additional DiscountApply Additional Discount OnAdditional Discount PercentageAdditional Discount Amount (Company Currency)Additional Discount Amount (Currency)Billing AddressCustomer Address NameAddressContact PersonContact DetailsShipping AddressShipping AddressShipping AddressCompany AddressCompany Address NameCompany AddressContact PersonContact DetailsTermsTermsTerms and Conditions Content0/500StatusStatusTransporter InfoTransporterTransporter Receipt NoDelivery TripDriverTransporter Receipt DateVehicle NoDriver NameCustomer PO DetailsCustomer Purchase Order DateCustomer Purchase Order No0/500Print SettingsLetter HeadLanguagePrint without AmountGroup Same ItemsUTM AnalyticsSourceCancelSave"
+        6 × locator resolved to <main class="emp-content">…</main>
+          - unexpected value "Welcome Administrator !ANAdministratoradmin@example.comSubscription & BillingالعربيةLogout72Add Delivery NoteUpdate Item LocationGet Items From Sales OrderDetailsGeneral InfoMore InfoBasic InformationCustomer *Company *Series *Edit Posting Date And TimeDate2026-12-02Posting TimeAmended FromNoneCurrency and Price ListCurrency *Exchange RatePrice List *Price List CurrencyPrice List Exchange RateIgnore Pricing RulePicking SettingsConsider Rejected WarehousesPick ManuallyScan Barcode
+            
+        Scan ModePrompt QuantityDelivery Note ItemsAdd Row
+    
+    
+    
+    
+    No items yetAdd items to this delivery note.Total QuantityItem TotalsTotal (Currency)Total (Company Currency)Total Net WeightNet Total (Currency)Net Total (Company Currency)Taxes and ChargesTax CategoryShipping RuleIncotermSales Taxes and ChargesAdd Tax
+    
+    
+    
+    
+    No taxes addedAdd taxes to this delivery note.Total Taxes and Charges (Company Currency)Total Taxes and Charges (Currency)Totals (Currency)Grand Total (Currency)Rounding Adjustment (Currency)Rounded Total (Currency)Totals (Company Currency)Grand Total (Company Currency)Rounding Adjustment (Company Currency)Rounded Total (Company Currency)Additional DiscountApply Additional Discount OnAdditional Discount PercentageAdditional Discount Amount (Company Currency)Additional Discount Amount (Currency)Billing AddressCustomer Address NameAddressContact PersonContact DetailsShipping AddressShipping AddressShipping AddressCompany AddressCompany Address NameCompany AddressContact PersonContact DetailsTermsTermsTerms and Conditions Content0/500StatusStatusTransporter InfoTransporterTransporter Receipt NoDelivery TripDriverTransporter Receipt DateVehicle NoDriver NameCustomer PO DetailsCustomer Purchase Order DateCustomer Purchase Order No0/500Print SettingsLetter HeadLanguagePrint without AmountGroup Same ItemsUTM AnalyticsSourceCancelSave"
+
+
+      49 |     await dn.field('Select Customer').click(); await dn.field('Select Series').click(); await dn.field('Select Customer').click(); await page.keyboard.press('Escape');
+      50 |     await dn.main.getByText('Add Delivery Note').first().click();
+    > 51 |     await expect(dn.main).toContainText(/required|mandatory|please/i, { timeout: 5_000 });
+         |                           ^
+      52 |   });
+      53 |
+      54 |   test('TC-DNA-009/010 Series lists the naming series and one can be chosen', srs('UC2 Series'), async ({ page }) => {
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-add.spec.ts:51:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Head-f2401-eries-show-an-error-message-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Head-f2401-eries-show-an-error-message-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-add-Head-f2401-eries-show-an-error-message-chromium\error-context.md
+
+
+[5/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:54:7 › Header › TC-DNA-009/010 Series lists the naming series and one can be chosen
+[6/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:63:7 › Header › TC-DNA-012/014/015/017 Edit Posting Date And Time: the time is read-only until the checkbox is changed
+[7/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:74:7 › Header › TC-DNA-013/020/021/022 Amended From, Is Return, Issue Credit Note and Return Against are hidden on a new note
+  2) [chromium] › Shamel\srs-delivery-note-add.spec.ts:74:7 › Header › TC-DNA-013/020/021/022 Amended From, Is Return, Issue Credit Note and Return Against are hidden on a new note 
+
+    Error: expect(received).not.toContain(expected) // indexOf
+
+    Expected substring: not "Amended From"
+    Received string:        "Welcome Administrator !
+    
+    AN
+    
+    Administrator
+    admin@example.com
+    Add Delivery Note
+    Update Item Location
+    Get Items From Sales Order
+    Details
+    General Info
+    More Info
+    Basic Information
+    Customer *
+    Company *
+    Series *
+    Edit Posting Date And Time
+    Date
+    2026-12-02
+    Posting Time
+    Amended From
+    None
+    Currency and Price List
+    Picking Settings
+    Delivery Note Items
+    Add Row
+    No items yet
+    Add items to this delivery note.
+    Total Quantity
+    Item Totals
+    Taxes and Charges
+    Tax Category
+    Shipping Rule
+    Incoterm
+    Sales Taxes And Charges
+    Add Tax
+    No taxes added
+    Add taxes to this delivery note.
+    Total Taxes and Charges (Company Currency)
+    Total Taxes and Charges (Currency)
+    Totals (Currency)
+    Grand Total (Currency)
+    Rounding Adjustment (Currency)
+    Rounded Total (Currency)
+    Totals (Company Currency)
+    Grand Total (Company Currency)
+    Rounding Adjustment (Company Currency)
+    Rounded Total (Company Currency)
+    Additional Discount
+    Apply Additional Discount On
+    Additional Discount Percentage
+    Additional Discount Amount (Company Currency)
+    Additional Discount Amount (Currency)
+    Cancel
+    Save"
+
+      77 |     for (const t of ['Is Return', 'Issue Credit Note', 'Return Against']) expect(text, t).not.toContain(t);
+      78 |     observe('"Amended From" visible on a new note: ' + text.includes('Amended From'));
+    > 79 |     expect(text).not.toContain('Amended From');
+         |                      ^
+      80 |   });
+      81 | });
+      82 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-add.spec.ts:79:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Head-18fc5-st-are-hidden-on-a-new-note-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Head-18fc5-st-are-hidden-on-a-new-note-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-add-Head-18fc5-st-are-hidden-on-a-new-note-chromium\error-context.md
+
+
+[8/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:84:7 › Currency and Price List, Picking Settings › TC-DNA-023/034/035 Currency and Price List are lists; Price List defaults to Standard Selling
+  3) [chromium] › Shamel\srs-delivery-note-add.spec.ts:84:7 › Currency and Price List, Picking Settings › TC-DNA-023/034/035 Currency and Price List are lists; Price List defaults to Standard Selling 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Standard Selling"
+    Received: ""
+
+      86 |     const inputs = await inputsOf(page);
+      87 |     observe('currency "' + inputs.find((i) => i.ph === 'Select Currency')?.val + '"; price list "' + inputs.find((i) => i.ph === 'Select Price List')?.val + '"');
+    > 88 |     expect(inputs.find((i) => i.ph === 'Select Price List')?.val).toBe('Standard Selling');
+         |                                                                   ^
+      89 |   });
+      90 |
+      91 |   test('TC-DNA-024/027 Currency is fetched from the Company and Exchange Rate is 1 for the company currency', srs('UC2 Currency / Exchange Rate'), async ({ page }) => {
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-add.spec.ts:88:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Curr-d955b-efaults-to-Standard-Selling-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Curr-d955b-efaults-to-Standard-Selling-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-add-Curr-d955b-efaults-to-Standard-Selling-chromium\error-context.md
+
+
+[9/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:91:7 › Currency and Price List, Picking Settings › TC-DNA-024/027 Currency is fetched from the Company and Exchange Rate is 1 for the company currency
+[10/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:101:7 › Currency and Price List, Picking Settings › TC-DNA-041/043 Ignore Pricing Rule and Consider Rejected Warehouses checkboxes exist
+[11/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:108:7 › Currency and Price List, Picking Settings › TC-DNA-045/046/047/048/050/051 Scan Barcode, Pick Manually, Scan Mode and Prompt Quantity are disabled; the barcode field stops at 100
+[12/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:118:7 › Items table › TC-DNA-067/068/069 default columns, Add Row adds rows, rows are numbered
+  4) [chromium] › Shamel\srs-delivery-note-add.spec.ts:118:7 › Items table › TC-DNA-067/068/069 default columns, Add Row adds rows, rows are numbered 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Item"
+    Received array: ["Item *", "Warehouse *", "Qty *", "Qty (In Stock UOM)", "Picked Qty (In Stock UOM)"]
+
+      121 |     const headers = (await dn.main.locator('thead th').allInnerTexts()).map((h) => h.trim()).filter(Boolean);
+      122 |     observe('headers: ' + headers.join('|'));
+    > 123 |     for (const c of ['Item', 'Warehouse', 'Qty']) expect(headers).toContain(c);
+          |                                                                   ^
+      124 |     await expect(dn.main.locator('tbody tr')).toHaveCount(2);
+      125 |     expect(headers, 'a "No." column numbers the rows').toContain('No.');
+      126 |   });
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-add.spec.ts:123:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Item-4a8b5-adds-rows-rows-are-numbered-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Item-4a8b5-adds-rows-rows-are-numbered-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-add-Item-4a8b5-adds-rows-rows-are-numbered-chromium\error-context.md
+
+
+[13/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:128:7 › Items table › TC-DNA-070/071/074 Item lists only stock items; a search with no match lists nothing
+[14/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:141:7 › Items table › TC-DNA-076/078/079/094/099 Warehouse and Picked Qty are disabled while picking has not started
+[15/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:149:7 › Items table › TC-DNA-085/086/087 Qty accepts numbers only and stops at 100 characters
+[16/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:158:7 › Items table › TC-DNA-100/101/102 selecting rows shows the action bar and Delete removes the selected rows
+  5) [chromium] › Shamel\srs-delivery-note-add.spec.ts:158:7 › Items table › TC-DNA-100/101/102 selecting rows shows the action bar and Delete removes the selected rows 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').getByRole('button').filter({ hasText: /^Delete$/ }).first()
+
+
+      160 |     await rowSelect(0).click(); await rowSelect(1).click(); await page.waitForTimeout(800);
+      161 |     observe('buttons with a row selected: ' + (await dn.main.getByRole('button').allInnerTexts()).map((t) => t.trim()).filter(Boolean).slice(-6).join(' | '));
+    > 162 |     await dn.main.getByRole('button').filter({ hasText: /^Delete$/ }).first().click();
+          |                                                                               ^
+      163 |     await expect(dn.main.locator('tbody tr')).toHaveCount(1);
+      164 |   });
+      165 | });
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-add.spec.ts:162:79
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Item-6dadc-e-removes-the-selected-rows-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-add-Item-6dadc-e-removes-the-selected-rows-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-add-Item-6dadc-e-removes-the-selected-rows-chromium\error-context.md
+
+
+[17/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:169:7 › Settings popup and Edit Row popup › TC-DNA-103/110 the Items table has a Setting control in its header
+[18/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:174:7 › Settings popup and Edit Row popup › TC-DNA-115/116 Edit Row opens a popup with Item Information, Warehouse & Quantity, Pricing, Taxes & Amounts, Weight & Quality, References, Serial & Batch and Accounting
+[19/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:181:7 › Settings popup and Edit Row popup › TC-DNA-117/118/119/120/121/124/126 Edit Row: Item Group, Item Name, Customer Item Code and Brand are read-only; Description stops at 500
+[20/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > Warehouse & Quantity shows the fields the SRS lists
+[21/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > Pricing shows the fields the SRS lists
+[22/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > Taxes & Amounts shows the fields the SRS lists
+[23/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > Weight & Quality shows the fields the SRS lists
+[24/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > References shows the fields the SRS lists
+[25/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > Serial & Batch shows the fields the SRS lists
+[26/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:201:9 › Settings popup and Edit Row popup › TC-DNA-131..184 Edit Row > Accounting shows the fields the SRS lists
+[27/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:214:7 › Totals shown for a saved note › TC-DNA-205/206/209/212 Total Quantity and the totals match the saved note, and are read-only
+[28/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:226:7 › Totals shown for a saved note › TC-DNA-210/211 changing a Qty in a Draft updates Total Quantity
+[29/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:238:7 › Update Item Location and Get Items From Sales Order › TC-DNA-291/295 both buttons are shown on a Draft note
+[30/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:244:7 › Update Item Location and Get Items From Sales Order › TC-DNA-296/297/301/304 Get Items From Sales Order opens a popup that lists open Sales Orders, with search
+[31/98] [chromium] › Shamel\srs-delivery-note-add.spec.ts:253:7 › Update Item Location and Get Items From Sales Order › TC-DNA-292/293/294 Update Item Location opens a popup
+[32/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:28:7 › List display › TC-DNL-001/002/003 list loads; Add Delivery Note opens the Add screen
+[33/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:35:7 › List display › TC-DNL-004/005/007/010/011/013 columns: checkbox, ID, Status, % Amount Billed, % Returned, Grand Total
+[34/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:42:7 › List display › TC-DNL-009 list has a Date column
+  6) [chromium] › Shamel\srs-delivery-note-list.spec.ts:42:7 › List display › TC-DNL-009 list has a Date column 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Date"
+    Received array: ["", "ID", "Title", "Status", "% Amount Billed", "% Returned", "Grand Total"]
+
+      43 |     await dn.gotoList();
+      44 |     const headers = (await dn.table.getByRole('columnheader').allInnerTexts()).map((h) => h.trim());
+    > 45 |     expect(headers).toContain('Date');
+         |                     ^
+      46 |   });
+      47 |
+      48 |   test('TC-DNL-007/008 every Status is one of the SRS values; a new Draft shows Draft', srs('UC1 Status values'), async () => {
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:45:21
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Lis-2b0e2--009-list-has-a-Date-column-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Lis-2b0e2--009-list-has-a-Date-column-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Lis-2b0e2--009-list-has-a-Date-column-chromium\error-context.md
+
+
+[35/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:48:7 › List display › TC-DNL-007/008 every Status is one of the SRS values; a new Draft shows Draft
+[36/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:56:7 › List display › TC-DNL-006 clicking the ID opens the Delivery Note details
+[37/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:63:7 › List display › TC-DNL-010 Grand Total shows the note total
+[38/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:72:7 › Row selection and action bar › TC-DNL-015/016/017 one row, several rows, then none: the action bar follows the selection
+[39/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:80:7 › Row selection and action bar › header checkbox selects every row on the page and clears them; Select All in the bar selects all rows
+[40/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:92:7 › Row selection and action bar › TC-DNL-018 the action bar has Edit, Export, Assign, Clear Assignment, Add Tags and Print
+[41/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:103:7 › Row selection and action bar › TC-DNL-030/031/033/035/038/039 Deliver, Cancel, Delete and Close depend on the status (Draft, To Bill, Cancelled, Closed)
+  7) [chromium] › Shamel\srs-delivery-note-list.spec.ts:103:7 › Row selection and action bar › TC-DNL-030/031/033/035/038/039 Deliver, Cancel, Delete and Close depend on the status (Draft, To Bill, Cancelled, Closed) 
+
+    Error: To Bill: Cancel shown
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      107 |     expect.soft(d.Cancel, 'Draft: Cancel hidden').toBe(false);
+      108 |     expect.soft(d.Deliver, 'Draft: Deliver hidden').toBe(false);
+    > 109 |     expect.soft(s.Cancel, 'To Bill: Cancel shown').toBe(true);
+          |                                                    ^
+      110 |     expect.soft(s.Delete, 'To Bill: Delete hidden').toBe(false);
+      111 |     expect.soft(c.Delete, 'Cancelled: Delete shown').toBe(true);
+      112 |     expect.soft(c.Cancel, 'Cancelled: Cancel hidden').toBe(false);
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:109:52
+
+    Error: To Bill: Delete hidden
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      108 |     expect.soft(d.Deliver, 'Draft: Deliver hidden').toBe(false);
+      109 |     expect.soft(s.Cancel, 'To Bill: Cancel shown').toBe(true);
+    > 110 |     expect.soft(s.Delete, 'To Bill: Delete hidden').toBe(false);
+          |                                                     ^
+      111 |     expect.soft(c.Delete, 'Cancelled: Delete shown').toBe(true);
+      112 |     expect.soft(c.Cancel, 'Cancelled: Cancel hidden').toBe(false);
+      113 |     expect.soft(d.Close, 'Draft: Close shown (non-submitted)').toBe(true);
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:110:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Row-cee77-t-To-Bill-Cancelled-Closed--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Row-cee77-t-To-Bill-Cancelled-Closed--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Row-cee77-t-To-Bill-Cancelled-Closed--chromium\error-context.md
+
+
+[42/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:123:7 › Edit popup › TC-DNL-019/020/022 Edit opens a popup with Field and Value; the field list is offered
+  8) [chromium] › Shamel\srs-delivery-note-list.spec.ts:123:7 › Edit popup › TC-DNL-019/020/022 Edit opens a popup with Field and Value; the field list is offered 
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 1
+    Received:   1
+
+      127 |     const options = (await page.getByRole('option').allInnerTexts()).map((o) => o.trim()).filter(Boolean);
+      128 |     observe('Field options: ' + options.join(' | '));
+    > 129 |     expect(options.length).toBeGreaterThan(1);
+          |                            ^
+      130 |     await expect(page.getByRole('button', { name: 'Update', exact: true })).toBeVisible();
+      131 |   });
+      132 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:129:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Edi-16463-e-the-field-list-is-offered-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Edi-16463-e-the-field-list-is-offered-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Edi-16463-e-the-field-list-is-offered-chromium\error-context.md
+
+
+[43/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:134:9 › Edit popup › TC-DNL-026/027 Edit > Update on a Submitted note shows a cannot-modify error
+  9) [chromium] › Shamel\srs-delivery-note-list.spec.ts:134:9 › Edit popup › TC-DNL-026/027 Edit > Update on a Submitted note shows a cannot-modify error 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText(/cannot|can't|not allowed|can not/i).first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText(/cannot|can't|not allowed|can not/i).first() with timeout 5000ms
+      - waiting for getByText(/cannot|can't|not allowed|can not/i).first()
+
+
+      136 |       await page.getByRole('button', { name: 'Update', exact: true }).click(); await page.waitForTimeout(3500);
+      137 |       observe(await dialogText(page));
+    > 138 |       await expect(page.getByText(/cannot|can't|not allowed|can not/i).first()).toBeVisible({ timeout: 5_000 });
+          |                                                                                 ^
+      139 |     });
+      140 |   }
+      141 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:138:81
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Edi-eeba0-shows-a-cannot-modify-error-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Edi-eeba0-shows-a-cannot-modify-error-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Edi-eeba0-shows-a-cannot-modify-error-chromium\error-context.md
+
+
+[44/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:134:9 › Edit popup › TC-DNL-026/027 Edit > Update on a Cancelled note shows a cannot-modify error
+  10) [chromium] › Shamel\srs-delivery-note-list.spec.ts:134:9 › Edit popup › TC-DNL-026/027 Edit > Update on a Cancelled note shows a cannot-modify error 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText(/cannot|can't|not allowed|can not/i).first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText(/cannot|can't|not allowed|can not/i).first() with timeout 5000ms
+      - waiting for getByText(/cannot|can't|not allowed|can not/i).first()
+
+
+      136 |       await page.getByRole('button', { name: 'Update', exact: true }).click(); await page.waitForTimeout(3500);
+      137 |       observe(await dialogText(page));
+    > 138 |       await expect(page.getByText(/cannot|can't|not allowed|can not/i).first()).toBeVisible({ timeout: 5_000 });
+          |                                                                                 ^
+      139 |     });
+      140 |   }
+      141 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:138:81
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Edi-79ea2-shows-a-cannot-modify-error-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Edi-79ea2-shows-a-cannot-modify-error-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Edi-79ea2-shows-a-cannot-modify-error-chromium\error-context.md
+
+
+[45/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:142:7 › Edit popup › TC-DNL-025 Edit > Update on a Draft note changes the chosen field
+[46/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:152:7 › Edit popup › TC-DNL-029 Edit with several notes selected: what the app does
+[47/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:161:7 › Cancel, Close and Delete from the list › TC-DNL-036/037 Cancel a Submitted note from the list: status Cancelled and the stock comes back
+  11) [chromium] › Shamel\srs-delivery-note-list.spec.ts:161:7 › Cancel, Close and Delete from the list › TC-DNL-036/037 Cancel a Submitted note from the list: status Cancelled and the stock comes back 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').getByRole('button', { name: 'Cancel', exact: true })
+
+
+      163 |     const before = await stockOf(ITEM_A);
+      164 |     await dn.gotoList(); await dn.select(s.name);
+    > 165 |     await dn.actionBar('Cancel').click();
+          |                                  ^
+      166 |     const confirm = page.getByRole('button', { name: /^(Yes|Confirm|Cancel Document|OK)$/ });
+      167 |     if (await confirm.first().isVisible({ timeout: 3_000 }).catch(() => false)) await confirm.first().click();
+      168 |     await expect.poll(async () => (await api.get('Delivery Note', s.name)).docstatus, { timeout: 40_000 }).toBe(2);
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:165:34
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Can-bbcc0-ed-and-the-stock-comes-back-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Can-bbcc0-ed-and-the-stock-comes-back-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Can-bbcc0-ed-and-the-stock-comes-back-chromium\error-context.md
+
+
+[48/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:172:7 › Cancel, Close and Delete from the list › TC-DNL-047/048 Close a Draft note from the list: status Closed
+  12) [chromium] › Shamel\srs-delivery-note-list.spec.ts:172:7 › Cancel, Close and Delete from the list › TC-DNL-047/048 Close a Draft note from the list: status Closed 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Closed"
+    Received: "Draft"
+
+    Call Log:
+    - Timeout 40000ms exceeded while waiting on the predicate
+
+      177 |     if (await confirm.first().isVisible({ timeout: 3_000 }).catch(() => false)) await confirm.first().click();
+      178 |     observe('Close from the list sends no request and shows no dialog');
+    > 179 |     await expect.poll(async () => (await api.get('Delivery Note', d.name)).status, { timeout: 40_000 }).toBe('Closed');
+          |                                                                                                         ^
+      180 |   });
+      181 |
+      182 |   test('TC-DNL-040/041 Delete asks for confirmation; Cancel keeps the note', srs('UC1 Delete confirmation'), async ({ page }) => {
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:179:105
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Can-ee166-from-the-list-status-Closed-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Can-ee166-from-the-list-status-Closed-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Can-ee166-from-the-list-status-Closed-chromium\error-context.md
+
+
+[49/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:182:7 › Cancel, Close and Delete from the list › TC-DNL-040/041 Delete asks for confirmation; Cancel keeps the note
+[50/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:192:7 › Cancel, Close and Delete from the list › TC-DNL-042 Delete a Draft note that has no links
+[51/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:200:7 › Cancel, Close and Delete from the list › TC-DNL-044/045 Delete a Draft note linked to a Packing Slip: a message lists the linked transaction and the note stays
+[52/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:211:7 › Cancel, Close and Delete from the list › TC-DNL-046 Delete several notes at once
+[53/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:224:7 › Cancel, Close and Delete from the list › TC-DNL-043 a Delivery Note amended from another note cannot be deleted until its related documents are
+[54/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:235:7 › Export, Assign, Tags, Print › TC-DNL-049/050/051/052/053 Export, Assign, Clear Assignment, Add Tags and Print react to a click on a selected row
+  13) [chromium] › Shamel\srs-delivery-note-list.spec.ts:235:7 › Export, Assign, Tags, Print › TC-DNL-049/050/051/052/053 Export, Assign, Clear Assignment, Add Tags and Print react to a click on a selected row 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').getByRole('button', { name: 'Clear Assignment', exact: true })
+        - locator resolved to <button disabled data-v-221df88b="" title="Clear Assignment" data-action="clear-assign" class="tc-btn clear-assign-btn">…</button>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is not enabled
+        - retrying click action
+          - waiting 100ms
+        294 × waiting for element to be visible, enabled and stable
+            - element is not enabled
+          - retrying click action
+            - waiting 500ms
+
+
+      238 |       const before = page.url();
+      239 |       const popup = page.waitForEvent('popup', { timeout: 6_000 }).catch(() => null);
+    > 240 |       await dn.actionBar(a).click(); await page.waitForTimeout(2500);
+          |                             ^
+      241 |       const opened = await popup;
+      242 |       const dialogs = await page.locator('[role=dialog]:visible, .modal:visible, [class*=popup]:visible, [class*=confirm]:visible').count();
+      243 |       observe(`${a}: ${opened ? 'opens a new tab' : dialogs ? 'opens a popup' : page.url() !== before ? 'navigates' : 'no visible reaction'}`);
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:240:29
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Exp-87d38-o-a-click-on-a-selected-row-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Exp-87d38-o-a-click-on-a-selected-row-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Exp-87d38-o-a-click-on-a-selected-row-chromium\error-context.md
+
+
+[55/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:249:7 › Export, Assign, Tags, Print › TC-DNL-052 Add Tags: a tag typed in the popup is saved on the note
+  14) [chromium] › Shamel\srs-delivery-note-list.spec.ts:249:7 › Export, Assign, Tags, Print › TC-DNL-052 Add Tags: a tag typed in the popup is saved on the note 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected substring: "pwtag"
+    Received string:    ""
+
+      255 |     const tags = (await api.get('Delivery Note', d.name))._user_tags;
+      256 |     observe('_user_tags after Add Tags: ' + JSON.stringify(tags));
+    > 257 |     expect(String(tags ?? '')).toContain('pwtag');
+          |                                ^
+      258 |   });
+      259 | });
+      260 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:257:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Exp-ba4b9--popup-is-saved-on-the-note-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Exp-ba4b9--popup-is-saved-on-the-note-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Exp-ba4b9--popup-is-saved-on-the-note-chromium\error-context.md
+
+
+[56/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:262:7 › Search, filters, sort and pagination (SRS silent: tested as a user expects) › search by ID: exact, part of an ID, no match, cleared
+[57/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:272:7 › Search, filters, sort and pagination (SRS silent: tested as a user expects) › All Filters: Modified By = Administrator matches the API count
+[58/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:282:7 › Search, filters, sort and pagination (SRS silent: tested as a user expects) › Create Filters: Status equals Draft (Apply only) keeps only Draft notes; Clear filters restores
+  15) [chromium] › Shamel\srs-delivery-note-list.spec.ts:282:7 › Search, filters, sort and pagination (SRS silent: tested as a user expects) › Create Filters: Status equals Draft (Apply only) keeps only Draft notes; Clear filters restores 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Clear filters' }).visible().first()
+
+
+      293 |     const drafts = await api.call('frappe.client.get_count', { doctype: 'Delivery Note', filters: [['status', '=', 'Draft']] });
+      294 |     await expect(dn.main).toContainText(new RegExp(`From\\s+${drafts}`), { timeout: 20_000 });
+    > 295 |     await page.getByRole('button', { name: 'Clear filters' }).locator('visible=true').first().click();
+          |                                                                                               ^
+      296 |     await expect(dn.main).toContainText(new RegExp(`From\\s+${total}`), { timeout: 20_000 });
+      297 |   });
+      298 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-list.spec.ts:295:95
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Sea-7f7b8-otes-Clear-filters-restores-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-list-Sea-7f7b8-otes-Clear-filters-restores-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-list-Sea-7f7b8-otes-Clear-filters-restores-chromium\error-context.md
+
+
+[59/98] [chromium] › Shamel\srs-delivery-note-list.spec.ts:299:7 › Search, filters, sort and pagination (SRS silent: tested as a user expects) › Saved Filters opens; the sort menu offers fields; pagination total matches the API
+[60/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:47:7 › General Info tab › TC-DNG-001/002/003/004/013/023 the tab opens; after choosing the customer, the address and contact lists offer only that customer's records
+  16) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:47:7 › General Info tab › TC-DNG-001/002/003/004/013/023 the tab opens; after choosing the customer, the address and contact lists offer only that customer's records 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected substring: "PWContact"
+    Received string:    "ُ ‎ ابو نايف ‎ ابو همام سليمان ‎ تركي ‎ ‎ سيد قليل ‎ علي ‎ مكتبة الاشراق || ALISHRAG BOOKSTORE - فرع الروابي 3 _ Wesadaty ___ ______= ____-- ___- ___= ___=-1 __- __--1 _-- _Roz perfumes - - https://www.instagram.com/cribs_of_ribs"
+
+      58 |     const contact = page.getByPlaceholder('Select Contact').first();
+      59 |     await contact.click(); await page.getByRole('option').first().waitFor({ timeout: 30_000 });
+    > 60 |     expect((await page.getByRole('option').allInnerTexts()).join(' ')).toContain('PWContact');
+         |                                                                        ^
+      61 |   });
+      62 |
+      63 |   test('TC-DNG-004/010/011/015/020 the Preferred billing address and contact are fetched, and their labels are read-only', srs('UC2 General Info: fetched billing address and contact'), async ({ page }) => {
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:60:72
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-53736-nly-that-customer-s-records-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-53736-nly-that-customer-s-records-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Gen-53736-nly-that-customer-s-records-chromium\error-context.md
+
+
+[61/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:63:7 › General Info tab › TC-DNG-004/010/011/015/020 the Preferred billing address and contact are fetched, and their labels are read-only
+  17) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:63:7 › General Info tab › TC-DNG-004/010/011/015/020 the Preferred billing address and contact are fetched, and their labels are read-only 
+
+    Error: billing address fetched from the customer
+
+    expect(received).toBeTruthy()
+
+    Received: ""
+
+      68 |     const labels = inputs.filter((i) => i.ph === 'Auto-generated');
+      69 |     observe('billing address "' + addr?.val + '"; labels: ' + labels.map((l) => `${l.val || '(empty)'}${l.off ? ' [read-only]' : ''}`).join(' | '));
+    > 70 |     expect(addr?.val, 'billing address fetched from the customer').toBeTruthy();
+         |                                                                    ^
+      71 |     expect(labels.every((l) => l.off), 'address and contact labels are read-only').toBe(true);
+      72 |   });
+      73 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:70:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-5dff8--their-labels-are-read-only-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-5dff8--their-labels-are-read-only-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Gen-5dff8--their-labels-are-read-only-chromium\error-context.md
+
+
+[62/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:74:7 › General Info tab › TC-DNG-008/009/033 the automatic address can be replaced or cleared, and changing the customer refreshes it
+[63/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:84:7 › General Info tab › TC-DNG-023/024/025/032 the Shipping Address list offers the customer's addresses
+[64/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:93:7 › General Info tab › TC-DNG-034/035/036/040/043 the Company Address and Company Contact lists open
+[65/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:102:7 › General Info tab › TC-DNG-044/045/056 choosing Terms fills the content, which can then be edited
+  18) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:102:7 › General Info tab › TC-DNG-044/045/056 choosing Terms fills the content, which can then be edited 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator: getByPlaceholder('Enter terms and conditions')
+    Expected pattern: /PW standard delivery terms/
+    Received string:  "PW Terms"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveValue" getByPlaceholder('Enter terms and conditions') with timeout 10000ms
+      - waiting for getByPlaceholder('Enter terms and conditions')
+        23 × locator resolved to <textarea maxlength="500" data-v-b4188efc="" class="dn-textarea" placeholder="Enter terms and conditions"></textarea>
+           - unexpected value "PW Terms"
+
+
+      105 |     await terms.click(); await page.getByRole('option', { name: 'PW Terms', exact: true }).first().click({ timeout: 30_000 });
+      106 |     const content = page.getByPlaceholder('Enter terms and conditions');
+    > 107 |     await expect(content).toHaveValue(/PW standard delivery terms/, { timeout: 10_000 });
+          |                           ^
+      108 |     await content.fill('edited terms text'); expect(await content.inputValue()).toBe('edited terms text');
+      109 |   });
+      110 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:107:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-5c4ae-nt-which-can-then-be-edited-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-5c4ae-nt-which-can-then-be-edited-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Gen-5c4ae-nt-which-can-then-be-edited-chromium\error-context.md
+
+
+[66/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:111:7 › General Info tab › TC-DNG-049/052/053/054 Terms and Conditions content accepts symbols and stops at 500 characters
+[67/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:118:7 › General Info tab › TC-DNG-050/051 Terms content shorter than the minimum length: what the app does
+[68/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:125:7 › General Info tab › TC-DNG-047/048/057 saved General Info appears on Details; Terms section only when terms exist
+  19) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:125:7 › General Info tab › TC-DNG-047/048/057 saved General Info appears on Details; Terms section only when terms exist 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "PW Billing One-Billing"
+    Received: ""
+
+      129 |     const inputs = await inputsOf(page);
+      130 |     observe('Details General Info: ' + inputs.filter((i) => /Select (Address|Terms)|terms/.test(i.ph ?? '')).map((i) => `${i.ph}="${i.val.slice(0, 30)}"`).join(' | '));
+    > 131 |     expect(inputs.find((i) => i.ph === 'Select Address')?.val).toBe(ids.addr1);
+          |                                                                ^
+      132 |   });
+      133 | });
+      134 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:131:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-1753d-ction-only-when-terms-exist-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Gen-1753d-ction-only-when-terms-exist-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Gen-1753d-ction-only-when-terms-exist-chromium\error-context.md
+
+
+[69/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:136:7 › More Info tab › TC-DNM-001/002/003 the tab opens; Status is a read-only label showing Draft
+  20) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:136:7 › More Info tab › TC-DNM-001/002/003 the tab opens; Status is a read-only label showing Draft 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      139 |     const status = inputs.find((i) => i.ph === 'Auto-generated');
+      140 |     observe('Status label: "' + status?.val + '" read-only: ' + status?.off);
+    > 141 |     expect(status?.off).toBe(true);
+          |                         ^
+      142 |     expect(status?.val).toBe('Draft');
+      143 |   });
+      144 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:141:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-8d651-ad-only-label-showing-Draft-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-8d651-ad-only-label-showing-Draft-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Mor-8d651-ad-only-label-showing-Draft-chromium\error-context.md
+
+
+[70/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:147:9 › More Info tab › TC-DNM-009..039 Transporter Receipt No: accepts letters, numbers and symbols, may stay empty, stops at 100 characters
+[71/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:147:9 › More Info tab › TC-DNM-009..039 Vehicle No: accepts letters, numbers and symbols, may stay empty, stops at 100 characters
+[72/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:147:9 › More Info tab › TC-DNM-009..039 Driver Name: accepts letters, numbers and symbols, may stay empty, stops at 100 characters
+[73/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:147:9 › More Info tab › TC-DNM-009..039 Customer's Purchase Order No: accepts letters, numbers and symbols, may stay empty, stops at 500 characters
+[74/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:157:7 › More Info tab › TC-DNM-005/006/007/008/014/017 Transporter, Delivery Trip and Driver are lists (Transporter offers only transporter suppliers)
+  21) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:157:7 › More Info tab › TC-DNM-005/006/007/008/014/017 Transporter, Delivery Trip and Driver are lists (Transporter offers only transporter suppliers) 
+
+    Error: non-transporter suppliers offered
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 20
+
+    - Array []
+    + Array [
+    +   "1",
+    +   "5",
+    +   "ahmed ebrahim",
+    +   "Facebook",
+    +   "Google Ads",
+    +   "Instagram",
+    +   "PW Test Supplier",
+    +   "QA-PE Supp",
+    +   "QA-PE Supp 11261152",
+    +   "QA-PR Supp Main",
+    +   "Snapchat",
+    +   "test",
+    +   "Tiktok",
+    +   "Youlious",
+    +   "البغدادي جروب",
+    +   "القاضى مورد",
+    +   "مجدي مختار علي البنا",
+    +   "مورد جديد",
+    + ]
+
+      164 |       if (ph === 'Select Transporter' && opts.length) {
+      165 |         const sup = await api.list('Supplier', [['supplier_name', 'in', opts]], ['supplier_name', 'is_transporter'], 50);
+    > 166 |         expect(sup.filter((s) => s.is_transporter !== 1).map((s) => s.supplier_name), 'non-transporter suppliers offered').toEqual([]);
+          |                                                                                                                            ^
+      167 |       }
+      168 |       await page.keyboard.press('Escape');
+      169 |     }
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:166:124
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-def6e-only-transporter-suppliers--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-def6e-only-transporter-suppliers--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Mor-def6e-only-transporter-suppliers--chromium\error-context.md
+
+
+[75/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:172:7 › More Info tab › TC-DNM-020/021/022/040/041/042 Transporter Receipt Date and Customer Purchase Order Date are date pickers that can be set and cleared
+  22) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:172:7 › More Info tab › TC-DNM-020/021/022/040/041/042 Transporter Receipt Date and Customer Purchase Order Date are date pickers that can be set and cleared 
+
+    Test timeout of 180000ms exceeded.
+
+    Error: locator.click: Test timeout of 180000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Select date').first()
+        - locator resolved to <input readonly type="hidden" data-v-dacf3662="" autocomplete="off" placeholder="Select date" class="date-picker-input flatpickr-input"/>
+      - attempting click action
+        2 × waiting for element to be visible, enabled and stable
+          - element is not visible
+        - retrying click action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and stable
+          - element is not visible
+        - retrying click action
+          - waiting 100ms
+        330 × waiting for element to be visible, enabled and stable
+            - element is not visible
+          - retrying click action
+            - waiting 500ms
+
+
+      174 |     const dates = page.getByPlaceholder('Select date');
+      175 |     observe('receipt date default: "' + await dates.first().inputValue() + '"');
+    > 176 |     await dates.first().click(); await page.waitForTimeout(800);
+          |                         ^
+      177 |     observe('calendar opened: ' + (await page.locator('.flatpickr-calendar.open').count()));
+      178 |     await dates.nth(1).click(); await page.waitForTimeout(800);
+      179 |     observe('PO date calendar opened: ' + (await page.locator('.flatpickr-calendar.open').count()));
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:176:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-eb30a-that-can-be-set-and-cleared-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-eb30a-that-can-be-set-and-cleared-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Mor-eb30a-that-can-be-set-and-cleared-chromium\error-context.md
+
+
+[76/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:182:7 › More Info tab › TC-DNM-043/045/046/048/049 Letter Head and UTM Source are lists, Language is read-only, and the print checkboxes toggle
+  23) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:182:7 › More Info tab › TC-DNM-043/045/046/048/049 Letter Head and UTM Source are lists, Language is read-only, and the print checkboxes toggle 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      185 |     const lang = inputs.filter((i) => i.ph === 'Auto-generated')[1];
+      186 |     observe('Language label: "' + lang?.val + '" read-only: ' + lang?.off);
+    > 187 |     expect(lang?.off).toBe(true);
+          |                       ^
+      188 |     const boxes = page.locator('main input[type=checkbox]');
+      189 |     const n = await boxes.count();
+      190 |     for (let i = 0; i < n; i++) { const was = await boxes.nth(i).isChecked(); await boxes.nth(i).evaluate((e) => (e as HTMLInputElement).click()); expect(await boxes.nth(i).isChecked()).toBe(!was); }
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:187:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-a4e95-the-print-checkboxes-toggle-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Mor-a4e95-the-print-checkboxes-toggle-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Mor-a4e95-the-print-checkboxes-toggle-chromium\error-context.md
+
+
+[77/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:194:7 › More Info tab › TC-DNM-051 More Info data is saved with the note and shown on Details
+[78/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:206:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-002/003/004 Draft details show the saved data, are editable, and a change is saved
+  24) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:206:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-002/003/004 Draft details show the saved data, are editable, and a change is saved 
+
+    Error: a Save button on the Draft
+
+    expect(locator).toBeVisible() failed
+
+    Locator: getByRole('button', { name: 'Save', exact: true }).last()
+    Expected: visible
+    Timeout: 8000ms
+    Error: element(s) not found
+
+    Call log:
+      - a Save button on the Draft getByRole('button', { name: 'Save', exact: true }).last() with timeout 8000ms
+      - waiting for getByRole('button', { name: 'Save', exact: true }).last()
+
+
+      211 |     const qty = dn.main.locator('tbody tr').first().getByPlaceholder('0', { exact: true }).first();
+      212 |     await qty.click(); await qty.fill(''); await qty.pressSequentially('8', { delay: 30 });
+    > 213 |     await expect(page.getByRole('button', { name: 'Save', exact: true }).last(), 'a Save button on the Draft').toBeVisible({ timeout: 8_000 });
+          |                                                                                                                ^
+      214 |     await page.getByRole('button', { name: 'Save', exact: true }).last().click(); await page.waitForTimeout(5000);
+      215 |     observe('after Save: ' + ((await bodyOf(page)).match(/(Error|Validation).{0,160}/)?.[0] ?? 'no error'));
+      216 |     await expect.poll(async () => (await api.get('Delivery Note', d.name)).items[0].qty, { timeout: 30_000 }).toBe(8);
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:213:112
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-98655-table-and-a-change-is-saved-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-98655-table-and-a-change-is-saved-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Det-98655-table-and-a-change-is-saved-chromium\error-context.md
+
+
+[79/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:219:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-005/006 Submitted and Cancelled details are read-only
+  25) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:219:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-005/006 Submitted and Cancelled details are read-only 
+
+    Error: Submitted note inputs still editable
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 11
+
+      224 |       const editable = inputs.filter((i) => !i.off && i.ph !== 'Search...' && i.type !== 'search');
+      225 |       observe(`${status}: editable inputs ${editable.length} of ${inputs.length}: ${editable.slice(0, 6).map((i) => i.ph ?? i.type).join(',')}`);
+    > 226 |       expect(editable.length, `${status} note inputs still editable`).toBe(0);
+          |                                                                       ^
+      227 |     }
+      228 |   });
+      229 |
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:226:71
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-f5138-elled-details-are-read-only-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-f5138-elled-details-are-read-only-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Det-f5138-elled-details-are-read-only-chromium\error-context.md
+
+
+[80/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:230:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-008/061/062/063/064/065 the fixed page actions Assign To, Tags, Attachments, Print, Share and Delete are present
+[81/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:236:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-051/053/054 Delete is shown for Draft and Cancelled notes, not for Submitted
+  26) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:236:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-051/053/054 Delete is shown for Draft and Cancelled notes, not for Submitted 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      238 |     for (const status of ['Draft', 'Submitted', 'Cancelled'] as const) { const d = await note(status); await dn.gotoDetails(d.name); seen[status] = await page.getByTitle('Delete').first().isVisible(); }
+      239 |     observe(JSON.stringify(seen));
+    > 240 |     expect(seen.Draft).toBe(true); expect(seen.Cancelled).toBe(true); expect(seen.Submitted).toBe(false);
+          |                                                                                              ^
+      241 |   });
+      242 |
+      243 |   test('TC-DND-055/056/057 Delete from Details: confirmation, Cancel keeps the note, Delete removes a Draft with no links', srs('Details: Delete'), async ({ page }) => {
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:240:94
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-0b37b-led-notes-not-for-Submitted-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-0b37b-led-notes-not-for-Submitted-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Det-0b37b-led-notes-not-for-Submitted-chromium\error-context.md
+
+
+[82/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:243:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-055/056/057 Delete from Details: confirmation, Cancel keeps the note, Delete removes a Draft with no links
+[83/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:255:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-059/060 Delete a note linked to a Packing Slip: a message with links, and the note stays
+[84/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:265:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-009/010/013/027/029/043/045 the Details page has a Create menu with Shipment, Quality Inspection, Packing Slip, Sales Return, Delivery Trip and Sales Invoice
+  27) [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:265:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-009/010/013/027/029/043/045 the Details page has a Create menu with Shipment, Quality Inspection, Packing Slip, Sales Return, Delivery Trip and Sales Invoice 
+
+    Error: a Create control
+
+    expect(locator).toBeVisible() failed
+
+    Locator: getByRole('main').getByRole('button', { name: /^Create/ }).or(getByTitle(/^Create/)).first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - a Create control getByRole('main').getByRole('button', { name: /^Create/ }).or(getByTitle(/^Create/)).first() with timeout 5000ms
+      - waiting for getByRole('main').getByRole('button', { name: /^Create/ }).or(getByTitle(/^Create/)).first()
+
+
+      270 |     observe('visible buttons: ' + buttons.slice(0, 8).join(' | ') + ' || titled: ' + titled.join(','));
+      271 |     const create = dn.main.getByRole('button', { name: /^Create/ }).or(page.getByTitle(/^Create/));
+    > 272 |     await expect(create.first(), 'a Create control').toBeVisible({ timeout: 5_000 });
+          |                                                      ^
+      273 |   });
+      274 |   test('TC-DND-067/068/070/076 the Connections tab lists linked documents (Packing Slip) or says there are none', srs('Details: Connections'), async ({ page }) => {
+      275 |     const plain = await note('Draft');
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-tabs.spec.ts:272:54
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-c39ad-very-Trip-and-Sales-Invoice-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-tabs-Det-c39ad-very-Trip-and-Sales-Invoice-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-tabs-Det-c39ad-very-Trip-and-Sales-Invoice-chromium\error-context.md
+
+
+[85/98] [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:274:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-067/068/070/076 the Connections tab lists linked documents (Packing Slip) or says there are none
+[86/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:40:7 › Picking and delivery, step by step › TC-DNW-001/003/005/006/007 Submit For Picking: the picking fields are disabled before it and enabled after it
+[87/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:51:7 › Picking and delivery, step by step › TC-DNW-008/014/015/016 full picking: Picked Qty = Qty -> Picked -> Finish Picking -> To Deliver
+  28) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:51:7 › Picking and delivery, step by step › TC-DNW-008/014/015/016 full picking: Picked Qty = Qty -> Picked -> Finish Picking -> To Deliver 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Finish Picking"
+    Received array: ["Update Item Location", "Get Items From Sales Order", "Details", "General Info", "More Info", "Connections", "Basic Information", "Currency and Price List", "Picking Settings", "Add Row", …]
+
+      57 |     await dn.gotoDetails(d.name);
+      58 |     observe('buttons when picked: ' + (await buttons(page)).slice(-6).join(' | '));
+    > 59 |     expect(await buttons(page)).toContain('Finish Picking');
+         |                                 ^
+      60 |     await act(page, 'Finish Picking');
+      61 |     await waitStatus(d.name, 'To Deliver');
+      62 |   });
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:59:33
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-a8557-Finish-Picking---To-Deliver-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-a8557-Finish-Picking---To-Deliver-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-a8557-Finish-Picking---To-Deliver-chromium\error-context.md
+
+
+[88/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:64:7 › Picking and delivery, step by step › TC-DNW-009/010 Picked Qty smaller than Qty gives Partially Picked, and can be completed
+  29) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:64:7 › Picking and delivery, step by step › TC-DNW-009/010 Picked Qty smaller than Qty gives Partially Picked, and can be completed 
+
+    Error: status of MAT-DN-2026-00733
+
+    status of MAT-DN-2026-00733
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Partially Picked"
+    Received: "Draft"
+
+    Call Log:
+    - Timeout 60000ms exceeded while waiting on the predicate
+
+      17 | const observe = (text: string) => test.info().annotations.push({ type: 'observed', description: text });
+      18 | const statusOf = async (name: string) => (await api.get('Delivery Note', name)).status as string;
+    > 19 | const waitStatus = (name: string, status: string) => expect.poll(() => statusOf(name), { timeout: 60_000, message: `status of ${name}` }).toBe(status);
+         |                                                                                                                                           ^
+      20 | const dialogText = async (page: Page) => ((await page.locator('body').innerText()).replace(/\s+/g, ' ').match(/(Error|Cannot|cannot|insufficient|Insufficient|needed).{0,160}/)?.[0] ?? 'no message');
+      21 | const buttons = async (page: Page) => (await dn.main.getByRole('button').allInnerTexts()).map((t) => t.trim()).filter(Boolean);
+      22 |
+        at waitStatus (c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:19:139)
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:69:11
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-08cb9-Picked-and-can-be-completed-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-08cb9-Picked-and-can-be-completed-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-08cb9-Picked-and-can-be-completed-chromium\error-context.md
+
+
+[89/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:75:7 › Picking and delivery, step by step › TC-DNW-011/012 Picked Qty larger than Qty or not a number: what the app does
+  30) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:75:7 › Picking and delivery, step by step › TC-DNW-011/012 Picked Qty larger than Qty or not a number: what the app does 
+
+    Test timeout of 240000ms exceeded.
+
+    Error: locator.click: Test timeout of 240000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Save', exact: true }).last()
+
+
+      81 |     observe('typed "9x" in Picked Qty -> "' + await picked.inputValue() + '"');
+      82 |     await picked.fill(''); await picked.pressSequentially('9', { delay: 30 });
+    > 83 |     await page.getByRole('button', { name: 'Save', exact: true }).last().click(); await page.waitForTimeout(4000);
+         |                                                                          ^
+      84 |     observe('Picked Qty 9 > Qty 3: status ' + await statusOf(d.name) + '; ' + await dialogText(page));
+      85 |   });
+      86 | });
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:83:74
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-d60ce--a-number-what-the-app-does-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-d60ce--a-number-what-the-app-does-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-d60ce--a-number-what-the-app-does-chromium\error-context.md
+
+
+[90/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:98:7 › Deliver, stock effects, Cancel › TC-DNW-016/017/020/021/022 Deliver: status To Bill, the stock goes down by the Qty, a Stock Ledger Entry and the Bin are updated
+  31) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:98:7 › Deliver, stock effects, Cancel › TC-DNW-016/017/020/021/022 Deliver: status To Bill, the stock goes down by the Qty, a Stock Ledger Entry and the Bin are updated 
+
+    Test timeout of 240000ms exceeded.
+
+    Error: locator.click: Test timeout of 240000ms exceeded.
+    Call log:
+      - waiting for getByRole('main').getByRole('button', { name: 'Finish Picking', exact: true }).first()
+
+
+      24 | async function act(page: Page, name: string) {
+      25 |   const b = dn.main.getByRole('button', { name, exact: true }).first();
+    > 26 |   await b.click();
+         |           ^
+      27 |   const confirm = page.getByRole('button', { name: /^(Yes|Confirm|OK|Submit|Deliver|Cancel Document)$/ }).last();
+      28 |   if (await confirm.isVisible({ timeout: 2_500 }).catch(() => false)) await confirm.click();
+      29 |   await page.waitForTimeout(3000);
+        at act (c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:26:11)
+        at toDeliver (c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:94:41)
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:99:15
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-efb7d-try-and-the-Bin-are-updated-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-efb7d-try-and-the-Bin-are-updated-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-efb7d-try-and-the-Bin-are-updated-chromium\error-context.md
+
+
+[91/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:111:7 › Deliver, stock effects, Cancel › TC-DNW-027/028/029/030 Cancel a delivered note: Cancelled, a reversing Stock Ledger Entry, the Bin and the stock restored
+[92/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:123:7 › Deliver, stock effects, Cancel › TC-DNW-023 Deliver with insufficient stock is refused with a message
+  32) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:123:7 › Deliver, stock effects, Cancel › TC-DNW-023 Deliver with insufficient stock is refused with a message 
+
+    Test timeout of 240000ms exceeded.
+
+    Error: locator.click: Test timeout of 240000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Save', exact: true }).last()
+
+
+      127 |     const picked = pickedInputs(page).last();
+      128 |     await picked.click(); await picked.fill(''); await picked.pressSequentially('99999', { delay: 20 });
+    > 129 |     await page.getByRole('button', { name: 'Save', exact: true }).last().click(); await page.waitForTimeout(4000);
+          |                                                                          ^
+      130 |     observe('picking 99999 with less stock: status ' + await statusOf(d.name) + '; ' + await dialogText(page));
+      131 |     await dn.gotoDetails(d.name);
+      132 |     if ((await buttons(page)).includes('Finish Picking')) await act(page, 'Finish Picking');
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:129:74
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-0b0d3-k-is-refused-with-a-message-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-0b0d3-k-is-refused-with-a-message-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-0b0d3-k-is-refused-with-a-message-chromium\error-context.md
+
+
+[93/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:138:7 › Deliver, stock effects, Cancel › TC-DNW-031 Cancel a note that has a submitted Sales Invoice is refused
+[94/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:155:7 › Close, Reopen, Amend › TC-DNW-032/033/035 Close a Draft note: status Closed, and a closed note cannot be edited or delivered
+[95/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:168:7 › Close, Reopen, Amend › TC-DNW-034 Close a Picked note
+[96/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:178:7 › Close, Reopen, Amend › TC-DNW-036 Reopen a Closed note
+  33) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:178:7 › Close, Reopen, Amend › TC-DNW-036 Reopen a Closed note 
+
+    Error: a Reopen action exists on a Closed note
+
+    expect(received).toBeTruthy()
+
+    Received: undefined
+
+      182 |     observe('buttons on a Closed note: ' + b.slice(-6).join(' | '));
+      183 |     const reopen = b.find((x) => /re-?open/i.test(x));
+    > 184 |     expect(reopen, 'a Reopen action exists on a Closed note').toBeTruthy();
+          |                                                               ^
+      185 |     await act(page, reopen!);
+      186 |     await waitStatus(d.name, 'Draft');
+      187 |   });
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:184:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-32e08-NW-036-Reopen-a-Closed-note-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-32e08-NW-036-Reopen-a-Closed-note-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-32e08-NW-036-Reopen-a-Closed-note-chromium\error-context.md
+
+
+[97/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:189:7 › Close, Reopen, Amend › TC-DNW-037/038/039 Amend a Cancelled note: a new Draft with Amended From that links back
+  34) [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:189:7 › Close, Reopen, Amend › TC-DNW-037/038/039 Amend a Cancelled note: a new Draft with Amended From that links back 
+
+    Error: expect(page).not.toHaveURL(expected) failed
+
+    Expected pattern: not /MAT-DN-2026-00742$/
+    Received string: "https://test.hr.azzrk.com/desk/shamel#/inventory/delivery-note/MAT-DN-2026-00742"
+    Timeout: 40000ms
+
+    Call log:
+      - Expect "not toHaveURL" with timeout 40000ms
+        80 × locator resolved to <html dir="ltr" lang="en" class="chrome" data-theme="light" data-theme-mode="light">…</html>
+           - unexpected value "https://test.hr.azzrk.com/desk/shamel#/inventory/delivery-note/MAT-DN-2026-00742"
+
+
+      192 |     expect(await buttons(page)).toContain('Amend');
+      193 |     await act(page, 'Amend');
+    > 194 |     await expect(page).not.toHaveURL(new RegExp(`${d.name}$`), { timeout: 40_000 });
+          |                            ^
+      195 |     await expect(dn.main).toContainText(d.name);
+      196 |     observe('url after Amend: ' + page.url());
+      197 |     const amended = await api.list('Delivery Note', [['amended_from', '=', d.name]], ['name', 'docstatus']);
+        at c:\Playwright_Automation\Shamel\srs-delivery-note-workflow.spec.ts:194:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-df4d7-mended-From-that-links-back-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out\srs-delivery-note-workflow-df4d7-mended-From-that-links-back-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out\srs-delivery-note-workflow-df4d7-mended-From-that-links-back-chromium\error-context.md
+
+
+[98/98] [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:201:7 › Close, Reopen, Amend › TC-DNW-004/007 Submit For Picking is not available before the first Save, and a note without items cannot be saved
+  34 failed
+    [chromium] › Shamel\srs-delivery-note-add.spec.ts:47:7 › Header › TC-DNA-006/011 empty Customer and Series show an error message 
+    [chromium] › Shamel\srs-delivery-note-add.spec.ts:74:7 › Header › TC-DNA-013/020/021/022 Amended From, Is Return, Issue Credit Note and Return Against are hidden on a new note 
+    [chromium] › Shamel\srs-delivery-note-add.spec.ts:84:7 › Currency and Price List, Picking Settings › TC-DNA-023/034/035 Currency and Price List are lists; Price List defaults to Standard Selling 
+    [chromium] › Shamel\srs-delivery-note-add.spec.ts:118:7 › Items table › TC-DNA-067/068/069 default columns, Add Row adds rows, rows are numbered 
+    [chromium] › Shamel\srs-delivery-note-add.spec.ts:158:7 › Items table › TC-DNA-100/101/102 selecting rows shows the action bar and Delete removes the selected rows 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:42:7 › List display › TC-DNL-009 list has a Date column 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:103:7 › Row selection and action bar › TC-DNL-030/031/033/035/038/039 Deliver, Cancel, Delete and Close depend on the status (Draft, To Bill, Cancelled, Closed) 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:123:7 › Edit popup › TC-DNL-019/020/022 Edit opens a popup with Field and Value; the field list is offered 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:134:9 › Edit popup › TC-DNL-026/027 Edit > Update on a Submitted note shows a cannot-modify error 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:134:9 › Edit popup › TC-DNL-026/027 Edit > Update on a Cancelled note shows a cannot-modify error 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:161:7 › Cancel, Close and Delete from the list › TC-DNL-036/037 Cancel a Submitted note from the list: status Cancelled and the stock comes back 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:172:7 › Cancel, Close and Delete from the list › TC-DNL-047/048 Close a Draft note from the list: status Closed 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:235:7 › Export, Assign, Tags, Print › TC-DNL-049/050/051/052/053 Export, Assign, Clear Assignment, Add Tags and Print react to a click on a selected row 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:249:7 › Export, Assign, Tags, Print › TC-DNL-052 Add Tags: a tag typed in the popup is saved on the note 
+    [chromium] › Shamel\srs-delivery-note-list.spec.ts:282:7 › Search, filters, sort and pagination (SRS silent: tested as a user expects) › Create Filters: Status equals Draft (Apply only) keeps only Draft notes; Clear filters restores 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:47:7 › General Info tab › TC-DNG-001/002/003/004/013/023 the tab opens; after choosing the customer, the address and contact lists offer only that customer's records 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:63:7 › General Info tab › TC-DNG-004/010/011/015/020 the Preferred billing address and contact are fetched, and their labels are read-only 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:102:7 › General Info tab › TC-DNG-044/045/056 choosing Terms fills the content, which can then be edited 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:125:7 › General Info tab › TC-DNG-047/048/057 saved General Info appears on Details; Terms section only when terms exist 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:136:7 › More Info tab › TC-DNM-001/002/003 the tab opens; Status is a read-only label showing Draft 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:157:7 › More Info tab › TC-DNM-005/006/007/008/014/017 Transporter, Delivery Trip and Driver are lists (Transporter offers only transporter suppliers) 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:172:7 › More Info tab › TC-DNM-020/021/022/040/041/042 Transporter Receipt Date and Customer Purchase Order Date are date pickers that can be set and cleared 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:182:7 › More Info tab › TC-DNM-043/045/046/048/049 Letter Head and UTM Source are lists, Language is read-only, and the print checkboxes toggle 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:206:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-002/003/004 Draft details show the saved data, are editable, and a change is saved 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:219:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-005/006 Submitted and Cancelled details are read-only 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:236:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-051/053/054 Delete is shown for Draft and Cancelled notes, not for Submitted 
+    [chromium] › Shamel\srs-delivery-note-tabs.spec.ts:265:7 › Details: editing, header actions, Create menu, delete, Connections › TC-DND-009/010/013/027/029/043/045 the Details page has a Create menu with Shipment, Quality Inspection, Packing Slip, Sales Return, Delivery Trip and Sales Invoice 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:51:7 › Picking and delivery, step by step › TC-DNW-008/014/015/016 full picking: Picked Qty = Qty -> Picked -> Finish Picking -> To Deliver 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:64:7 › Picking and delivery, step by step › TC-DNW-009/010 Picked Qty smaller than Qty gives Partially Picked, and can be completed 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:75:7 › Picking and delivery, step by step › TC-DNW-011/012 Picked Qty larger than Qty or not a number: what the app does 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:98:7 › Deliver, stock effects, Cancel › TC-DNW-016/017/020/021/022 Deliver: status To Bill, the stock goes down by the Qty, a Stock Ledger Entry and the Bin are updated 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:123:7 › Deliver, stock effects, Cancel › TC-DNW-023 Deliver with insufficient stock is refused with a message 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:178:7 › Close, Reopen, Amend › TC-DNW-036 Reopen a Closed note 
+    [chromium] › Shamel\srs-delivery-note-workflow.spec.ts:189:7 › Close, Reopen, Amend › TC-DNW-037/038/039 Amend a Cancelled note: a new Draft with Amended From that links back 
+  64 passed (50.7m)

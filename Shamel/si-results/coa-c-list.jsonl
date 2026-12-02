@@ -1,0 +1,23 @@
+{"id":"C01-1","text":"Search by ID finds the account","ok":true,"detail":"\tQA-COA Offset E1130 - EGST\tمفعل\tQA-COA Offset E1130\t","known":""}
+{"id":"C02-1","text":"Edit opens a pop-up with Field (and an Update button)","ok":true,"detail":"تعديل تعديل الحقل * تحديث","known":""}
+{"id":"C02-2","text":"Field is mandatory","ok":true,"detail":"تعديل تعديل الحقل * من فضلك اختر الحقل المراد تعديله تحديث","known":""}
+{"id":"C02-3","text":"editable fields","ok":null,"detail":"معطل ، حساب رئيسي ، العملة ، الحساب الأب ، نوع الحساب ، مجمد ، يجب أن يكون الرصيد ، تضمين في الإجمالي"}
+{"id":"C02-3","text":"Company cannot be bulk edited","ok":true,"detail":"معطل ، حساب رئيسي ، العملة ، الحساب الأب ، نوع الحساب ، مجمد ، يجب أن يكون الرصيد ، تضمين في الإجمالي","known":""}
+{"id":"C02-4","text":"Hidden fields (Account Category, Tax Rate) are not offered","ok":true,"detail":"معطل ، حساب رئيسي ، العملة ، الحساب الأب ، نوع الحساب ، مجمد ، يجب أن يكون الرصيد ، تضمين في الإجمالي","known":""}
+{"id":"C02-5","text":"Only fields of the Account screen are offered","ok":false,"detail":"معطل ، حساب رئيسي ، العملة ، الحساب الأب ، نوع الحساب ، مجمد ، يجب أن يكون الرصيد ، تضمين في الإجمالي","known":""}
+{"id":"C02-6","text":"value control per field","ok":null,"detail":"{\"معطل\":\"تعديل تعديل الحقل * القيمة * تحديث :: text,checkbox\",\"حساب رئيسي\":\"تعديل تعديل الحقل * القيمة * تحديث :: text,checkbox\",\"العملة\":\"تعديل تعديل الحقل * القيمة * تحديث :: text,text\",\"الحساب الأب\":\"تعديل تعديل الحقل * القيمة * تحديث :: text,text\",\"نوع الحساب\":\"تعديل تعديل الحقل * القيمة * اختر قيمة تحديث :: text\",\"مجمد\":\"تعديل تعديل الحقل * القيمة * اختر قيمة تحديث :: text\",\"يجب أن يكون الرصيد\":\"تعديل تعديل الحقل * القيمة * اختر قيمة تحديث :: text\",\"تضمين في الإجمالي\":\"تعديل تعديل الحقل * القيمة * تحديث :: text,checkbox\"}"}
+{"id":"C02-6","text":"Value control changes with the chosen field","ok":true,"detail":"[\"text,checkbox\",\"text,checkbox\",\"text,text\",\"text,text\",\"text\",\"text\",\"text\",\"text,checkbox\"]","known":""}
+{"id":"C02-7","text":"A mandatory field (Parent Account) cannot be saved empty","ok":true,"detail":"enabled=true calls=0 http=0 errors= msg=تعديل تعديل الحقل * القيمة * هذا الحقل مطلوب تحديث body=","known":""}
+{"id":"C04-1","text":"tc-export-btn","ok":null,"detail":"download= popup=  :: "}
+{"id":"C04-1","text":"Export produces a file or opens export options","ok":false,"detail":"","known":""}
+{"id":"C04-2","text":"assign-modal-icon","ok":null,"detail":"download= popup=  :: "}
+{"id":"C04-2","text":"Assign opens the assignment pop-up","ok":false,"detail":"","known":""}
+{"id":"C04-4","text":"tc-tags-btn","ok":null,"detail":"download= popup=  :: "}
+{"id":"C04-4","text":"Add tags opens a pop-up","ok":false,"detail":"","known":""}
+{"id":"C04-6","text":"print","ok":null,"detail":"download= popup=  :: طباعة طباعة رأس الصفحة * قالب الطباعة * حجم الصفحة * اللغة * معلومات الترويسة الكل نوع الطباعة النموذج 1 الطباعة الخلفية (مطلوب لأكثر من 25 مستند) طباعة"}
+{"id":"C04-6","text":"Print opens a print view","ok":true,"detail":"undefined طباعة طباعة رأس الصفحة * قالب الطباعة * حجم الصفحة * اللغة * معلومات الترويسة الكل نوع الطباعة النموذج 1 الطباعة الخلفية (مطلوب لأكثر من 25 مستند) طباعة","known":""}
+{"id":"C05-1","text":"Delete asks for confirmation","ok":true,"detail":"حذف السجل سيتم حذف هذا العنصر نهائيا ولن يمكنك استرجاعه إلغاء حذف","known":""}
+{"id":"C05-2","text":"Cancel keeps the account","ok":true,"detail":"","known":""}
+{"id":"C05-3","text":"A linked account (group with child) is not deleted","ok":true,"detail":"enabled=true calls=1 http=417 errors= msg=لا يمكن الحذف لا يمكن حذف أو إلغاء لأن الحساب QA-COA Convert E1130 - EGST مرتبط مع الحساب QA-COA Child E1130 - EGST QA-COA Convert E1130 - EGST الحساب (2): QA-COA Child E1130 - EGST، QA-COA Sub Group  body={\"linked_documents\":{\"name\":\"QA-COA Convert E1130 - EGST\",\"linked\":[{\"doctype\":\"Account\",\"count\":2,\"documents\":[\"QA-COA Child E1130 - EGST\",\"QA-COA Sub ","known":""}
+{"id":"C05-4","text":"A message explains why","ok":true,"detail":"لا يمكن الحذف لا يمكن حذف أو إلغاء لأن الحساب QA-COA Convert E1130 - EGST مرتبط مع الحساب QA-COA Child E1130 - EGST QA-COA Convert E1130 - EGST الحساب (2): QA-COA Child E1130 - EGST، QA-COA Sub Group E1130 - EGST لا يمكن الحذف لا يمكن حذف أو إلغاء لأن الحساب QA-COA Convert E1130 - EGST مرتبط مع الحساب QA-COA Child E1130 - EGST QA-COA Convert E1130 - EGST الحساب (2): QA-COA Child E1130 - EGST، QA-C","known":""}
+{"id":"C05-5","text":"Linked records are shown as links","ok":true,"detail":"links=[\"QA-COA Convert E1130 - EGST\",\"QA-COA Child E1130 - EGST\",\"QA-COA Child E1130 - EGST\",\"QA-COA Sub Group E1130 - EGST\"]","known":""}

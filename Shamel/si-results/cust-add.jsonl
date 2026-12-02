@@ -1,0 +1,88 @@
+{"id":"F1-1","text":"All SRS fields exist in the SRS order","ok":true,"detail":"السلسلة* ، اسم العميل* ، مجموعة العملاء* ، مصدر العميل* ، الكيان* ، تاريخ الإغلاق* ، المنطقة الجغرافية ، الجنس* ، مدير الحساب ، شريحة السوق ، القطاع ، الموقع الإلكتروني ، تفاصيل إضافية ، الشركة*","known":""}
+{"id":"F1-2","text":"Organization is hidden until Entity = Organization","ok":true,"detail":"","known":""}
+{"id":"F1-3","text":"Created By / Creation Date are hidden before the first save","ok":true,"detail":"","known":""}
+{"id":"F1-4","text":"Last Purchase is hidden for a new customer","ok":true,"detail":"","known":""}
+{"id":"F1-5","text":"Supplier Numbers section exists","ok":true,"detail":"","known":""}
+{"id":"F1-6","text":"defaults on open","ok":null,"detail":"{\"السلسلة\":\"CU-.YYYY.-\",\"اسم العميل\":\"\",\"مجموعة العملاء\":\"Individual\",\"مصدر العميل\":\"\",\"الكيان\":\"\",\"تاريخ الإغلاق\":\"\",\"المنطقة الجغرافية\":\"KSA\",\"الجنس\":\"\",\"مدير الحساب\":\"\",\"شريحة السوق\":\"\",\"القطاع\":\"\",\"الموقع الإلكتروني\":\"\",\"تفاصيل إضافية\":\"\",\"الشركة\":\"\"}"}
+{"id":"F1-7","text":"Company is filled automatically from the user company","ok":false,"detail":"value=\"\" (Administrator has no Employee record)","known":""}
+{"id":"F4-1","text":"Entity offers Empty, Person, Organization","ok":false,"detail":"فرد ، مؤسسة","known":""}
+{"id":"F4-2","text":"Gender offers Male and Female only","ok":true,"detail":"ذكر ، أنثى","known":""}
+{"id":"F4-3","text":"Entity = Organization shows the Organization field (mandatory)","ok":true,"detail":"","known":""}
+{"id":"F4-4","text":"Empty Organization shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; المؤسسة: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F4-5","text":"organizations","ok":null,"detail":"test"}
+{"id":"F4-6","text":"Entity = Person hides the Organization field","ok":true,"detail":"","known":""}
+{"id":"F4-7","text":"مجموعة العملاء is a searchable list","ok":true,"detail":"Individual | noMatch=","known":""}
+{"id":"F4-8","text":"المنطقة الجغرافية is a searchable list","ok":true,"detail":"All Territories,Egypt,Emirates | noMatch=","known":""}
+{"id":"F4-9","text":"مدير الحساب is a searchable list","ok":true,"detail":"HR-EMP-00076 – احمد محمد ابراهيم,HR-EMP-00077 – محمود هشام مرعى سليمان,HR-EMP-00081 – جهاد مصطفى كامل محمد حسن | noMatch=","known":""}
+{"id":"F4-10","text":"الشركة is a searchable list","ok":true,"detail":"Ahmed Ebrahim CO. | noMatch=","known":""}
+{"id":"F4-11","text":"شريحة السوق is a searchable list","ok":true,"detail":"Lower Income,Middle Income,Upper Income | noMatch=","known":""}
+{"id":"F4-12","text":"القطاع is a searchable list","ok":true,"detail":"Accounting,Advertising,Aerospace,Agriculture,Airline | noMatch=","known":""}
+{"id":"F4-13","text":"account manager option format","ok":null,"detail":"HR-EMP-00076 – احمد محمد ابراهيم | HR-EMP-00077 – محمود هشام مرعى سليمان | HR-EMP-00081 – جهاد مصطفى كامل محمد حسن"}
+{"id":"F4-14","text":"lists with Add New","ok":null,"detail":"مجموعة العملاء ، المنطقة الجغرافية ، مدير الحساب ، شريحة السوق ، القطاع ، الشركة"}
+{"id":"F7-1","text":"Pop-up fields: Series, Name, Group, Source, Entity, Closing Date, Account Manager, Company","ok":true,"detail":"السلسلة ، اسم العميل ، مجموعة العملاء ، مصدر العميل ، الكيان ، تاريخ الإغلاق ، مدير الحساب ، الشركة","known":""}
+{"id":"F7-2","text":"pop-up defaults","ok":null,"detail":"[\"CU-.YYYY.-\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\",\"\"]"}
+{"id":"F7-3","text":"Pop-up: Organization appears for Entity = Organization","ok":true,"detail":"","known":""}
+{"id":"F7-4","text":"Pop-up: Organization hidden for Person","ok":true,"detail":"","known":""}
+{"id":"F7-5","text":"Pop-up: empty Customer Name shows an error under the field","ok":true,"detail":"calls=0 http=0 errors=[]   :: إضافة عميل إضافة عميل السلسلة* اسم العميل* هذا الحقل مطلوب مجموعة العملاء* مصدر العميل* الكيان* تاريخ الإغلاق* مدير الحساب الشركة* فتح النموذج الكامل حفظ","known":""}
+{"id":"F7-6","text":"Pop-up: a 1 character name is rejected (minimum 2)","ok":true,"detail":"customers named \"Z\": 0 -> 0 [] calls=0 http=0 errors=[]   :: إضافة عميل إضافة عميل السلسلة* اسم العميل* يجب ألا يقل عن 2 حرف مجموعة العملاء* مصدر العميل* الكيان* تاريخ الإغلاق* مدير الحساب الشركة* فتح النموذج الكامل حفظ","known":""}
+{"id":"F7-7","text":"Pop-up: name stops at 100 characters","ok":true,"detail":"","known":""}
+{"id":"F7-8","text":"Pop-up: a complete customer is saved","ok":true,"detail":"calls=1 http=200 errors=[]  ","known":""}
+{"id":"F7-9","text":"Pop-up customer is assigned to the creator","ok":true,"detail":"_assign=[\"Administrator\"]","known":""}
+{"id":"F7-10","text":"popup stored","ok":null,"detail":"{\"territory\":\"KSA\",\"group\":\"Individual\",\"company\":\"Ahmed Ebrahim CO.\"}"}
+{"id":"F7-11","text":"Open full form goes to Add Customer and keeps the typed data","ok":true,"detail":"popup=CU-.YYYY.- ، QA-CUS carried ، Individual ، إحالة ، فرد ، 2026-12-28 ، 28-12-2026 ، 2026-12-28 ، HR-EMP-00076 – احمد محمد ابراهيم ، Ahmed Ebrahim CO. full=CU-.YYYY.- ، QA-CUS carried ، Individual ، إحالة ، فرد ، 28-12-2026 ، HR-EMP-00076 – احمد محمد ابراهيم ، Ahmed Ebrahim CO.","known":""}
+{"id":"F2-0","text":"save button on an untouched form","ok":null,"detail":"ig-btn ig-btn-primary ig-btn--disabled"}
+{"id":"F2-1","text":"Empty اسم العميل shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-2","text":"Empty مصدر العميل shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-3","text":"Empty الكيان shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-4","text":"Empty تاريخ الإغلاق shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-5","text":"Empty الجنس shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-6","text":"Empty الشركة shows an error","ok":true,"detail":"اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-7","text":"Nothing is sent while the form is invalid","ok":true,"detail":"calls=0 http=0 errors=[اسم العميل: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب]  ","known":""}
+{"id":"F2-8","text":"series / group after deleting the text","ok":null,"detail":" / "}
+{"id":"F2-9","text":"Name of 1 character shows a minimum length error","ok":true,"detail":"السلسلة: هذا الحقل مطلوب; اسم العميل: يجب ألا يقل عن 2 حرف; مجموعة العملاء: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-10","text":"Name of spaces only is rejected","ok":true,"detail":"السلسلة: هذا الحقل مطلوب; اسم العميل: هذا الحقل مطلوب; مجموعة العملاء: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F2-11","text":"Name stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"F2-12","text":"Name of 2 characters passes the length rule","ok":true,"detail":"السلسلة: هذا الحقل مطلوب; مجموعة العملاء: هذا الحقل مطلوب; مصدر العميل: هذا الحقل مطلوب; الكيان: هذا الحقل مطلوب; تاريخ الإغلاق: هذا الحقل مطلوب; الجنس: هذا الحقل مطلوب; الشركة: هذا الحقل مطلوب","known":""}
+{"id":"F3-1","text":"Website of 1 character shows an error","ok":true,"detail":"الموقع الإلكتروني: يجب ألا يقل عن 2 حرف","known":""}
+{"id":"F3-2","text":"Website without a valid URL format shows an error","ok":true,"detail":"الموقع الإلكتروني: أدخل رابطًا صحيحًا.","known":""}
+{"id":"F3-3","text":"Website with spaces shows an error","ok":true,"detail":"الموقع الإلكتروني: أدخل رابطًا صحيحًا.","known":""}
+{"id":"F3-4","text":"Website with a non web scheme shows an error","ok":true,"detail":"الموقع الإلكتروني: أدخل رابطًا صحيحًا.","known":""}
+{"id":"F3-5","text":"Website made of dots only shows an error","ok":false,"detail":"typed=... error=","known":""}
+{"id":"F3-6","text":"A valid URL is accepted","ok":true,"detail":"","known":""}
+{"id":"F3-7","text":"Website stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"F3-8","text":"Additional Details of 1 character shows an error","ok":true,"detail":"تفاصيل إضافية: يجب ألا يقل عن 2 حرف","known":""}
+{"id":"F3-9","text":"Additional Details accepts letters, numbers and symbols","ok":true,"detail":"","known":""}
+{"id":"F3-10","text":"Additional Details stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"F3-11","text":"Website and Additional Details are optional","ok":true,"detail":"","known":""}
+{"id":"F5-1","text":"Add Row adds a row; columns Checkbox, No., Company, Supplier Number","ok":true,"detail":"[\"\",\"م\",\"الشركة\",\"رقم المورد\",\"\"]","known":""}
+{"id":"F5-2","text":"Supplier Number of 1 character shows an error","ok":true,"detail":"\tم\tالشركة\tرقم المورد\t\n\n\n\t1\t\n\tيجب ألا يقل عن 2 حرف\t","known":""}
+{"id":"F5-3","text":"Supplier Number stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"F5-4","text":"Supplier Number accepts letters, numbers and symbols","ok":true,"detail":"AB-12 #م","known":""}
+{"id":"F5-5","text":"Table has Edit Row and Settings icons","ok":true,"detail":"[\"73 إشعارات غير مقروءة\",\"رجوع\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"Show popup\",\"إعدادات الجدول\",\"Show popup\",\"تعديل الصف\",\"حذف\"]","known":""}
+{"id":"F5-6","text":"Selecting a row shows Delete row","ok":true,"detail":"","known":""}
+{"id":"F5-7","text":"Delete row removes the selected row","ok":true,"detail":"","known":""}
+{"id":"F5-8","text":"Edit Row opens a pop-up with the table fields","ok":true,"detail":"تعديل الصف تعديل الصف الشركة رقم المورد حفظ إلغاء","known":""}
+{"id":"F5-9","text":"Settings pop-up: column width, add/remove columns, Update and Reset to default","ok":false,"detail":"تعديل الأعمدة تعديل الأعمدة اسم الحقل عرض العمود الشركة رقم المورد إضافة/إزالة حقول إلغاء إعادة تعيين إلى الافتراضي حفظ","known":""}
+{"id":"F5-10","text":"Column width accepts numbers only, at most 3 characters (default 3)","ok":false,"detail":"default=3 typed=abc12345 shown=12345","known":""}
+{"id":"F5-11","text":"width inputs","ok":null,"detail":"[\"12345\",\"3\"]"}
+{"id":"F6-0","text":"save","ok":null,"detail":"calls=1 http=200 errors=[]   sent=data={\"naming_series\":\"CU-.YYYY.-\",\"customer_name\":\"QA-CUS Full 9483575 #1\",\"customer_group\":\"Individual\",\"custom_lead_source\":\"Store Visit\",\"custom_entity\":\"Organization\",\"custom_organization\":\"test\",\"custom_closing_date\":\"2026-12-28\",\"territory\":\"KSA\",\"gender\":\"Female\",\"custom_account_manager\":\"HR-EMP-00076\",\"market_segment\":\"Lower Income\",\"industry\":\"Accounting\",\"website\":\"https://www.example.com\",\"customer_details\":\"QA add customer check\",\"custom_company\":\"Ahmed Ebrahim CO.\",\"supplier_numbers\":[{\"company\":\"Ahmed Ebrahim CO.\",\"supplier_number\":\"SUP-12345\"}]}"}
+{"id":"F6-1","text":"Saving all fields succeeds and opens the customer","ok":false,"detail":"calls=1 http=200 errors=[]   https://test.hr.azzrk.com/desk/shamel#/customers/new","known":""}
+{"id":"F6-2","text":"The customer is saved","ok":true,"detail":"{\"name\":\"QA-CUS Full 9483575 #1\"}","known":""}
+{"id":"F6-3","text":"stored","ok":null,"detail":"{\"group\":\"Individual\",\"source\":\"Store Visit\",\"entity\":\"Organization\",\"org\":\"test\",\"closing\":\"2026-12-28\",\"territory\":\"KSA\",\"gender\":\"Female\",\"manager\":\"HR-EMP-00076\",\"segment\":\"Lower Income\",\"industry\":\"Accounting\",\"website\":\"https://www.example.com\",\"details\":\"QA add customer check\",\"company\":\"Ahmed Ebrahim CO.\",\"suppliers\":[[\"Ahmed Ebrahim CO.\",\"SUP-12345\"]]}"}
+{"id":"F6-4","text":"Every entered value is stored","ok":true,"detail":"{\"group\":\"Individual\",\"source\":\"Store Visit\",\"entity\":\"Organization\",\"org\":\"test\",\"closing\":\"2026-12-28\",\"territory\":\"KSA\",\"gender\":\"Female\",\"manager\":\"HR-EMP-00076\",\"segment\":\"Lower Income\",\"industry\":\"Accounting\",\"website\":\"https://www.example.com\",\"details\":\"QA add customer check\",\"company\":\"Ahmed Ebrahim CO.\",\"suppliers\":[[\"Ahmed Ebrahim CO.\",\"SUP-12345\"]]}","known":""}
+{"id":"F6-5","text":"The customer is assigned to the user who created it","ok":true,"detail":"owner=Administrator _assign=[\"Administrator\"] todo=[{\"allocated_to\":\"Administrator\",\"status\":\"Open\"}]","known":""}
+{"id":"F6-6","text":"Created By (user ID + name) and Creation Date appear after save","ok":true,"detail":"معلومات المنشأ الشركة* أنشئ بواسطة Administrator - Administrator None تاريخ الإنشاء 2026-12-01 12:49 أرقام الموردين سجل أرقام الموردين إضافة رقم م الشركة رقم المورد 1 حفظ","known":""}
+{"id":"F6-7","text":"Created By is clickable and opens User Details","ok":true,"detail":"#/users/Administrator","known":""}
+{"id":"F6-8","text":"The new customer appears in the Customer List","ok":true,"detail":"\tQA-CUS Full 9483575 #1\tQA-CUS Full 9483575 #1\tمؤسسة\tKSA\t\tIndividual","known":""}
+{"id":"F8-0","text":"form","ok":null,"detail":"https://test.hr.azzrk.com/desk/shamel#/customer_details/new?lead=04nrrjr1is {\"اسم العميل\":{\"shown\":true,\"locked\":false,\"value\":\"ahmed hatem\"},\"مصدر العميل\":{\"shown\":true,\"locked\":true,\"value\":\"Cold\"},\"الكيان\":{\"shown\":true,\"locked\":true,\"value\":\"مؤسسة\"},\"المؤسسة\":{\"shown\":true,\"locked\":false,\"value\":\"\"},\"تاريخ الإغلاق\":{\"shown\":true,\"locked\":false,\"value\":\"\"},\"الجنس\":{\"shown\":true,\"locked\":false,\"value\":\"ذكر\"},\"الشركة\":{\"shown\":true,\"locked\":false,\"value\":\"Sadaa - صدي\"}}"}
+{"id":"F8-1","text":"Lead: Customer Name fetched and editable","ok":true,"detail":"{\"shown\":true,\"locked\":false,\"value\":\"ahmed hatem\"}","known":""}
+{"id":"F8-2","text":"Lead: Entity fetched and read-only","ok":true,"detail":"{\"shown\":true,\"locked\":true,\"value\":\"مؤسسة\"}","known":""}
+{"id":"F8-3","text":"Lead: Organization fetched and read-only","ok":false,"detail":"{\"shown\":true,\"locked\":false,\"value\":\"\"}","known":""}
+{"id":"F8-4","text":"Lead: Closing Date is read-only and fetched from the lead","ok":false,"detail":"{\"shown\":true,\"locked\":false,\"value\":\"\"}","known":""}
+{"id":"F8-5","text":"Lead: Gender fetched from the Lead","ok":true,"detail":"{\"shown\":true,\"locked\":false,\"value\":\"ذكر\"}","known":""}
+{"id":"F9-0","text":"form","ok":null,"detail":"https://test.hr.azzrk.com/desk/shamel#/customer_details/new?opportunity=SHAM-OPP-2026-00011 {\"اسم العميل\":{\"shown\":true,\"locked\":false,\"value\":\"QA-SRC Lead 9483575\"},\"مصدر العميل\":{\"shown\":true,\"locked\":true,\"value\":\"إحالة\"},\"الكيان\":{\"shown\":true,\"locked\":true,\"value\":\"فرد\"},\"المؤسسة\":{\"shown\":false,\"locked\":false,\"value\":\"\"},\"تاريخ الإغلاق\":{\"shown\":true,\"locked\":true,\"value\":\"2026-12-31\"},\"الجنس\":{\"shown\":true,\"locked\":false,\"value\":\"ذكر\"},\"الشركة\":{\"shown\":true,\"locked\":false,\"value\":\"One Million - ون مليون\"}}"}
+{"id":"F9-1","text":"Opportunity: Customer Name fetched and editable","ok":true,"detail":"{\"shown\":true,\"locked\":false,\"value\":\"QA-SRC Lead 9483575\"}","known":""}
+{"id":"F9-2","text":"Opportunity: Entity fetched and read-only","ok":true,"detail":"{\"shown\":true,\"locked\":true,\"value\":\"فرد\"}","known":""}
+{"id":"F9-4","text":"Opportunity: Closing Date fetched from the expected closing date and read-only","ok":true,"detail":"{\"shown\":true,\"locked\":true,\"value\":\"2026-12-31\"}","known":""}
+{"id":"F9-5","text":"Opportunity: Gender fetched from the Lead","ok":true,"detail":"{\"shown\":true,\"locked\":false,\"value\":\"ذكر\"}","known":""}
+{"id":"F10-1","text":"Last Purchase is shown, read-only, with the latest submitted invoice date","ok":true,"detail":"latest=2026-11-23 shown=\"آخر عملية شراء 2026-11-23\" invoices=3","known":""}

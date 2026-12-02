@@ -1,0 +1,2 @@
+{"id":"G01-1","text":"نوع الحساب: the user can set it back to Empty and save","ok":true,"detail":"options=31 [مجمع الإهلاك,أصل مستلم ولم تتم فوترته,بنك,نقدية] clearIcon=0 shownAfterDelete=\"\" stored=\"undefined\" enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"G01-2","text":"يجب أن يكون الرصيد: the user can set it back to Empty and save","ok":true,"detail":"options=2 [مدين,دائن] clearIcon=0 shownAfterDelete=\"\" stored=\"undefined\" enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}

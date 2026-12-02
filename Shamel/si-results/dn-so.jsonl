@@ -1,0 +1,17 @@
+{"id":"DNA-297","text":"The pop-up lists open Sales Orders with Name, Customer and Delivery Date","ok":true,"detail":"[\"الرقم\",\"الاسم\",\"العميل\",\"تاريخ التسليم\"]","known":""}
+{"id":"DNA-297b","text":"rows shown","ok":null,"detail":"40"}
+{"id":"DNA-298","text":"Search by the full name returns that order","ok":true,"detail":"[\"SAL-ORD-2026-03114\"]","known":""}
+{"id":"DNA-299","text":"Search by part of the name returns the matching orders","ok":true,"detail":"40 rows","known":""}
+{"id":"DNA-300","text":"Search stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"DNA-301","text":"A search with no match shows no rows","ok":true,"detail":"[]","known":""}
+{"id":"DNA-302a","text":"customer options","ok":null,"detail":"PW Test Customer | PW Packing Customer | _ZATCA Engine Buyer | _ZATCA Engine Bare Buyer"}
+{"id":"DNA-302","text":"Filter by Customer keeps only that customer orders","ok":true,"detail":"11 rows for PW Test Customer","known":""}
+{"id":"DNA-303","text":"A Delivery Date filter exists","ok":true,"detail":"","known":""}
+{"id":"DNA-305","text":"The order name is a link to the Sales Order details","ok":false,"detail":"links in first row=0","known":""}
+{"id":"DNA-296","text":"pop-up buttons","ok":null,"detail":"إلغاء | جلب الأصناف"}
+{"id":"DNA-309a","text":"confirm button","ok":null,"detail":"count=1 text=جلب الأصناف"}
+{"id":"DNA-309a","text":"confirm button","ok":null,"detail":"count=1 text=جلب الأصناف"}
+{"id":"DNA-309","text":"Get Items without selecting an order is not possible (button disabled)","ok":true,"detail":"enabled=false","known":""}
+{"id":"DNA-306","text":"Get Items adds the order items to the items table","ok":true,"detail":"order=SAL-ORD-2026-03114 items in order=1 rows added=1","known":""}
+{"id":"DNA-306b","text":"The customer of the order fills the Customer field","ok":false,"detail":"customer field=\"\" order customer=\"CU-2026-00001\"","known":""}
+{"id":"DNA-310","text":"delivered quantities","ok":null,"detail":"0 items already delivered in SAL-ORD-2026-03114"}

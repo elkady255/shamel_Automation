@@ -1,0 +1,89 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [chromium] › Shamel\dn-perm.spec.ts:13:5 › P1 a user without Delivery Note permission (TC-DNL-055)
+  1) [chromium] › Shamel\dn-perm.spec.ts:13:5 › P1 a user without Delivery Note permission (TC-DNL-055) 
+
+    Error: P1-2 The QA user can log in status=501
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-perm.spec.ts:19:102
+
+    Error: DNL-055 A user without permission cannot see the Delivery Note list rows visible=10; calls=["200 get_delivery_notes?page=1&page_size=10&o"]; page: نظرة عامة تقارير البيانات الأساسية البيانات المخزون مجموعات الأصناف الشركات المصنعة للأصناف اصناف الاطراف البيانات الأساسية للمخزون الأرقام التسلسلية والتشغيلات حركات المخزون رحلة التوصيل حزم المنتجات قواعد الشحن حجز الم
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-perm.spec.ts:25:7
+
+    Error: DNL-055b The Delivery Note menu item is not shown to that user نظرة عامة تقارير البيانات الأساسية البيانات المخزون مجموعات الأصناف الشركات المصنعة للأصناف اصناف الاطراف البيانات الأساسية للمخزون الأرقام التسلسلية والتشغيلات حركات المخزون رحلة التوصيل حزم المنتجات
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-perm.spec.ts:27:7
+
+    Error: DNL-055c The server refuses the list API for that user status=200 {"message":{"status":200,"message":"Delivery Notes fetched successfully","data":[{"title":null,"status":"Draft","per_billed":0.0,"per_returned":0.0,"grand_total
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-perm.spec.ts:29:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out13\dn-perm-P1-a-user-without--34cfc-Note-permission-TC-DNL-055--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out13\dn-perm-P1-a-user-without--34cfc-Note-permission-TC-DNL-055--chromium\error-context.md
+
+
+[2/2] [chromium] › Shamel\dn-perm.spec.ts:33:5 › P2 posting date inside a closed accounting period (TC-DNA-019)
+  1 failed
+    [chromium] › Shamel\dn-perm.spec.ts:13:5 › P1 a user without Delivery Note permission (TC-DNL-055) 
+  1 passed (19.1s)

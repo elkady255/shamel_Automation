@@ -1,0 +1,6 @@
+{
+ "taken": "2026-12-02",
+ "Stock Settings": {"enable_serial_and_batch_no_for_item": 1, "use_serial_batch_fields": 1, "disable_serial_no_and_batch_selector": 1, "pick_serial_and_batch_based_on": "FIFO"},
+ "Accounts Settings": {"custom_action_if_no_exchange_rate_found": "Use API to Get Exchange Rate"},
+ "note": "Restore these values after the Delivery Note serial/batch and exchange-rate tests. Verify with api.get after restoring."
+}

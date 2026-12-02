@@ -1,0 +1,538 @@
+
+Running 12 tests using 1 worker
+
+[1/12] [chromium] › Shamel\coa-c-list.spec.ts:27:5 › C01 search, selection and action bar
+  1) [chromium] › Shamel\coa-c-list.spec.ts:27:5 › C01 search, selection and action bar ────────────
+
+    Error: C01-1 Search by ID finds the account 	QA-COA Disable E1130 - EGST	مفعل	QA-COA Disable E1130	 | 	QA-COA Sub Group E1130 - EGST	مفعل	QA-COA Sub Group E1130	 | 	QA-COA Mover E1130 - EGST	مفعل	QA-COA Mover E1130	 | 	QA-COA Empty Group E1130 - EGST	مفعل	QA-COA Empty Group E1130	 | 	QA-COA Child E1130 - EGST	مفعل	QA-COA Child E1130	 | 	QA-COA Convert E1130 - EGST	مفعل	QA-COA Convert E1130	 | 	QA-COA Renamed2 E1130 #2 - EGST	مفعل	QA-COA Renamed2 E1130 #2	 | 	971130 - QA-COA Renamed E1130 #2 - EGST	مفعل	QA-COA Renamed E1130 #2	971130 | 	981130-01 - QA-COA Cash E1130 #1/أ - EGST	مفعل	QA-COA Cash E1130 #1/أ	981130-01 | 	30-1130 - Qa - EGST	مفعل	Qa	30-1130
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:29:7
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('tbody tr').filter({ hasText: 'QA-COA Offset E1130' }).first().locator('input[type=checkbox]')
+
+
+      20 | async function tick(p: Page, text: string) {
+      21 |   if (!/QA-COA/.test(text)) throw new Error('only QA rows may be selected');
+    > 22 |   await rows(p).filter({ hasText: text }).first().locator('input[type=checkbox]').click({ force: true }); await c.wait(900);
+         |                                                                                   ^
+      23 | }
+      24 | const bar = (p: Page, cls: string) => u.main(p).locator(`button.${cls}:visible`).first();
+      25 | const key = () => c.run();
+        at tick (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:22:83)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:32:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C01-search-selection-and-action-bar-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C01-search-selection-and-action-bar-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C01-search-selection-and-action-bar-chromium\error-context.md
+
+
+[2/12] [chromium] › Shamel\coa-c-list.spec.ts:47:5 › C02 bulk Edit pop-up
+  2) [chromium] › Shamel\coa-c-list.spec.ts:47:5 › C02 bulk Edit pop-up ────────────────────────────
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('button.tc-edit-btn:visible').first()
+
+
+      47 | test('C02 bulk Edit pop-up', async ({ page }) => {
+      48 |   await list(page, 'QA-COA Mover'); await tick(page, `QA-COA Mover ${key()}`);
+    > 49 |   await bar(page, 'tc-edit-btn').click(); await c.wait(3000);
+         |                                  ^
+      50 |   const m = page.locator('.base-modal:visible, .modal.show, [role=dialog]:visible').last();
+      51 |   const t = (await m.innerText()).replace(/\s+/g, ' ');
+      52 |   rec.check('C02-1', 'Edit opens a pop-up with Field (and an Update button)', t.includes('الحقل') && t.includes('تحديث'), t);
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:49:34
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C02-bulk-Edit-pop-up-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C02-bulk-Edit-pop-up-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C02-bulk-Edit-pop-up-chromium\error-context.md
+
+
+[3/12] [chromium] › Shamel\coa-c-list.spec.ts:72:5 › C03 bulk edit of two accounts
+  3) [chromium] › Shamel\coa-c-list.spec.ts:72:5 › C03 bulk edit of two accounts ───────────────────
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('.base-modal:visible, .modal.show, [role=dialog]:visible').last().locator('input:visible').nth(1)
+
+
+      78 |   const field = m.locator('input:visible').first(); await field.click(); await c.wait(1200);
+      79 |   await page.locator('.cs-option:visible').filter({ hasText: 'يجب أن يكون الرصيد' }).first().click(); await c.wait(2500);
+    > 80 |   await m.locator('input:visible').nth(1).click(); await c.wait(1200);
+         |                                           ^
+      81 |   await page.locator('.cs-option:visible').filter({ hasText: 'دائن' }).first().click(); await c.wait(1200);
+      82 |   const s = await c.capture(page, () => m.getByRole('button', { name: 'تحديث' }).click({ force: true }), 6000);
+      83 |   const [x, y] = [await c.get(a), await c.get(b)];
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:80:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C03-bulk-edit-of-two-accounts-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C03-bulk-edit-of-two-accounts-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C03-bulk-edit-of-two-accounts-chromium\error-context.md
+
+
+[4/12] [chromium] › Shamel\coa-c-list.spec.ts:88:5 › C04 export, assign, tags, print
+  4) [chromium] › Shamel\coa-c-list.spec.ts:88:5 › C04 export, assign, tags, print ─────────────────
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('tbody tr').filter({ hasText: 'QA-COA Offset E1130' }).first().locator('input[type=checkbox]')
+
+
+      20 | async function tick(p: Page, text: string) {
+      21 |   if (!/QA-COA/.test(text)) throw new Error('only QA rows may be selected');
+    > 22 |   await rows(p).filter({ hasText: text }).first().locator('input[type=checkbox]').click({ force: true }); await c.wait(900);
+         |                                                                                   ^
+      23 | }
+      24 | const bar = (p: Page, cls: string) => u.main(p).locator(`button.${cls}:visible`).first();
+      25 | const key = () => c.run();
+        at tick (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:22:83)
+        at select (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:90:82)
+        at snap (c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:92:5)
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:101:13
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C04-export-assign-tags-print-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C04-export-assign-tags-print-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C04-export-assign-tags-print-chromium\error-context.md
+
+
+[5/12] [chromium] › Shamel\coa-c-list.spec.ts:109:5 › C05 delete from the list: cancel, and a linked account
+  5) [chromium] › Shamel\coa-c-list.spec.ts:109:5 › C05 delete from the list: cancel, and a linked account 
+
+    TimeoutError: locator.click: Timeout 20000ms exceeded.
+    Call log:
+      - waiting for locator('main').locator('button.tc-btn--danger:visible').first()
+
+
+      109 | test('C05 delete from the list: cancel, and a linked account', async ({ page }) => {
+      110 |   await list(page, `QA-COA Convert ${key()}`); await tick(page, `QA-COA Convert ${key()}`);
+    > 111 |   await bar(page, 'tc-btn--danger').click(); await c.wait(2500);
+          |                                     ^
+      112 |   const t = await c.dialogText(page);
+      113 |   rec.check('C05-1', 'Delete asks for confirmation', t.length > 0, t);
+      114 |   await c.closeAll(page);
+        at c:\Playwright_Automation\Shamel\coa-c-list.spec.ts:111:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C05-delete-from-9ebec-cancel-and-a-linked-account-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-c-list-C05-delete-from-9ebec-cancel-and-a-linked-account-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-c-list-C05-delete-from-9ebec-cancel-and-a-linked-account-chromium\error-context.md
+
+
+[6/12] [chromium] › Shamel\coa-d-tree.spec.ts:36:5 › D01 tree screen against the SRS
+  6) [chromium] › Shamel\coa-d-tree.spec.ts:36:5 › D01 tree screen against the SRS ─────────────────
+
+    Error: D01-4 Company list offers the "All" option _EGS Test Co ، _ZATCA Invoice Test Co ، Ahmed Ebrahim CO. ، Alarrab - العراب ، Ather - أثر
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:47:7
+
+    Error: D01-5 Every company of the user can be reached in the list (scroll) 20 options, 60 companies
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:48:7
+
+    Error: D01-6 The company is shown as the top node with its tree beneath it ["Application of Funds (Assets)","Equity","Expenses","Income","Source of Funds (Liabilities)"]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:51:7
+
+    Error: D01-7 Expand All button 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:53:7
+
+    Error: D01-8 Collapse All button 
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:54:7
+
+    Error: D01-11 Each node shows the account balance company has ledger entries=true :: دليل الحسابات | دليل الحسابات | العودة للقائمة | 1000 - Assets - الأصول | حساب رئيسي | 1100 - Fixed Assets - الأصول الثابتة | حساب رئيسي | 1200 - Current Assets - الأصول المتداولة | حساب رئيسي | 01204523609 - يوليوس رمزي | 1210 - العملاء | 1220 - Bank Accounts | حساب رئيسي | 1221 - سعودي | حساب رئيس
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:62:7
+
+    Error: D01-12 Each balance shows Dr / Cr دليل الحسابات | دليل الحسابات | العودة للقائمة | 1000 - Assets - الأصول | حساب رئيسي | 1100 - Fixed Assets - الأصول الثابتة | حساب رئيسي | 1200 - Current Assets - الأصول المتداولة | حساب رئيسي | 01204
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:63:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D01-tree-screen-against-the-SRS-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D01-tree-screen-against-the-SRS-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-d-tree-D01-tree-screen-against-the-SRS-chromium\error-context.md
+
+
+[7/12] [chromium] › Shamel\coa-d-tree.spec.ts:70:5 › D02 node behaviour and actions
+  7) [chromium] › Shamel\coa-d-tree.spec.ts:70:5 › D02 node behaviour and actions ──────────────────
+
+    Error: D02-3 Clicking a group node expands it and shows its actions (stays on the tree) https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/Application%20of%20Funds%20(Assets)%20-%20EGST
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:78:7
+
+    Error: D02-4 Group node actions: Open, Delete, Add Child, View Ledger ["","","العودة للقائمة","","Application of Funds (Assets)",""]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:83:7
+
+    Error: D02-5 Ledger node actions: Open, Delete, View Ledger ["","","العودة للقائمة","","Application of Funds (Assets)",""]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:85:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D02-node-behaviour-and-actions-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D02-node-behaviour-and-actions-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-d-tree-D02-node-behaviour-and-actions-chromium\error-context.md
+
+
+[8/12] [chromium] › Shamel\coa-d-tree.spec.ts:95:5 › D03 post journal entries on QA accounts
+  8) [chromium] › Shamel\coa-d-tree.spec.ts:95:5 › D03 post journal entries on QA accounts ─────────
+
+    Error: D03-4 Ledger node shows the new balance (500.00 Dr) 981130-01 - QA-COA Cash E1130 #1/أ
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:106:7
+
+    Error: D03-5 Credit account shows the balance as Cr QA-COA Offset E1130
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:107:7
+
+    Error: D03-6 Group balance equals the total of its ledgers 981130 - QA-COA Group E1130
+    حساب رئيسي
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:108:7
+
+    Error: D03-7 Foreign currency account shows both currencies with codes QA-COA USD E1130
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:110:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D03-post-journal-entries-on-QA-accounts-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D03-post-journal-entries-on-QA-accounts-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-d-tree-D03-post-journal-entries-on-QA-accounts-chromium\error-context.md
+
+
+[9/12] [chromium] › Shamel\coa-d-tree.spec.ts:114:5 › D04 an account with entries: delete, group conversion
+  9) [chromium] › Shamel\coa-d-tree.spec.ts:114:5 › D04 an account with entries: delete, group conversion 
+
+    Error: D04-5 An account with transactions cannot become a group (message shown) لا يمكن التحويل لا يمكن تحويل الحساب إلى حساب رئيسي لأن عليه معاملات مسجلة.
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:126:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D04-an-account--c3bdd-ies-delete-group-conversion-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D04-an-account--c3bdd-ies-delete-group-conversion-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-d-tree-D04-an-account--c3bdd-ies-delete-group-conversion-chromium\error-context.md
+
+
+[10/12] [chromium] › Shamel\coa-d-tree.spec.ts:130:5 › D05 currency change rules
+[11/12] [chromium] › Shamel\coa-d-tree.spec.ts:142:5 › D06 balance must be
+[12/12] [chromium] › Shamel\coa-d-tree.spec.ts:156:5 › D07 balance side on an existing balance, disabled and renamed accounts with history
+  10) [chromium] › Shamel\coa-d-tree.spec.ts:156:5 › D07 balance side on an existing balance, disabled and renamed accounts with history 
+
+    Error: D07-7 Renaming an account with transactions keeps its ledger entries on the new name 2 -> 0 enabled=true calls=1 http=417 errors= msg=خطأ Last GL Entry update was done قبل دقيقتين. This operation is not allowed while system is actively being used. Please wait for 5 minutes before retrying. تعذّر تحديث اسم ورقم الحساب تحديث اسم ورقم  body={"exception":"frappe.exceptions.ValidationError: Last GL Entry update was done قبل دقيقتين. This operation is not allowed while system is actively being used. Please wait for 5 minutes before retrying.","exc_type":"ValidationError","_exc_source":"sha
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\coa-d-tree.spec.ts:177:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D07-balance-sid-f50fc-named-accounts-with-history-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\coa-results\out2\coa-d-tree-D07-balance-sid-f50fc-named-accounts-with-history-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\coa-results\out2\coa-d-tree-D07-balance-sid-f50fc-named-accounts-with-history-chromium\error-context.md
+
+
+  10 failed
+    [chromium] › Shamel\coa-c-list.spec.ts:27:5 › C01 search, selection and action bar ─────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:47:5 › C02 bulk Edit pop-up ─────────────────────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:72:5 › C03 bulk edit of two accounts ────────────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:88:5 › C04 export, assign, tags, print ──────────────────
+    [chromium] › Shamel\coa-c-list.spec.ts:109:5 › C05 delete from the list: cancel, and a linked account 
+    [chromium] › Shamel\coa-d-tree.spec.ts:36:5 › D01 tree screen against the SRS ──────────────────
+    [chromium] › Shamel\coa-d-tree.spec.ts:70:5 › D02 node behaviour and actions ───────────────────
+    [chromium] › Shamel\coa-d-tree.spec.ts:95:5 › D03 post journal entries on QA accounts ──────────
+    [chromium] › Shamel\coa-d-tree.spec.ts:114:5 › D04 an account with entries: delete, group conversion 
+    [chromium] › Shamel\coa-d-tree.spec.ts:156:5 › D07 balance side on an existing balance, disabled and renamed accounts with history 
+  2 passed (12.3m)

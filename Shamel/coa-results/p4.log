@@ -1,0 +1,42 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\coa-probe4.spec.ts:5:5 › save debug
+[chromium] › Shamel\coa-probe4.spec.ts:5:5 › save debug
+REQ POST method/frappe.core.doctype.session_default_settings.session_default_settings.get_session_default_values 
+
+REQ POST method/frappe.desk.desk_page.getpage name=shamel
+
+REQ GET method/frappe.desk.doctype.notification_log.notification_log.get_notification_logs?limit=20 
+
+REQ GET method/frappe.desk.doctype.event.event.get_events?start=2026-11-30&end=2026-11-30 
+
+REQ GET method/shamel.api.routes.common.notification.get_unread_count?_=1796045350138 
+
+REQ GET method/shamel.api.routes.common.lookups.get_options?doctype=Company&page=1&page_size=20&_=1796045350139 
+
+REQ GET method/shamel.api.routes.common.lookups.get_options?doctype=Currency&page=1&page_size=20&_=1796045350140 
+
+REQ GET method/shamel.api.routes.common.lookups.get_options?doctype=Company&page=1&page_size=20&_=1796045350141 
+
+REQ GET method/shamel.api.routes.account.master_data.account.get_parent_account_options?company=Ahmed%20Ebrahim%20CO.&_=17960453 
+
+REQ GET method/shamel.api.routes.account.master_data.account.get_parent_account_options?company=Ahmed%20Ebrahim%20CO.&search_tex 
+
+RES 200 84473 get_parent_account_options?company=Ahmed Ebrahim CO.&_=1796045350142 {"message":{"status":200,"message":"fetch parent account options successfully","data":[{"name":"1000 - Assets - الأصول - E","account_name":"Assets - الأصول","account_number":"1000","root_type":"Asset","report_type":"Balance Sheet"},{"name":"1100 - Fixed Assets - الأصول الثابتة - E","account_name":"F
+
+RES 200 90322 get_parent_account_options?company=Ahmed Ebrahim CO.&search_text=1200&_=1796045350143 {"message":{"status":200,"message":"fetch parent account options successfully","data":[{"name":"1200 - Current Assets - الأصول المتداولة - E","account_name":"Current Assets - الأصول المتداولة","account_number":"1200","root_type":"Asset","report_type":"Balance Sheet"}]}}
+
+REQ GET method/shamel.api.routes.account.master_data.account.get_parent_account_options?company=Ahmed%20Ebrahim%20CO.&_=17960453 
+
+FIELDS {"اسم الحساب":"QA-COA Group 006455","رقم الحساب":"98006455","الشركة":"Ahmed Ebrahim CO.","نوع الجذر":"الأصول","نوع التقرير":"الميزانية العمومية","الحساب الأب":"1200 - Current Assets - الأصول المتداولة - E","نوع الحساب":"","يجب أن يكون الرصيد":""} true ig-btn ig-btn-primary
+
+--- SAVE
+
+REQ POST method/shamel.api.routes.account.master_data.account.create_account data=%7B%22is_group%22%3A1%2C%22parent_account%22%3A%221200+-+Current+Assets+-+%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84+%D8%A7%D9%84%D9%85%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A9+-+E%22%2C%22account_type%22%3Anull%2C%22balance_must_be%22%3Anull%2C%22account_name%22%3A%22QA-COA+Group+006455%22%2C%22account_n
+
+enabled=true calls=0 http=0 errors= msg= body=
+
+FIELDS {"اسم الحساب":"QA-COA Group 006455","رقم الحساب":"98006455","الشركة":"Ahmed Ebrahim CO.","نوع الجذر":"الأصول","نوع التقرير":"الميزانية العمومية","الحساب الأب":"1200 - Current Assets - الأصول المتداولة - E","نوع الحساب":"","يجب أن يكون الرصيد":""} https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/new
+
+  1 passed (1.0m)

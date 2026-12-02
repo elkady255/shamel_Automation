@@ -1,0 +1,50 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\cust-probe5.spec.ts:6:5 › lead opp
+[chromium] › Shamel\cust-probe5.spec.ts:6:5 › lead opp
+ASSET LeadsView-CsbsJsrW.js
+
+ASSET LeadPhoneConflictDialog-_H8nwWLB.js
+
+ASSET useLeadForm-C6x6fBj4.js
+
+ASSET useLeads-D2OG5TlQ.js
+
+lead LIST https://test.hr.azzrk.com/desk/shamel#/leads
+
+ASSET LeadDetailsView-CxgJ2Gwn.js
+
+ASSET useLeadContactsAddresses-Dp1gsqt_.js
+
+ASSET OpportunityQuickDetailsDialog-RhAPAlYI.js
+
+lead DETAILS https://test.hr.azzrk.com/desk/shamel#/lead_details/qj51uba4oq
+
+lead BUTTONS ["رجوع","إنشاء","تعيين إلى","الوسوم","المرفقات","طباعة","مشاركة","حذف","التفاصيل","كل الأنشطة","جهات الاتصال والعناوين","الملاحظات","المهام","التواصل","الفرص","السجلات المرتبطة","المعلومات الأساسية","بيانات الاتصال","بيانات العنوان","معلومات المنشأ","اعتماد"]
+
+lead TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | تفاصيل العميل المحتمل | جديد | إنشاء | التفاصيل | كل الأنشطة | جهات الاتصال والعناوين | الملاحظات | المهام | التواصل | الفرص | السجلات المرتبطة | المعلومات الأساسية | السلسلة* | الاسم الأول* | اسم العائلة | الاسم الكامل | المسمى الوظيفي | النوع* | مصدر العميل المحتمل* | الحالة | الكيان* | بيانات الاتصال | رقم الهاتف* | 🇸🇦 المملكة العربية السعودية (+966) | البريد الإلكتروني* | بيانات العنوان | معلومات المنشأ | اعتماد
+
+ASSET OpportunityQuickDetailsDialog-RhAPAlYI.js
+
+ASSET OpportunitiesView-Ca5cqW7q.js
+
+ASSET useOpportunityForm-D92iVrL3.js
+
+opp LIST https://test.hr.azzrk.com/desk/shamel#/opportunities
+
+ASSET useLeadContactsAddresses-Dp1gsqt_.js
+
+ASSET useLeadForm-C6x6fBj4.js
+
+ASSET useLeads-D2OG5TlQ.js
+
+ASSET OpportunityDetailsView-CbxgJnXb.js
+
+opp DETAILS https://test.hr.azzrk.com/desk/shamel#/opportunity_details/SHAM-OPP-2026-00010
+
+opp BUTTONS ["رجوع","إنشاء","تعيين إلى","الوسوم","المرفقات","طباعة","مشاركة","حذف","مرحلة جديدة","التفاصيل","كل الأنشطة","بيانات التواصل","الملاحظات","المهام","سجل التواصل","الأصناف","السجلات المرتبطة","المعلومات الأساسية","العملة وقائمة الأسعار","معلومات المنشأ","حفظ"]
+
+opp TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | تفاصيل الفرصة | إنشاء | ن ا | المرحلة | مرحلة جديدة | المرحلة: مرحلة جديدة (50%) | القيمة المتوقعة (بعملة الشركة): 500.00 SAR | تاريخ الإغلاق المتوقع: 10-12-2026 | آخر تواصل: — | التفاصيل | كل الأنشطة | بيانات التواصل | الملاحظات | المهام | سجل التواصل | الأصناف | السجلات المرتبطة | المعلومات الأساسية | الرقم التسلسلي* | اسم الفرصة* | مصدر الفرصة* | الطرف المرتبط* | اسم الطرف | PW Test Customer | قيمة الفرصة* | المصدر | — | المؤسسة | — | مسار المبيعات* | مرحلة مسار المبيعات* | احتمالية الفوز | 50% | تاريخ الإغلاق المتوقع* | وصف الفرصة* | العملة وقائمة الأسعار | معلومات المنشأ | حفظ
+
+  1 passed (1.2m)

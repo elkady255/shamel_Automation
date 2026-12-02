@@ -1,0 +1,5 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\cust-source.spec.ts:145:5 › S5 manual customer: save from the pop-up
+  1 passed (1.6m)

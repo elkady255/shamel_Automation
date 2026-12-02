@@ -1,0 +1,10 @@
+{"id":"DNA-024","text":"Currency defaults to the company currency (SAR) with Exchange Rate 1","ok":true,"detail":"currency=\"SAR\" rate=\"1\"","known":""}
+{"id":"DNA-025","text":"Selecting a different currency fetches its exchange rate","ok":true,"detail":"currency option=\"USD\" rate shown=3.75; Currency Exchange records: [{\"exchange_rate\":3.75,\"date\":\"2025-08-24\"},{\"exchange_rate\":3.75,\"date\":\"2025-08-31\"}]","known":""}
+{"id":"DNA-029","text":"An authorized user can override the fetched exchange rate (Administrator)","ok":true,"detail":"read-only=false","known":""}
+{"id":"DNA-029b","text":"The typed exchange rate is kept","ok":true,"detail":"3.99","known":""}
+{"id":"DNA-026","text":"Leaving Currency empty shows an error on Save","ok":true,"detail":"العميل مطلوب | السلسلة مطلوبة | العملة مطلوبة | قائمة الأسعار مطلوبة | تحذير يرجى إكمال جميع الحقول المطلوبة وإصلاح الأخطاء المميزة قبل الحفظ.","known":""}
+{"id":"FX2-0","text":"currency without a stored rate","ok":null,"detail":"AWG"}
+{"id":"DNA-032a","text":"action \"Use API to Get Exchange Rate\", currency AWG","ok":null,"detail":"rate=\"\" messages=\"رسالة تعذر العثور على سعر الصرف من AWG إلى SAR لتاريخ المفتاح 2026-12-02. يرجى إنشاء سجل صرف العملات يدويا\""}
+{"id":"DNA-032","text":"No stored rate + \"Use API\": the rate is fetched from the API or a clear message appears","ok":true,"detail":"rate=\"\" messages=\"رسالة تعذر العثور على سعر الصرف من AWG إلى SAR لتاريخ المفتاح 2026-12-02. يرجى إنشاء سجل صرف العملات يدويا\"","known":""}
+{"id":"DNA-031a","text":"action \"Prompt User to Add Exchange Rate\", currency AWG","ok":null,"detail":"rate=\"\" messages=\"\""}
+{"id":"DNA-031","text":"No stored rate + \"Prompt user\": the user is asked to add an exchange rate","ok":false,"detail":"rate=\"\" messages=\"\"","known":""}

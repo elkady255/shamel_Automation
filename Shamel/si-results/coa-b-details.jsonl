@@ -1,0 +1,72 @@
+{"id":"B01-1","text":"Clicking an ID opens that account","ok":true,"detail":"https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/30-1130%20-%20Qa%20-%20EGST","known":""}
+{"id":"B01-2","text":"Details show the saved data","ok":true,"detail":"{\"اسم الحساب\":\"QA-COA Cash E1130 #1/أ\",\"رقم الحساب\":\"981130-01\",\"العملة\":\"ريال سعودي (SAR)\",\"الشركة\":\"_EGS Test Co\",\"نوع الجذر\":\"الأصول\",\"نوع التقرير\":\"الميزانية العمومية\",\"الحساب الأب\":\"981130 - QA-COA Group E1130 - EGST\",\"نوع الحساب\":\"نقدية\",\"مجمد\":\"لا\",\"يجب أن يكون الرصيد\":\"مدين\"}","known":""}
+{"id":"B01-3","text":"Company is read-only","ok":true,"detail":"","known":""}
+{"id":"B01-4","text":"Disabled switch is shown and off","ok":true,"detail":"","known":""}
+{"id":"B01-5","text":"Frozen is shown after saving","ok":true,"detail":"","known":""}
+{"id":"B01-6","text":"Frozen can be edited (Yes / No)","ok":false,"detail":"can_freeze=false: company has no \"frozen entries\" role. مجمد لا يغيّر هذا الحقل إلا الدور المسموح له بتعديل قيود الحسابات المجمدة في إعدادات الشركة. يجب أن يكون الرصيد معطل إلغاء حفظ","known":""}
+{"id":"B01-7","text":"A freshly opened account is not marked \"Not saved\"","ok":true,"detail":"مرحباً Administrator ! AN Administrator admin@example.com 73 تفاصيل الحساب مفعل عرض الإجراءات اسم الحساب QA-COA Cash E1130 #1/أ رقم الحساب 981130-01 حساب رئيسي العملة الشركة _EGS Test Co نوع الجذر الأ","known":""}
+{"id":"B01-8","text":"Save is inactive before any change","ok":true,"detail":"","known":""}
+{"id":"B01-9","text":"Hidden: Account Category / Tax Rate / Merge not shown","ok":true,"detail":"","known":""}
+{"id":"B01-10","text":"Editing a field and saving updates the account","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"B01-11","text":"After saving the \"Not saved\" mark disappears","ok":true,"detail":"مرحباً Administrator ! AN Administrator admin@example.com 73 تفاصيل الحساب مفعل عرض الإجراءات اسم الحساب QA-COA Cash E1130 #1/أ رقم الحساب 981130-01 حساب رئيسي العملة الشركة _EGS Test Co نوع الجذر الأ","known":""}
+{"id":"B01-12","text":"The change persists after reload","ok":true,"detail":"","known":""}
+{"id":"B02-1","text":"View lists General Ledger and Chart of Accounts","ok":true,"detail":"عرض | دفتر الأستاذ العام | دليل الحسابات | الإجراءات","known":""}
+{"id":"B02-2","text":"General Ledger opens the General Ledger screen","ok":false,"detail":"https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/981130-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST غير متاح بعد دفتر الأستاذ العام: هذه الشاشة لم تُنشأ بعد.","known":""}
+{"id":"B02-3","text":"Group account: General Ledger is not offered","ok":true,"detail":"عرض | دليل الحسابات | الإجراءات","known":""}
+{"id":"B02-4","text":"Chart of Accounts opens the tree","ok":true,"detail":"https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/tree?focus=981130-01+-+QA-COA+Cash+E1130+%231/%D8%A3+-+EGST&company=_EGS+Test+Co","known":""}
+{"id":"B02-5","text":"The opened account is visible and highlighted in the tree","ok":true,"detail":"[\"981130-01 - QA-COA Cash E1130 #1/أ\"]","known":""}
+{"id":"B03-1","text":"Actions has Update Account Name and Number","ok":true,"detail":"عرض | الإجراءات | تحديث اسم ورقم الحساب","known":""}
+{"id":"B03-2","text":"Hidden: Merge Accounts is not offered","ok":true,"detail":"عرض | الإجراءات | تحديث اسم ورقم الحساب","known":""}
+{"id":"B03-3","text":"Assign, Attachment, Tags, Share, Print, Delete are available","ok":true,"detail":"[\"تعيين إلى\",\"الوسوم\",\"المرفقات\",\"طباعة\",\"مشاركة\",\"السجلات\",\"حذف\"]","known":""}
+{"id":"B04-1","text":"Pop-up is pre-filled and has an Update button","ok":true,"detail":"QA-COA Rename Two E1130 / 961130","known":""}
+{"id":"B04-2","text":"Empty name shows an error","ok":true,"detail":"هذا الحقل مطلوب","known":""}
+{"id":"B04-3","text":"1 character name shows a minimum length error","ok":true,"detail":"يجب ألا يقل عن 2 حرف","known":""}
+{"id":"B04-4","text":"Name stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"B04-5","text":"Letters are not accepted in the number","ok":true,"detail":"12","known":""}
+{"id":"B04-6","text":"1 character number shows a minimum length error","ok":true,"detail":"يجب ألا يقل عن 2 حرف","known":""}
+{"id":"B04-7","text":"Number stops at 100 characters","ok":true,"detail":"100","known":""}
+{"id":"B04-8","text":"A number used by another account is rejected with a message","ok":true,"detail":"enabled=true calls=1 http=417 errors= msg=خطأ رقم الحساب 981130-01 بالفعل مستخدم في الحساب 981130-01 - QA-COA Cash E1130 #1/أ - EGST تعذّر تحديث اسم ورقم الحساب تحديث اسم ورقم الحساب تحديث اسم ورقم الحساب اسم الحساب* رقم الحساب إلغاء تحديث || body={\"exception\":\"frappe.exceptions.ValidationError: رقم الحساب 981130-01 بالفعل مستخدم في الحساب 981130-01 - QA-COA Cash E1130 #1/أ - EGST\",\"exc_type\":\"Val","known":""}
+{"id":"B04-9","text":"Cancel keeps the account unchanged","ok":true,"detail":"","known":""}
+{"id":"B04-10","text":"Changing only the name (same number) works","ok":true,"detail":"enabled=true calls=2 http=200 errors= msg=تم تحديث اسم ورقم الحساب بنجاح | تمت إعادة تسمية المستند من 961130 - QA-COA Rename Two E1130 - EGST إلى 961130 - QA-COA Renamed2 E1130 #2 - EGST تم تحديث اسم ورقم الحساب بنجاح | تفاصيل الحساب مفعل عرض body= [{\"name\":\"961130 - QA-COA Renamed2 E1130 #2 - EGST\",\"account_number\":\"961130\"}]","known":""}
+{"id":"B04-11","text":"Details show the new ID and name","ok":true,"detail":"https://test.hr.azzrk.com/desk/shamel#/accounting/accounts/961130%20-%20QA-COA%20Renamed2%20E1130%20%232%20-%20EGST","known":""}
+{"id":"B04-12","text":"The number can be removed (optional)","ok":true,"detail":"enabled=true calls=2 http=200 errors= msg=تم تحديث اسم ورقم الحساب بنجاح | تمت إعادة تسمية المستند من 961130 - QA-COA Renamed2 E1130 #2 - EGST إلى QA-COA Renamed2 E1130 #2 - EGST تم تحديث اسم ورقم الحساب بنجاح | تفاصيل الحساب مفعل عرض الإجراء body= [{\"name\":\"QA-COA Renamed2 E1130 #2 - EGST\",\"account_number\":\"\"}]","known":""}
+{"id":"B04-13","text":"parent options for QA-COA","ok":null,"detail":"[\"981130 - QA-COA Group E1130 - EGST\"]"}
+{"id":"B05-1","text":"Ledger with an Account Type cannot become a group (message shown)","ok":false,"detail":"لا يمكن التحويل لا يمكن التحويل إلى حساب رئيسي لأن نوع الحساب محدد. امسح نوع الحساب أولاً.","known":""}
+{"id":"B05-1b","text":"message","ok":null,"detail":"لا يمكن التحويل لا يمكن التحويل إلى حساب رئيسي لأن نوع الحساب محدد. امسح نوع الحساب أولاً."}
+{"id":"B05-2","text":"Ledger without type and entries can become a group","ok":true,"detail":"","known":""}
+{"id":"B05-3","text":"Currency is hidden once it is a group","ok":true,"detail":"","known":""}
+{"id":"B05-4","text":"Conversion to group is saved","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"B05-5","text":"A group with a child cannot become a ledger (message shown)","ok":false,"detail":"لا يمكن التحويل لا يمكن تحويله إلى حساب فرعي لأن تحته حسابات فرعية.","known":""}
+{"id":"B05-5b","text":"message","ok":null,"detail":"لا يمكن التحويل لا يمكن تحويله إلى حساب فرعي لأن تحته حسابات فرعية."}
+{"id":"B05-6","text":"A group with several children cannot become a ledger","ok":false,"detail":"لا يمكن التحويل لا يمكن تحويله إلى حساب فرعي لأن تحته حسابات فرعية.","known":""}
+{"id":"B05-7","text":"A group without children can become a ledger; Currency is shown","ok":true,"detail":"","known":""}
+{"id":"B05-8","text":"Conversion to ledger is saved","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"B05-9","text":"It can be converted back to group and persists","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"B05-10","text":"account type chosen on a group account","ok":null,"detail":"stored type=Cash is_group=1 enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body="}
+{"id":"B06-1","text":"Choosing a parent under another root refreshes Root Type","ok":true,"detail":"{\"اسم الحساب\":\"QA-COA Mover E1130\",\"رقم الحساب\":\"—\",\"العملة\":\"ريال سعودي (SAR)\",\"الشركة\":\"_EGS Test Co\",\"نوع الجذر\":\"الالتزامات\",\"نوع التقرير\":\"الميزانية العمومية\",\"الحساب الأب\":\"Current Liabilities - EGST\",\"نوع الحساب\":\"\",\"مجمد\":\"لا\",\"يجب أن يكون الرصيد\":\"\"}","known":""}
+{"id":"B06-2","text":"The account moves under the new parent with its root and report type","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body= Current Liabilities - EGST Liability","known":""}
+{"id":"B06-3","text":"The account itself is not offered as its own parent","ok":true,"detail":"[]","known":""}
+{"id":"B06-4","text":"A child is not offered as parent","ok":true,"detail":"[]","known":""}
+{"id":"B07-1","text":"Disabled can be ticked and saved","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"B07-2","text":"Status becomes Disabled on the details screen","ok":true,"detail":"","known":""}
+{"id":"B07-3","text":"Status is Disabled in the list","ok":true,"detail":"\tQA-COA Disable E1130 - EGST\tمعطل\tQA-COA Disable E1130\t","known":""}
+{"id":"B07-4","text":"An enabled QA account is offered in a new Journal Entry","ok":false,"detail":"[]","known":""}
+{"id":"B07-5","text":"A disabled account is not offered in a new Journal Entry","ok":true,"detail":"[]","known":""}
+{"id":"B07-6","text":"Unticking Disabled enables the account again","ok":true,"detail":"enabled=true calls=1 http=200 errors= msg=تم تحديث الحساب بنجاح body=","known":""}
+{"id":"B08-1","text":"تعيين إلى","ok":null,"detail":"popup= url=30-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST  :: "}
+{"id":"B08-2","text":"الوسوم","ok":null,"detail":"popup= url=30-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST  :: "}
+{"id":"B08-3","text":"المرفقات","ok":null,"detail":"popup= url=30-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST  :: "}
+{"id":"B08-4","text":"مشاركة","ok":null,"detail":"popup= url=30-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST  :: صلاحيات صلاحيات "}
+{"id":"B08-5","text":"السجلات","ok":null,"detail":"popup= url=30-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST  :: السجلات سجلات المستند عرض الكل معرّف سجل المراجعة التاريخ والوقت تم التنفيذ بواسطة الإجراءات الحالة السابقة الحالة الجديدة AUD-2026-21646 30-11-2026 15:45:51 مدير النظام admin@example.com تعديل مستند — — AUD-2026-21645 30-11-2026 15:45:25 مدير النظام admin@example.com تعديل مستند — — AUD-2026-21632 30-11-2026 15:36:30 مدير النظام admin@example.com إنشاء مستند — —"}
+{"id":"B08-6","text":"طباعة","ok":null,"detail":"popup= url=30-01%20-%20QA-COA%20Cash%20E1130%20%231%2F%D8%A3%20-%20EGST  :: طباعة طباعة رأس الصفحة * قالب الطباعة * حجم الصفحة * اللغة * معلومات الترويسة الكل نوع الطباعة النموذج 1 الطباعة الخلفية (مطلوب لأكثر من 25 مستند) طباعة"}
+{"id":"B09-1","text":"Delete asks for confirmation","ok":true,"detail":"حذف هل أنت متأكد؟ لا يمكن التراجع عن هذا الإجراء. إلغاء حذف","known":""}
+{"id":"B09-2","text":"Cancelling the confirmation keeps the account","ok":true,"detail":"","known":""}
+{"id":"B09-3","text":"A group with children is not deleted","ok":true,"detail":"enabled=true calls=1 http=417 errors= msg=حذف هل أنت متأكد؟ لا يمكن التراجع عن هذا الإجراء. إلغاء حذف | لا يمكن الحذف هذا السجل مرتبط بالمستندات التالية. يجب حذفها أولاً. الحساب (2): QA-COA Child E1130 - EGST، QA-COA Sub Group E1130 - EGST لا body={\"linked_documents\":{\"name\":\"QA-COA Convert E1130 - EGST\",\"linked\":[{\"doctype\":\"Account\",\"count\":2,\"documents\":[\"QA-COA Child E1130 - EGST\",\"QA-COA Sub ","known":""}
+{"id":"B09-4","text":"A message explains why","ok":true,"detail":"حذف هل أنت متأكد؟ لا يمكن التراجع عن هذا الإجراء. إلغاء حذف | لا يمكن الحذف هذا السجل مرتبط بالمستندات التالية. يجب حذفها أولاً. الحساب (2): QA-COA Child E1130 - EGST، QA-COA Sub Group E1130 - EGST لا يمكن الحذف هذا السجل مرتبط بالمستندات التالية. يجب حذفها أولاً. الحساب (2): QA-COA Child E1130 - EGST، QA-COA Sub Group E1130 - EGST","known":""}
+{"id":"B09-5","text":"Linked records are shown as links","ok":true,"detail":"links=[\"QA-COA Child E1130 - EGST -> #/accounting/accounts/QA-COA%20Child%20E1130%20-%20EGST\",\"QA-COA Sub Group E1130 - EGST -> #/accounting/accounts/QA-COA%20Sub%20Group%20E1130%20-%20EGST\"] msg=حذف هل أنت متأكد؟ لا يمكن التراجع عن هذا الإجراء. إلغاء حذف | لا يمكن الحذف هذا السجل مرتبط بالمستندات التالية. يجب حذفها أولاً. الحساب (2): QA-COA Child E1130 - EGST، QA-COA Sub Group E1130 - EGST لا يمك","known":""}
+{"id":"B10-1","text":"Root account opens read-only with a notice","ok":true,"detail":"مرحباً Administrator ! AN Administrator admin@example.com 73 تفاصيل الحساب مفعل عرض الإجراءات هذا حساب جذري ولا يمكن تعديله. اسم الحساب Assets - الأصول رقم الحساب 1000 حساب رئيسي الشركة Ahmed Ebrahim ","known":""}
+{"id":"B10-2","text":"Root account switches are disabled","ok":true,"detail":"","known":""}
+{"id":"B10-3","text":"Delete is not displayed for a root account","ok":false,"detail":"delete icon shown in the toolbar (not pressed)","known":""}
+{"id":"B10-4","text":"Editing actions are not offered for a root account","ok":false,"detail":"عرض | الإجراءات | تحديث اسم ورقم الحساب","known":""}
+{"id":"B10-5","text":"root rename pop-up (closed without Update)","ok":null,"detail":"تحديث اسم ورقم الحساب تحديث اسم ورقم الحساب اسم الحساب* رقم الحساب إلغاء تحديث"}
+{"id":"B10-6","text":"The root account is unchanged","ok":true,"detail":"","known":""}

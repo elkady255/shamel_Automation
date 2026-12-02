@@ -1,0 +1,24 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\cust-probe8.spec.ts:6:5 › full
+[chromium] › Shamel\cust-probe8.spec.ts:6:5 › full
+ASSET CustomerDetailsView-Xbemvzk1.js
+
+ASSET useColumnSettings-DfXsWXFD.js
+
+ASSET TableColumnSettings-CQ9JBnF4.js
+
+ASSET useCustomerOptions-DaHPNf9o.js
+
+TEXT مرحباً Administrator ! | AN | Administrator | admin@example.com | 73 | إضافة عميل | المعلومات الأساسية | السلسلة* | اسم العميل* | مجموعة العملاء* | مصدر العميل* | الكيان* | تاريخ الإغلاق* | المنطقة الجغرافية | الجنس* | مدير الحساب | شريحة السوق | القطاع | الموقع الإلكتروني | تفاصيل إضافية | معلومات المنشأ | الشركة* | أرقام الموردين | سجل أرقام الموردين | إضافة رقم | لا توجد أرقام موردين حتى الآن | أضف الرقم الذي يستخدمه هذا العميل لكل شركة من شركاتك. | حفظ
+
+LABELS ["السلسلة*","اسم العميل*","مجموعة العملاء*","مصدر العميل*","الكيان*","تاريخ الإغلاق*","المنطقة الجغرافية","الجنس*","مدير الحساب","شريحة السوق","القطاع","الموقع الإلكتروني","تفاصيل إضافية","الشركة*"]
+
+BUTTONS ["رجوع","المعلومات الأساسية","معلومات المنشأ","أرقام الموردين","إضافة رقم","حفظ"]
+
+INPUTS ["INPUT|search|-1||ابحث عن الصفحات والأنواع...","INPUT|text|-1|CU-.YYYY.-|اختيار","INPUT|text|100||أدخل اسم العميل","INPUT|text|-1|Individual|ابحث واختر","INPUT|text|-1||ابحث واختر","INPUT|text|-1||اختيار","INPUT|text|-1||اختر التاريخ","INPUT|text|-1|KSA|ابحث واختر","INPUT|text|-1||اختيار","INPUT|text|-1||ابحث واختر","INPUT|text|-1||ابحث واختر","INPUT|text|-1||ابحث واختر","INPUT|text|100||https://www.example.com","TEXTAREA|textarea|100||أدخل تفاصيل إضافية","INPUT|text|-1||ابحث واختر"]
+
+TABLE []
+
+  1 passed (27.3s)

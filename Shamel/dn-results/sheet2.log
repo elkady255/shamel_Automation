@@ -1,0 +1,105 @@
+
+Running 4 tests using 1 worker
+
+[1/4] [chromium] › Shamel\dn-sheet.spec.ts:94:5 › H4 item list and Edit Row
+  1) [chromium] › Shamel\dn-sheet.spec.ts:94:5 › H4 item list and Edit Row ─────────────────────────
+
+    Error: SH-16b Item Group is filled from the item (row 18) Item Image No image Item * Item Group - Item Name QA-DN Bran
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:118:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H4-item-list-and-Edit-Row-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H4-item-list-and-Edit-Row-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H4-item-list-and-Edit-Row-chromium\error-context.md
+
+
+[2/4] [chromium] › Shamel\dn-sheet.spec.ts:126:5 › H5 totals, shipping rules, taxes table
+  2) [chromium] › Shamel\dn-sheet.spec.ts:126:5 › H5 totals, shipping rules, taxes table ───────────
+
+    Error: SH-21 Item totals (Total Qty, Total) are fetched automatically (row 23) ["PW Packing Customer","Ahmed Ebrahim CO.","MAT-DN-.YYYY.-","on","10:44","PW-PS-ITEM-A","Stores - E","4","4","4","8"]
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:131:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H5-totals-shipping-rules-taxes-table-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H5-totals-shipping-rules-taxes-table-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H5-totals-shipping-rules-taxes-table-chromium\error-context.md
+
+
+[3/4] [chromium] › Shamel\dn-sheet.spec.ts:164:5 › H6 add a Delivery Note from the screen and the list search
+  3) [chromium] › Shamel\dn-sheet.spec.ts:164:5 › H6 add a Delivery Note from the screen and the list search 
+
+    Error: SH-28a A complete note (customer, company, series, item, warehouse, qty) saves without choosing a price list (row 30) url=https://test.hr.azzrk.com/desk/shamel#/inventory/delivery-note/new dialog="Warning Please complete all required fields and fix the highlighted errors before saving." (price list was left empty: root cause BUG-80)
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-sheet.spec.ts:174:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H6-add-a-Delivery-a6b46--screen-and-the-list-search-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out2\dn-sheet-H6-add-a-Delivery-a6b46--screen-and-the-list-search-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out2\dn-sheet-H6-add-a-Delivery-a6b46--screen-and-the-list-search-chromium\error-context.md
+
+
+[4/4] [chromium] › Shamel\dn-sheet.spec.ts:185:5 › H7 posting date in the future
+  3 failed
+    [chromium] › Shamel\dn-sheet.spec.ts:94:5 › H4 item list and Edit Row ──────────────────────────
+    [chromium] › Shamel\dn-sheet.spec.ts:126:5 › H5 totals, shipping rules, taxes table ────────────
+    [chromium] › Shamel\dn-sheet.spec.ts:164:5 › H6 add a Delivery Note from the screen and the list search 
+  1 passed (3.2m)

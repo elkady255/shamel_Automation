@@ -1,0 +1,37 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › Shamel\dn-so.spec.ts:44:5 › SO2 Get Items (TC-DNA-306..310)
+  1) [chromium] › Shamel\dn-so.spec.ts:44:5 › SO2 Get Items (TC-DNA-306..310) ──────────────────────
+
+    Error: DNA-306b The customer of the order fills the Customer field customer field="" order customer="CU-2026-00001"
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\dn-so.spec.ts:56:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\dn-results\out9\dn-so-SO2-Get-Items-TC-DNA-306-310--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\dn-results\out9\dn-so-SO2-Get-Items-TC-DNA-306-310--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\dn-results\out9\dn-so-SO2-Get-Items-TC-DNA-306-310--chromium\error-context.md
+
+
+  1 failed
+    [chromium] › Shamel\dn-so.spec.ts:44:5 › SO2 Get Items (TC-DNA-306..310) ───────────────────────

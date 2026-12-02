@@ -179,3 +179,42 @@
 **Conditions**
 
 **can access the permitted actions for the selected node.**
+
+<!-- TEST CASES -->
+
+# Test cases - Chart of Accounts tree (executed 2026-11-30 on test.hr.azzrk.com)
+
+> 30 cases: 15 passed, 15 failed. Specs: `Shamel/coa-d-tree.spec.ts` (D), `Shamel/coa-b-details.spec.ts` (B02, B10).
+
+| ID | Test case (expected behaviour) | Result | Bug |
+|---|---|---|---|
+| COA-TC-D01-1 | Chart of Accounts opens from the sidebar | Passed |  |
+| COA-TC-D01-3 | Company list offers the companies of the user | Passed |  |
+| COA-TC-D01-4 | Company list offers the "All" option | FAILED | COA-05 |
+| COA-TC-D01-6 | The company is shown as the top node with its tree beneath it | FAILED | COA-04 |
+| COA-TC-D01-7 | Expand All button | FAILED | COA-06 |
+| COA-TC-D01-8 | Collapse All button | FAILED | COA-06 |
+| COA-TC-D01-9 | Group accounts carry an expand / collapse icon | Passed |  |
+| COA-TC-D01-10 | The five predefined root groups exist (Assets, Liabilities, Equity, Income, Expenses) | Passed |  |
+| COA-TC-D01-11 | Each node shows the account balance | FAILED | COA-01 |
+| COA-TC-D01-12 | Each balance shows Dr / Cr | FAILED | COA-01 |
+| COA-TC-D01-13 | Changing the company shows that company tree | Passed |  |
+| COA-TC-D02-1 | Expand icon shows the children | Passed |  |
+| COA-TC-D02-2 | Clicking again collapses them | Passed |  |
+| COA-TC-D02-3 | Clicking a group node expands it and shows its actions (stays on the tree) | FAILED | COA-03 |
+| COA-TC-D02-4 | Group node actions: Open, Delete, Add Child, View Ledger | FAILED | COA-02 |
+| COA-TC-D02-5 | Ledger node actions: Open, Delete, View Ledger | FAILED | COA-02 |
+| COA-TC-D02-6 | Ledger node has no expand icon / Add Child | Passed |  |
+| COA-TC-D02-7 | A ledger can be opened from the tree (account form) | Passed |  |
+| COA-TC-D02-9 | New accounts appear under their parent with number and name | Passed |  |
+| COA-TC-D03-4 | Ledger node shows the new balance (500.00 Dr) | FAILED | COA-01 |
+| COA-TC-D03-5 | Credit account shows the balance as Cr | FAILED | COA-01 |
+| COA-TC-D03-6 | Group balance equals the total of its ledgers | FAILED | COA-01 |
+| COA-TC-D03-7 | Foreign currency account shows both currencies with codes | FAILED | COA-01 |
+| COA-TC-D07-5 | The tree marks the disabled account | Passed |  |
+| COA-TC-B02-4 | Chart of Accounts opens the tree | Passed |  |
+| COA-TC-B02-5 | The opened account is visible and highlighted in the tree | Passed |  |
+| COA-TC-B10-1 | Root account opens read-only with a notice | Passed |  |
+| COA-TC-B10-2 | Root account switches are disabled | Passed |  |
+| COA-TC-B10-3 | Delete is not displayed for a root account | FAILED | COA-07 |
+| COA-TC-B10-4 | Editing actions are not offered for a root account | FAILED | COA-07 |

@@ -1,0 +1,73 @@
+{"id":"T1-0","text":"default widths","ok":null,"detail":"[\"260\",\"280\",\"200\",\"420\",\"460\"]"}
+{"id":"DNA-105","text":"Column width default is 3 (SRS)","ok":false,"detail":"[\"260\",\"280\",\"200\",\"420\",\"460\"]","known":""}
+{"id":"DNA-106","text":"Column width accepts numbers only","ok":true,"detail":"1","known":""}
+{"id":"DNA-109","text":"Column width stops at 3 characters","ok":false,"detail":"123456","known":""}
+{"id":"DNA-107","text":"Empty column width is rejected with a message","ok":false,"detail":"","known":""}
+{"id":"DNA-072","text":"Selecting an item fills the row","ok":true,"detail":"PW-PS-ITEM-A","known":""}
+{"id":"DNA-083","text":"Qty accepts a valid number","ok":true,"detail":"5","known":""}
+{"id":"DNA-089","text":"Qty accepts decimals","ok":true,"detail":"2.5","known":""}
+{"id":"DNA-088","text":"Qty 0 typed","ok":null,"detail":"value=0"}
+{"id":"DNA-088","text":"Qty 0 is rejected with a message about the quantity on Save","ok":false,"detail":"تحذير يرجى إكمال جميع الحقول المطلوبة وإصلاح الأخطاء المميزة قبل الحفظ. ","known":""}
+{"id":"DNA-084","text":"Empty Qty shows a mandatory error on Save","ok":true,"detail":"صف 1: الكمية مطلوبة صف 1: الكمية مطلوبة صف 1:","known":""}
+{"id":"DNA-090","text":"Qty 999999 typed, page text near the items table (a warning would be expected)","ok":null,"detail":"أصناف إذن التسليم إضافة صف صنف * المستودع * الكمية * الكمية (بوحدة قياس المخزون) الكمية المنتقاة (بوحدة قياس المخزون) صف 1: الكمية المُدخلة أكبر من الكمية المتاحة في المستودع المحدَّد. يرجى \"تحديث موق"}
+{"id":"DNA-075","text":"The same item can be added in two rows (or is rejected with a message)","ok":true,"detail":"rows=2","known":""}
+{"id":"DNA-100","text":"The row delete icon removes the row","ok":true,"detail":"rows=1","known":""}
+{"id":"DNA-093","text":"Qty (In Stock UOM) is read-only","ok":true,"detail":"disabled=false","known":""}
+{"id":"DNA-095","text":"Picked Qty is disabled before picking (letters cannot be typed)","ok":true,"detail":"disabled=true","known":""}
+{"id":"DNA-081","text":"Leaving Warehouse empty is impossible (it is filled from the item)","ok":true,"detail":"Stores - E","known":""}
+{"id":"T3-0","text":"item total with Standard Selling 100 x 2","ok":null,"detail":""}
+{"id":"DNA-218","text":"Sales Taxes table shows the default columns","ok":true,"detail":"","known":""}
+{"id":"DNA-213","text":"Tax Category options","ok":null,"detail":"_ZATCA Engine Exempt | _ZATCA Engine Standard | _ZATCA Engine Unlinked | ZATCA Sandbox VAT 15% | ضريبة القيمة المضافة | فئة ضريبة جديدة"}
+{"id":"DNA-214","text":"Shipping Rule is a searchable list with the enabled rules","ok":true,"detail":"s | test data | قاعدة شحن للتيست","known":""}
+{"id":"DNA-216","text":"A disabled Shipping Rule is not offered","ok":false,"detail":"offered=[\"s\",\"test data\",\"قاعدة شحن للتيست\",\"قاعدى شحن جديدة\"] disabled=[\"قاعدة شحن للتيست\",\"قاعدى شحن جديدة\"]","known":""}
+{"id":"DNA-217","text":"Incoterm and Named Place are hidden (SRS)","ok":false,"detail":"Incoterm label is shown on the screen","known":""}
+{"id":"DNA-219","text":"Add Row adds a tax row","ok":true,"detail":"","known":""}
+{"id":"DNA-220","text":"Type lists Actual, On Net Total, On Previous Row Amount, On Previous Row Total, On Item Quantity","ok":true,"detail":"مبلغ ثابت | على صافي الإجمالي | على مبلغ الصف السابق | على إجمالي الصف السابق | على كمية الصنف","known":""}
+{"id":"DNA-222","text":"Account Head is a searchable list","ok":true,"detail":"يوليوس رمزي | s | Assets - الأصول | Fixed Assets - الأصول الثابتة","known":""}
+{"id":"DNA-222b","text":"Account Head offers tax accounts only","ok":false,"detail":"offered يوليوس رمزي | s | Assets - الأصول / tax accounts exist: 1","known":""}
+{"id":"DNA-223","text":"Empty Account Head is reported on Save","ok":true,"detail":"صف 1: الحساب المحاسبي مطلوب | صف 1: الحساب المحاسبي مطلوب | صف 1:","known":""}
+{"id":"DNA-225","text":"Tax Rate rejects letters","ok":true,"detail":"5","known":""}
+{"id":"DNA-227","text":"Tax Rate stops at 100 characters","ok":false,"detail":"120","known":""}
+{"id":"DNA-229","text":"On Net Total 15% of 200 = 30 in the Amount column","ok":false,"detail":"[\"على صافي الإجمالي\",\"QA-PE WHT\",\"15\",\"\",\"\",\"\"]","known":""}
+{"id":"DNA-273","text":"Total Taxes and Charges shows 30","ok":false,"detail":"","known":""}
+{"id":"DNA-274","text":"Grand Total = Net Total + Taxes = 230","ok":false,"detail":"grand=","known":""}
+{"id":"DNA-236","text":"The taxes table has Edit and Delete row icons","ok":true,"detail":"","known":""}
+{"id":"DNA-230","text":"Actual / previous-row types","ok":null,"detail":"covered by the type list; calculation checked only for On Net Total"}
+{"id":"DNA-238","text":"The tax row Edit pop-up opens","ok":true,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الوصف 0/500 إعدادات الضريبة التوزيع المحاسبي الم","known":""}
+{"id":"DNA-242","text":"Type and Account Head are marked mandatory in the pop-up","ok":true,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الوصف 0/500 إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-248","text":"Description stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNA-246","text":"Description of 3 characters is accepted","ok":true,"detail":"","known":""}
+{"id":"DNA-245","text":"Description of 1 character shows a minimum length message","ok":true,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الحساب المحاسبي مطلوب الوصف يجب أن يتكون الوصف من 3 أحرف على الأقل 1/500 إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة ت","known":""}
+{"id":"DNA-251","text":"مضمنة exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-252","text":"مدفوع exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-253","text":"قالب ضريبة الصنف exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-254","text":"ضريبة الاستقطاع exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-258","text":"إعادة حساب exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-255","text":"Cost Center and Project lists exist","ok":true,"detail":"","known":""}
+{"id":"DNA-257","text":"Account Currency and company currency values section exist","ok":true,"detail":"","known":""}
+{"id":"DNA-239","text":"Reference Row hidden for a single tax","ok":true,"detail":"","known":""}
+{"id":"DNA-237","text":"Delete removes the tax row","ok":true,"detail":"rows=1","known":""}
+{"id":"DNA-260","text":"The taxes table has its own Settings button","ok":false,"detail":"buttons=1","known":""}
+{"id":"T4-0","text":"popup text after expanding","ok":null,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الوصف 0/500 إعدادات الضريبة مضمّن في المبلغ المدفوع الضريبة مضمّنة في المعدل الأساسي لا تعِد حساب الضريبة التوزيع المحاسبي تفاصيل الضريبة معدل الضريبة عملة الحساب - صافي المبلغ (بالعملة) المبلغ (بالعملة) الإجمالي (بالعملة) قيمة الضريبة بعد الخصم القيم بالعملة الأساسية للشركة صافي المبلغ (بعملة الشركة) المبلغ (بعملة الشركة) الإجمالي (بعملة الشركة) قيمة الضريبة بعد الخصم (بعملة الشركة) إلغاء تعديل"}
+{"id":"DNA-238","text":"The tax row Edit pop-up opens","ok":true,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الوصف 0/500 إعدادات الضريبة التوزيع المحاسبي الم","known":""}
+{"id":"DNA-242","text":"Type and Account Head are marked mandatory in the pop-up","ok":true,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الوصف 0/500 إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-248","text":"Description stops at 500 characters","ok":true,"detail":"500","known":""}
+{"id":"DNA-246","text":"Description of 3 characters is accepted","ok":true,"detail":"","known":""}
+{"id":"DNA-245","text":"Description of 1 character shows a minimum length message","ok":true,"detail":"تعديل ضريبة تعديل ضريبة معلومات الضريبة نوع الضريبة * الحساب المحاسبي * الحساب المحاسبي مطلوب الوصف يجب أن يتكون الوصف من 3 أحرف على الأقل 1/500 إعدادات الضريبة مضمّن في المبلغ المدفوع الضريبة مضمّنة ","known":""}
+{"id":"DNA-251","text":"مضمنة exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-252","text":"مدفوع exists in the pop-up","ok":true,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-253","text":"قالب ضريبة الصنف exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-254","text":"ضريبة الاستقطاع exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-258","text":"إعادة حساب exists in the pop-up","ok":false,"detail":"إعدادات الضريبة التوزيع المحاسبي المشروع مركز التكلفة تفاصيل الضريبة القيم بالعملة الأساسية للشركة إلغاء تعديل","known":""}
+{"id":"DNA-255","text":"Cost Center and Project lists exist","ok":false,"detail":"","known":""}
+{"id":"DNA-257","text":"Account Currency and company currency values section exist","ok":true,"detail":"","known":""}
+{"id":"DNA-239","text":"Reference Row hidden for a single tax","ok":true,"detail":"","known":""}
+{"id":"DNA-237","text":"Delete removes the tax row","ok":true,"detail":"rows=1","known":""}
+{"id":"DNA-260","text":"The taxes table has its own Settings button","ok":false,"detail":"buttons=1","known":""}
+{"id":"DNA-278","text":"Apply Additional Discount On options","ok":null,"detail":"الإجمالي الكلي | صافي الإجمالي"}
+{"id":"DNA-278","text":"Apply Additional Discount On lists Grand Total and Net Total","ok":true,"detail":"الإجمالي الكلي | صافي الإجمالي","known":""}
+{"id":"DNA-281","text":"Additional Discount % rejects letters","ok":true,"detail":"5","known":""}
+{"id":"DNA-283","text":"Additional Discount % stops at 100 characters","ok":false,"detail":"120","known":""}
+{"id":"DNA-282","text":"Additional Discount % above 100 is rejected","ok":true,"detail":"typed=150 message= خطأ\nخطأ في التحقق في الحقول التالية:\nadditional_discount_percentage: يجب أن تكون القيمة أقل من أو تساوي 100.0\nFailed to save delivery note","known":""}
+{"id":"DNA-279","text":"10% additional discount on a 200 total gives 20","ok":false,"detail":"amount=","known":""}
+{"id":"DNA-288","text":"Additional Discount Amount (company currency) is read-only","ok":true,"detail":"","known":""}

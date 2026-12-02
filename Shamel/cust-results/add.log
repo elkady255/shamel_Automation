@@ -1,0 +1,176 @@
+
+Running 7 tests using 1 worker
+
+[1/7] [chromium] › Shamel\cust-add.spec.ts:62:5 › F2 empty save and name boundaries (nothing saved)
+[2/7] [chromium] › Shamel\cust-add.spec.ts:82:5 › F3 website and additional details (nothing saved)
+  1) [chromium] › Shamel\cust-add.spec.ts:82:5 › F3 website and additional details (nothing saved) ─
+
+    Error: F3-5 Website made of dots only shows an error typed=... error=
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\cust-add.spec.ts:89:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F3-website-and-additional-details-nothing-saved--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F3-website-and-additional-details-nothing-saved--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\cust-results\out2\cust-add-F3-website-and-additional-details-nothing-saved--chromium\error-context.md
+
+
+[3/7] [chromium] › Shamel\cust-add.spec.ts:120:5 › F5 supplier numbers table (nothing saved)
+  2) [chromium] › Shamel\cust-add.spec.ts:120:5 › F5 supplier numbers table (nothing saved) ────────
+
+    Error: F5-9 Settings pop-up: column width, add/remove columns, Update and Reset to default تعديل الأعمدة تعديل الأعمدة اسم الحقل عرض العمود الشركة رقم المورد إضافة/إزالة حقول إلغاء إعادة تعيين إلى الافتراضي حفظ
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\cust-add.spec.ts:150:7
+
+    Error: F5-10 Column width accepts numbers only, at most 3 characters (default 3) default=3 typed=abc12345 shown=12345
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\cust-add.spec.ts:152:153
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F5-supplier-numbers-table-nothing-saved--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F5-supplier-numbers-table-nothing-saved--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\cust-results\out2\cust-add-F5-supplier-numbers-table-nothing-saved--chromium\error-context.md
+
+
+[4/7] [chromium] › Shamel\cust-add.spec.ts:156:5 › F6 save a customer with every field
+  3) [chromium] › Shamel\cust-add.spec.ts:156:5 › F6 save a customer with every field ──────────────
+
+    Error: F6-1 Saving all fields succeeds and opens the customer calls=1 http=200 errors=[]   https://test.hr.azzrk.com/desk/shamel#/customers/new
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\cust-add.spec.ts:174:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F6-save-a-customer-with-every-field-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F6-save-a-customer-with-every-field-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\cust-results\out2\cust-add-F6-save-a-customer-with-every-field-chromium\error-context.md
+
+
+[5/7] [chromium] › Shamel\cust-add.spec.ts:255:7 › F8 customer form opened from a Lead (not saved)
+  4) [chromium] › Shamel\cust-add.spec.ts:255:7 › F8 customer form opened from a Lead (not saved) ──
+
+    Error: F8-3 Lead: Organization fetched and read-only {"shown":true,"locked":false,"value":""}
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\cust-add.spec.ts:263:11
+
+    Error: F8-4 Lead: Closing Date is read-only and fetched from the lead {"shown":true,"locked":false,"value":""}
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+       at helpers\si-ui.ts:147
+
+      145 |       fs.appendFileSync(file, JSON.stringify({ id, text, ok, detail: String(detail).slice(0, 400), known }) + '\n');
+      146 |       if (known && !ok) test.info().annotations.push({ type: 'known-bug', description: `${id} ${known}` });
+    > 147 |       else expect.soft(ok, `${id} ${text} ${detail}`).toBeTruthy();
+          |                                                       ^
+      148 |     },
+      149 |     note(id: string, text: string, detail = '') { fs.appendFileSync(file, JSON.stringify({ id, text, ok: null, detail: String(detail).slice(0, 6000) }) + '\n'); },
+      150 |   };
+        at Object.check (c:\Playwright_Automation\Shamel\helpers\si-ui.ts:147:55)
+        at c:\Playwright_Automation\Shamel\cust-add.spec.ts:264:11
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F8-customer-form-opened-from-a-Lead-not-saved--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    Shamel\cust-results\out2\cust-add-F8-customer-form-opened-from-a-Lead-not-saved--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: Shamel\cust-results\out2\cust-add-F8-customer-form-opened-from-a-Lead-not-saved--chromium\error-context.md
+
+
+[6/7] [chromium] › Shamel\cust-add.spec.ts:255:7 › F9 customer form opened from a Opportunity (not saved)
+[7/7] [chromium] › Shamel\cust-add.spec.ts:270:5 › F10 Last Purchase on a customer with submitted invoices (read only)
+  4 failed
+    [chromium] › Shamel\cust-add.spec.ts:82:5 › F3 website and additional details (nothing saved) ──
+    [chromium] › Shamel\cust-add.spec.ts:120:5 › F5 supplier numbers table (nothing saved) ─────────
+    [chromium] › Shamel\cust-add.spec.ts:156:5 › F6 save a customer with every field ───────────────
+    [chromium] › Shamel\cust-add.spec.ts:255:7 › F8 customer form opened from a Lead (not saved) ───
+  3 passed (7.4m)
